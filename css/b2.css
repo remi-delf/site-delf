@@ -1,0 +1,76 @@
+/* Mise en page propre aux pages B2, en plus de css/style.css (qui n'est pas modifié).
+   Les couleurs viennent des variables de style.css (mode clair et sombre). */
+
+/* Liste des sujets : thèmes sous le nom */
+.liste-sujets .themes { display: block; color: var(--muted); font-size: 14px; line-height: 1.4; }
+
+/* Chronomètre compact, qui reste visible en haut de l'écran pendant la lecture */
+.chrono-b2 {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0 4px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+}
+.chrono-b2[hidden] { display: none; }
+.chrono-b2 .temps { flex: 1; font-size: 22px; font-weight: bold; color: var(--blue); font-variant-numeric: tabular-nums; }
+.chrono-b2.fini .temps { color: var(--ko); font-size: 18px; }
+.chrono-b2 button { margin: 0; padding: 6px 14px; }
+
+/* Exercices */
+.exercice-b2 h2 { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.pts-ex { font-size: 15px; font-weight: normal; color: var(--muted); }
+.titre-questions { margin: 22px 0 0; font-size: 18px; }
+
+/* Texte long : bloc repliable, confortable à lire */
+.texte-b2 { margin-top: 8px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); }
+.texte-b2 summary {
+  min-height: 44px;
+  padding: 10px 16px;
+  color: var(--blue);
+  font-weight: bold;
+  cursor: pointer;
+}
+.texte-b2 .lecture {
+  padding: 4px 18px 16px;
+  font-size: 18px;
+  line-height: 1.7;
+  overflow-wrap: break-word;
+}
+.texte-b2 .lecture h3 { margin: 4px 0 12px; font-size: 19px; line-height: 1.35; }
+.texte-b2 .lecture p { margin: 0 0 14px; }
+.texte-b2 .lecture p:last-child { margin-bottom: 0; }
+.temoin + .temoin { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
+.temoin h4 { margin: 0 0 6px; font-size: 17px; color: var(--blue); }
+
+/* Questions */
+.q .choix label span { flex: 1; }
+.choix.vf { grid-template-columns: repeat(2, 1fr); }
+.q textarea { margin-top: 6px; }
+.q .aide { margin: 8px 0 0; }
+.q .fb p { margin: 4px 0; }
+.coche-b2 {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 6px;
+  padding: 8px 10px;
+  border: 2px solid var(--blue);
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.coche-b2 input { flex: none; width: 22px; height: 22px; margin: 0; }
+
+/* Bas de page : correction et score */
+.fin-b2 { margin-top: 30px; text-align: center; }
+.fin-b2 p { margin: 8px 0; }
+.fin-b2 button[hidden] { display: none; }

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DELF B2 – Compréhension des écrits</title>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/b2.css">
+</head>
+<body>
+<main>
+  <a class="retour" id="retour" href="../index.html#preparer">← Accueil</a>
+  <h1>DELF B2 – Compréhension des écrits</h1>
+  <p class="sub" id="sous-titre">Choisissez un sujet.</p>
+
+  <details class="encadre rappel" id="rappel" open>
+    <summary>Comment se passe cet entraînement ?</summary>
+    <ul>
+      <li><b>Durée :</b> 1 heure. <b>3 exercices</b>, <b>25 questions</b>, <b>25 points</b> (1 point par question).</li>
+      <li><b>Documents :</b> deux articles, puis trois témoignages de forum.</li>
+      <li><b>Questions :</b> choisir la bonne réponse (A, B ou C), dire si c'est vrai ou faux et recopier la phrase du texte qui le prouve, ou répondre en une phrase.</li>
+      <li><b>Conseils :</b>
+        <ul>
+          <li>Lisez d'abord les questions, puis le texte.</li>
+          <li>Gardez environ 20 minutes par exercice.</li>
+          <li>Vos réponses sont gardées sur cet appareil, même si vous fermez la page.</li>
+        </ul>
+      </li>
+    </ul>
+  </details>
+
+  <!-- Vue 1 : la liste des sujets (adresse sans ?sujet=) -->
+  <section id="vue-liste" hidden>
+    <h2>Les sujets</h2>
+    <ol class="liste-sujets" id="liste"></ol>
+  </section>
+
+  <!-- Vue 2 : un sujet (adresse avec ?sujet=1, ?sujet=2…) -->
+  <section id="vue-sujet" hidden>
+    <div class="chrono-b2" id="chrono">
+      <span class="temps" id="chrono-temps" aria-live="off">60:00</span>
+      <button type="button" id="chrono-demarrer">▶ Démarrer</button>
+      <button type="button" class="secondaire" id="chrono-zero" aria-label="Remettre le chronomètre à zéro">↺</button>
+      <button type="button" class="secondaire" id="chrono-cacher">Cacher</button>
+    </div>
+    <p id="chrono-montrer-zone" hidden><button type="button" class="secondaire" id="chrono-montrer">⏱ Afficher le chronomètre (1 heure)</button></p>
+
+    <div id="app"></div>
+
+    <div class="encadre fin-b2" id="fin">
+      <p><button type="button" id="corriger">Corriger</button></p>
+      <p class="resultat" id="resultat" aria-live="polite"></p>
+      <p id="conseil" class="aide"></p>
+      <p class="boutons">
+        <button type="button" class="secondaire" id="recommencer">Recommencer ce sujet</button>
+        <a class="bouton" id="suivant" href="#">Sujet suivant</a>
+        <a class="bouton" href="comprehension-ecrits.html">Retour à la liste</a>
+      </p>
+    </div>
+  </section>
+</main>
+<script src="../data/b2/liste.js"></script>
+<script src="../js/b2/ecrits.js"></script>
+<script src="../js/langues.js"></script>
+</body>
+</html>
