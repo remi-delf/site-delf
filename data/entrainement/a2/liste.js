@@ -7,7 +7,12 @@ window.LISTE_ENTRAINEMENT = {
   a2: [
     { titre: { fr: "Compréhension écrite", en: "Reading", zh: "阅读理解", vi: "Đọc hiểu" },
       series: [{ id: "lecture-courses", titre: "Les courses" },
-               { id: "lecture-transports", titre: "Le bus 14" }] },
+               { id: "lecture-transports", titre: "Le bus 14" },
+               { id: "lecture-05", titre: "À la maison de quartier" },
+               { id: "lecture-06", titre: "Chez le médecin" },
+               { id: "lecture-07", titre: "Appartement à louer" },
+               { id: "lecture-08", titre: "Une journée de travail" },
+               { id: "lecture-09", titre: "Le week-end" }] },
     { titre: { fr: "Compréhension orale", en: "Listening", zh: "听力理解", vi: "Nghe hiểu" },
       series: [{ id: "ecoute-voisins", titre: "Un service entre voisins" },
                { id: "ecoute-loisirs", titre: "Une sortie au cinéma" }] },
