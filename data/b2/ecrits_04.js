@@ -398,9 +398,9 @@ window.SUJET_B2 = {
      "n": 7,
      "enonce": "Quelle personne insiste sur la nécessité de proposer plusieurs types d’espaces publics ?",
      "options": {
-      "A": "Farah.",
-      "B": "Nadia.",
-      "C": "Loïc."
+      "A": "Salomé, qui défend une offre variée d’espaces publics.",
+      "B": "Camille, qui privilégie les activités collectives au jardin.",
+      "C": "Julien, qui insiste sur l’entretien régulier des plantations."
      },
      "points": 1,
      "type": "qcm",
