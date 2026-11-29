@@ -12,6 +12,10 @@
   .rubrique .traduction { display: block; margin-top: 2px; font-size: 14px; }
   .changer { margin-top: 18px; }
   .changer button { background: transparent; color: var(--blue); border: 1px solid var(--line); }
+  /* Épreuve pas encore disponible : grisée, sans lien */
+  .epreuve.bientot { border-left-color: var(--line); opacity: .6; }
+  .epreuve.bientot:hover { background: var(--card); }
+  .epreuve.bientot strong { color: var(--muted); }
 </style>
 </head>
 <body>
@@ -43,7 +47,7 @@
       <button class="niveau" disabled>A1<small>bientôt</small></button>
       <button class="niveau" data-niveau="a2" aria-pressed="false">A2<small>disponible</small></button>
       <button class="niveau" disabled>B1<small>bientôt</small></button>
-      <button class="niveau" disabled>B2<small>bientôt</small></button>
+      <button class="niveau" data-niveau="b2" aria-pressed="false">B2<small>disponible</small></button>
       <button class="niveau" disabled>C1<small>bientôt</small></button>
       <button class="niveau" disabled>C2<small>bientôt</small></button>
     </div>
@@ -73,6 +77,31 @@
     <p class="note">Pour réussir le DELF ou le DALF, il faut 50 points sur 100, et au moins 5 sur 25 dans chaque épreuve (au DALF C2 : au moins 10 sur 50 dans chacune des deux épreuves).</p>
     <p class="changer"><button id="changer">↺ Changer de langue ou de niveau</button></p>
   </section>
+
+  <section id="choix-epreuve-b2" hidden>
+    <h2>3. Choisissez l'épreuve</h2>
+    <!-- Niveau B2 : seule la compréhension des écrits est prête pour l'instant. -->
+    <div class="epreuves">
+      <div class="epreuve bientot">
+        <strong>Compréhension de l'oral</strong>
+        <span>bientôt</span>
+      </div>
+      <a class="epreuve" href="b2/comprehension-ecrits.html">
+        <strong>Compréhension des écrits</strong>
+        <span>1 heure · 3 exercices · 25 points</span>
+      </a>
+      <div class="epreuve bientot">
+        <strong>Production écrite</strong>
+        <span>bientôt</span>
+      </div>
+      <div class="epreuve bientot">
+        <strong>Production orale</strong>
+        <span>bientôt</span>
+      </div>
+    </div>
+    <p class="note">Pour réussir le DELF ou le DALF, il faut 50 points sur 100, et au moins 5 sur 25 dans chaque épreuve (au DALF C2 : au moins 10 sur 50 dans chacune des deux épreuves).</p>
+    <p class="changer"><button class="changer-niveau">↺ Changer de langue ou de niveau</button></p>
+  </section>
 </main>
 
 <script>
@@ -83,6 +112,8 @@
 //   #preparer  → « Préparer le DELF » : choix du niveau
 //   #a2        → « Préparer le DELF », niveau A2 : les 4 épreuves
 //               (adresse déjà utilisée par les liens « ← Accueil » des pages A2)
+//   #b2        → « Préparer le DELF », niveau B2 : les épreuves B2
+//               (adresse utilisée par le lien « ← Accueil » des pages B2)
 (function () {
   // Traduction des deux rubriques dans la langue d'aide (à faire relire).
   var TRAD = {
@@ -109,20 +140,23 @@
   var preparer = document.getElementById("rubrique-preparer");
   var sectionNiveau = document.getElementById("choix-niveau");
   var sectionEpreuve = document.getElementById("choix-epreuve");
+  var sectionEpreuveB2 = document.getElementById("choix-epreuve-b2");
+  var NIVEAUX = ["a2", "b2"]; // niveaux disponibles, chacun avec son adresse (#a2, #b2)
   var boutons = document.querySelectorAll(".niveau[data-niveau]");
 
   function afficher(defiler) {
     var h = location.hash.slice(1);
-    var rubrique = (h === "preparer" || h === "a2") ? "preparer" : "";
-    var niveau = h === "a2" ? "a2" : "";
+    var niveau = NIVEAUX.indexOf(h) >= 0 ? h : "";
+    var rubrique = (h === "preparer" || niveau) ? "preparer" : "";
     preparer.setAttribute("aria-current", rubrique === "preparer" ? "true" : "false");
     sectionNiveau.hidden = rubrique !== "preparer";
     for (var i = 0; i < boutons.length; i++) {
       boutons[i].setAttribute("aria-pressed", boutons[i].dataset.niveau === niveau ? "true" : "false");
     }
     sectionEpreuve.hidden = niveau !== "a2";
+    sectionEpreuveB2.hidden = niveau !== "b2";
     if (defiler) {
-      var cible = niveau ? sectionEpreuve : rubrique ? sectionNiveau : null;
+      var cible = niveau === "a2" ? sectionEpreuve : niveau === "b2" ? sectionEpreuveB2 : rubrique ? sectionNiveau : null;
       if (cible) cible.scrollIntoView({ behavior: "smooth", block: "start" });
       else scrollTo({ top: 0, behavior: "smooth" });
     }
@@ -131,9 +165,10 @@
   for (var i = 0; i < boutons.length; i++) {
     boutons[i].addEventListener("click", function () { location.hash = this.dataset.niveau; });
   }
-  document.getElementById("changer").addEventListener("click", function () {
-    location.hash = "";
-  });
+  var changer = document.querySelectorAll("#changer, .changer-niveau");
+  for (var j = 0; j < changer.length; j++) {
+    changer[j].addEventListener("click", function () { location.hash = ""; });
+  }
   window.addEventListener("hashchange", function () { afficher(true); });
 
   // Quand l'élève change de langue (boutons gérés par js/langues.js),
