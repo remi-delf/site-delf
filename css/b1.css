@@ -1,0 +1,56 @@
+/* Mise en page propre aux pages B1, en plus de css/style.css (qui n'est pas modifié).
+   Les couleurs viennent des variables de style.css (mode clair et sombre). */
+
+.liste-sujets .themes { display: block; color: var(--muted); font-size: 14px; line-height: 1.4; }
+.points-b1 { margin: 4px 0 4px; }
+
+h2 .pts-partie { float: right; font-size: 15px; font-weight: normal; color: var(--muted); }
+
+/* Choix de la situation (partie 2) et du texte (partie 3) */
+.choix-b1 { display: grid; gap: 10px; }
+.option-b1 {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+  cursor: pointer;
+}
+.option-b1:has(input:checked) { border: 2px solid var(--blue); background: var(--blue-soft); }
+.option-b1 input { flex: none; width: 20px; height: 20px; margin: 3px 0 0; }
+.option-b1 > span { flex: 1; }
+.option-b1 p { margin: 6px 0 0; }
+.option-b1 .role { display: block; margin-top: 8px; color: var(--muted); font-style: italic; }
+
+/* Texte choisi pour la partie 3 : confortable à lire */
+.texte-b1 {
+  margin-top: 12px;
+  padding: 14px 18px;
+  border-left: 5px solid var(--blue);
+  border-radius: 10px;
+  background: var(--card);
+  font-size: 18px;
+  line-height: 1.7;
+}
+.texte-b1 h3 { margin: 0 0 10px; font-size: 19px; line-height: 1.35; }
+.texte-b1 p { margin: 0 0 12px; }
+.texte-b1 p:last-child { margin-bottom: 0; }
+
+/* Minuteur de préparation */
+.preparation-b1 { margin-top: 12px; padding: 14px 16px; border-radius: 10px; background: var(--card); text-align: center; }
+.preparation-b1 .boutons button { margin: 0; }
+.chrono-b1 { margin: 0; font-size: 36px; font-weight: bold; color: var(--blue); font-variant-numeric: tabular-nums; }
+.chrono-b1.fini { color: var(--ko); font-size: 22px; }
+
+/* Modèles (après la note) */
+.modele-b1 { margin-top: 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); }
+.modele-b1 summary { min-height: 44px; padding: 10px 14px; color: var(--blue); font-weight: bold; cursor: pointer; }
+.dialogue-b1, .expose-b1 { padding: 0 16px 14px; }
+.dialogue-b1 p { margin: 0 0 8px; padding: 6px 10px; border-radius: 8px; }
+.dialogue-b1 .candidat { background: var(--blue-soft); }
+.dialogue-b1 .examinateur { border: 1px solid var(--line); }
+.expose-b1 p { margin: 0 0 10px; }
+.expose-b1 h4 { margin: 14px 0 4px; font-size: 16px; }
+.expose-b1 ol { margin: 0; padding-left: 22px; }
