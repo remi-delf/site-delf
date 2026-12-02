@@ -44,13 +44,38 @@
   <section id="choix-niveau" hidden>
     <h2>2. Choisissez votre niveau</h2>
     <div class="niveaux">
-      <button class="niveau" disabled>A1<small>bientôt</small></button>
+      <button class="niveau" data-niveau="a1" aria-pressed="false">A1<small>disponible</small></button>
       <button class="niveau" data-niveau="a2" aria-pressed="false">A2<small>disponible</small></button>
       <button class="niveau" data-niveau="b1" aria-pressed="false">B1<small>disponible</small></button>
       <button class="niveau" data-niveau="b2" aria-pressed="false">B2<small>disponible</small></button>
       <button class="niveau" disabled>C1<small>bientôt</small></button>
       <button class="niveau" disabled>C2<small>bientôt</small></button>
     </div>
+  </section>
+
+  <section id="choix-epreuve-a1" hidden>
+    <h2>3. Choisissez l'épreuve</h2>
+    <!-- Niveau A1 : seule la compréhension des écrits est prête pour l'instant. -->
+    <div class="epreuves">
+      <div class="epreuve bientot">
+        <strong>Compréhension de l'oral</strong>
+        <span>bientôt</span>
+      </div>
+      <a class="epreuve" href="a1/comprehension-ecrits.html">
+        <strong>Compréhension des écrits</strong>
+        <span>30 minutes · 4 exercices · 25 points</span>
+      </a>
+      <div class="epreuve bientot">
+        <strong>Production écrite</strong>
+        <span>bientôt</span>
+      </div>
+      <div class="epreuve bientot">
+        <strong>Production orale</strong>
+        <span>bientôt</span>
+      </div>
+    </div>
+    <p class="note">Pour réussir le DELF ou le DALF, il faut 50 points sur 100, et au moins 5 sur 25 dans chaque épreuve (au DALF C2 : au moins 10 sur 50 dans chacune des deux épreuves).</p>
+    <p class="changer"><button class="changer-niveau">↺ Changer de langue ou de niveau</button></p>
   </section>
 
   <section id="choix-epreuve" hidden>
@@ -135,6 +160,8 @@
 // Les choix sont mis dans l'adresse, sans rien enregistrer dans le navigateur :
 //   (rien)     → choix de la rubrique
 //   #preparer  → « Préparer le DELF » : choix du niveau
+//   #a1        → « Préparer le DELF », niveau A1 : les épreuves A1
+//               (adresse utilisée par le lien « ← Accueil » des pages A1)
 //   #a2        → « Préparer le DELF », niveau A2 : les 4 épreuves
 //               (adresse déjà utilisée par les liens « ← Accueil » des pages A2)
 //   #b1        → « Préparer le DELF », niveau B1 : les épreuves B1
@@ -170,6 +197,8 @@
   var sectionEpreuveB1 = document.getElementById("choix-epreuve-b1");
   var sectionEpreuveB2 = document.getElementById("choix-epreuve-b2");
   var NIVEAUX = ["a2", "b1", "b2"]; // niveaux disponibles, chacun avec son adresse (#a2, #b1, #b2)
+  var sectionEpreuveA1 = document.getElementById("choix-epreuve-a1");
+  NIVEAUX.push("a1"); // niveau A1 ajouté à part, sans changer la ligne ci-dessus (adresse #a1)
   var boutons = document.querySelectorAll(".niveau[data-niveau]");
 
   function afficher(defiler) {
@@ -181,11 +210,13 @@
     for (var i = 0; i < boutons.length; i++) {
       boutons[i].setAttribute("aria-pressed", boutons[i].dataset.niveau === niveau ? "true" : "false");
     }
+    sectionEpreuveA1.hidden = niveau !== "a1";
     sectionEpreuve.hidden = niveau !== "a2";
     sectionEpreuveB1.hidden = niveau !== "b1";
     sectionEpreuveB2.hidden = niveau !== "b2";
     if (defiler) {
       var cible = niveau === "a2" ? sectionEpreuve : niveau === "b1" ? sectionEpreuveB1 : niveau === "b2" ? sectionEpreuveB2 : rubrique ? sectionNiveau : null;
+      if (niveau === "a1") cible = sectionEpreuveA1;
       if (cible) cible.scrollIntoView({ behavior: "smooth", block: "start" });
       else scrollTo({ top: 0, behavior: "smooth" });
     }
