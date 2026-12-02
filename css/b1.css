@@ -54,3 +54,49 @@ h2 .pts-partie { float: right; font-size: 15px; font-weight: normal; color: var(
 .expose-b1 p { margin: 0 0 10px; }
 .expose-b1 h4 { margin: 14px 0 4px; font-size: 16px; }
 .expose-b1 ol { margin: 0; padding-left: 22px; }
+
+/* ---------- Production écrite B1 (ajouté après la production orale, sans changer les règles ci-dessus) ---------- */
+
+/* Chronomètre compact, qui reste visible en haut de l'écran */
+.chrono-pe-b1 {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0 4px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+}
+.chrono-pe-b1[hidden] { display: none; }
+.chrono-pe-b1 .temps { flex: 1; font-size: 22px; font-weight: bold; color: var(--blue); font-variant-numeric: tabular-nums; }
+.chrono-pe-b1.fini .temps { color: var(--ko); font-size: 18px; }
+.chrono-pe-b1 button { margin: 0; padding: 6px 14px; }
+
+/* Courriel de l'ami et consigne */
+.courriel-b1 {
+  padding: 14px 18px;
+  border-left: 5px solid var(--blue);
+  border-radius: 10px;
+  background: var(--card);
+  font-size: 18px;
+  line-height: 1.7;
+}
+.courriel-b1 p { margin: 0 0 8px; }
+.courriel-b1 p:last-child { margin-bottom: 0; }
+.courriel-b1 .objet { padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.consigne-b1 { margin-top: 12px; padding: 12px 16px; border-radius: 10px; background: var(--blue-soft); font-weight: bold; }
+.consigne-b1 p { margin: 0; }
+.consigne-b1 .minimum { margin-top: 6px; font-weight: normal; }
+
+/* Zone d'écriture */
+.redaction-b1 { font-size: 17px; background: var(--card); }
+
+/* Réponse modèle (après la note) */
+.modele-pe-b1 h3 { margin: 6px 0 8px; }
+.modele-pe-b1 .courriel-b1 { margin-bottom: 14px; }
+.modele-pe-b1 ul { margin: 0; padding-left: 22px; }
