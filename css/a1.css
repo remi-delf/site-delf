@@ -1,0 +1,63 @@
+/* Mise en page propre aux pages A1, en plus de css/style.css (qui n'est pas modifié).
+   Copié de css/b2.css (qui n'est pas modifié) puis adapté. Couleurs : variables de style.css. */
+
+/* Liste des sujets : thèmes sous le nom */
+.liste-sujets .themes { display: block; color: var(--muted); font-size: 14px; line-height: 1.4; }
+
+/* Chronomètre compact, qui reste visible en haut de l'écran pendant la lecture */
+.chrono-a1 {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0 4px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+}
+.chrono-a1[hidden] { display: none; }
+.chrono-a1 .temps { flex: 1; font-size: 22px; font-weight: bold; color: var(--blue); font-variant-numeric: tabular-nums; }
+.chrono-a1.fini .temps { color: var(--ko); font-size: 18px; }
+.chrono-a1 button { margin: 0; padding: 6px 14px; }
+
+/* Exercices */
+.exercice-a1 h2 { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.pts-ex { flex: none; font-size: 15px; font-weight: normal; color: var(--muted); }
+.titre-questions { margin: 22px 0 0; font-size: 18px; }
+
+/* Document : bloc repliable, confortable à lire */
+.texte-a1 { margin-top: 8px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); }
+.texte-a1 summary {
+  min-height: 44px;
+  padding: 10px 16px;
+  color: var(--blue);
+  font-weight: bold;
+  cursor: pointer;
+}
+.texte-a1 .lecture {
+  padding: 4px 18px 16px;
+  font-size: 18px;
+  line-height: 1.7;
+  overflow-wrap: break-word;
+}
+.texte-a1 .lecture h3 { margin: 4px 0 12px; font-size: 19px; line-height: 1.35; }
+.texte-a1 .lecture p { margin: 0 0 10px; }
+.texte-a1 .lecture p:last-child { margin-bottom: 0; }
+/* Panneau : une information par ligne, serrées */
+.texte-a1 .panneau p { margin: 0 0 4px; }
+/* Petites annonces : une carte par annonce */
+.annonces-a1 { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.annonces-a1 li { padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; }
+
+/* Questions */
+.q .choix label span { flex: 1; }
+.q .fb p { margin: 4px 0; }
+
+/* Bas de page : correction et score */
+.fin-a1 { margin-top: 30px; text-align: center; }
+.fin-a1 p { margin: 8px 0; }
+.fin-a1 button[hidden] { display: none; }
