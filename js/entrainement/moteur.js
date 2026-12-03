@@ -56,7 +56,12 @@ window.Entr = (function () {
     modele: { fr: "Voir un modèle de réponse", en: "See a model answer", zh: "查看参考答案", vi: "Xem bài mẫu" },
     minuteur: { fr: "Minuteur (facultatif)", en: "Timer (optional)", zh: "计时器（可选）", vi: "Đồng hồ (không bắt buộc)" },
     demarrer: { fr: "▶ Démarrer", en: "Start", zh: "开始", vi: "Bắt đầu" },
-    arreter: { fr: "■ Arrêter", en: "Stop", zh: "停止", vi: "Dừng" }
+    arreter: { fr: "■ Arrêter", en: "Stop", zh: "停止", vi: "Dừng" },
+    // « Écouter et lire » (traductions par l'IA, à faire relire)
+    sansTexte: { fr: "1. Écouter d'abord sans le texte", en: "1. Listen first without the text", zh: "1. 先不看文字听", vi: "1. Nghe trước, không xem lời" },
+    avecTexte: { fr: "2. Écouter avec le texte", en: "2. Listen with the text", zh: "2. 看着文字听", vi: "2. Nghe và xem lời" },
+    ralentir: { fr: "🐢 Ralentir (0,75)", en: "Slow down (0.75)", zh: "放慢（0.75）", vi: "Chậm lại (0,75)" },
+    texteCache: { fr: "Le texte est caché. Écoutez une première fois, puis touchez « 2. Écouter avec le texte ».", en: "The text is hidden. Listen once, then tap “2. Listen with the text”.", zh: "文字已隐藏。先听一遍，然后点击“2. 看着文字听”。", vi: "Lời đang bị ẩn. Hãy nghe một lần, rồi chạm vào “2. Nghe và xem lời”." }
   };
   var CODES = { en: "en", zh: "zh-Hans", vi: "vi" };
   function langue() { return window.Langues ? Langues.lire() : "fr"; }

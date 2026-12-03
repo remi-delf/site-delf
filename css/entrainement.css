@@ -83,3 +83,13 @@ button .tr, .bouton .tr { color: inherit; opacity: .85; font-size: 13px; }
 .compteur-entr.assez { color: var(--ok); font-weight: bold; }
 .fin-serie { text-align: center; }
 .fin-serie .score-final { font-size: 24px; font-weight: bold; }
+
+/* « Écouter et lire » : le texte suit l'audio */
+.lecture-entr .lecteur-audio { width: 100%; }
+.modes-lecture { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.modes-lecture button { margin: 0; }
+.modes-lecture button[aria-pressed="true"] { background: var(--blue); color: var(--on-blue); border-color: var(--blue); }
+.modes-lecture button[aria-pressed="true"] .tr { color: var(--on-blue); }
+.texte-lecture { margin-top: 12px; padding: 14px 18px; border-radius: 10px; background: var(--card); font-size: 19px; line-height: 1.8; }
+/* Phrase entendue : en gras ET soulignée (pas seulement une couleur) */
+.texte-lecture .phrase.en-cours { font-weight: bold; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; background: var(--blue-soft); border-radius: 4px; }

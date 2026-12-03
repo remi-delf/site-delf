@@ -16,6 +16,12 @@ window.LISTE_ENTRAINEMENT = {
     { titre: { fr: "Compréhension orale", en: "Listening", zh: "听力理解", vi: "Nghe hiểu" },
       series: [{ id: "ecoute-voisins", titre: "Un service entre voisins" },
                { id: "ecoute-loisirs", titre: "Une sortie au cinéma" }] },
+    // « Écouter et lire » : le texte suit l'audio (pas de questions, donc pas de score : libre).
+    // Traduction du titre de la rubrique : par l'IA, à faire relire.
+    { titre: { fr: "Écouter et lire", en: "Listen and read", zh: "边听边读", vi: "Nghe và đọc" },
+      series: [{ id: "lire-gare", titre: "Une annonce à la gare", libre: true },
+               { id: "lire-message", titre: "Le message vocal d'un ami", libre: true },
+               { id: "lire-mediatheque", titre: "Le répondeur de la médiathèque", libre: true }] },
     { titre: { fr: "Vocabulaire", en: "Vocabulary", zh: "词汇", vi: "Từ vựng" },
       series: [{ id: "vocabulaire-01", titre: "La maison et les courses" }] },
     { titre: { fr: "Grammaire", en: "Grammar", zh: "语法", vi: "Ngữ pháp" },

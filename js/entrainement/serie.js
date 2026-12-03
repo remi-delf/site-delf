@@ -2,7 +2,8 @@
 // Charge data/entrainement/<niveau>/<id>.js (window.SERIE), puis affiche, selon la série :
 // - des exercices (items), un par un, avec correction immédiate et explication ;
 // - ou une production écrite (SERIE.redaction) ;
-// - ou une production orale (SERIE.parole).
+// - ou une production orale (SERIE.parole) ;
+// - ou « Écouter et lire » (SERIE.lecture) : le texte suit l'audio, phrase par phrase.
 (function () {
   var E = Entr, esc = E.esc;
   var params = new URLSearchParams(location.search);
@@ -50,6 +51,7 @@
   function demarrer(S) {
     if (S.redaction) return redaction(S);
     if (S.parole) return parole(S);
+    if (S.lecture) return lecture(S);
     exercices(S);
   }
 
@@ -243,6 +245,84 @@
       else secours();
     });
     document.querySelector(".voir-prompt").addEventListener("toggle", function () { voir.value = prompt(); });
+  }
+
+  // ---------- Écouter et lire ----------
+  // L'audio est lu par le lecteur du navigateur. La phrase entendue est mise en gras et soulignée.
+  // Moment de chaque phrase : son repère « debut » (en secondes) s'il existe ; sinon, calculé
+  // sur la durée de l'audio, selon la longueur de la phrase (nombre de caractères).
+  // Rien n'est enregistré dans le navigateur (pas de score, pas de nouvelle clé).
+  function lecture(S) {
+    var L = S.lecture, ph = L.phrases;
+    app.innerHTML = entete(S) +
+      '<div class="carte lecture-entr">' +
+      '<audio class="lecteur-audio" id="lecteur" controls preload="metadata" src="../audio/entrainement/' + esc(L.fichier) + '"></audio>' +
+      '<p class="ko" id="audio-erreur" hidden>' + E.bilingue("audioBientot") + "</p>" +
+      '<div class="modes-lecture" role="group">' +
+      '<button type="button" class="secondaire" id="mode-sans" aria-pressed="true">' + E.bilingue("sansTexte") + "</button>" +
+      '<button type="button" class="secondaire" id="mode-avec" aria-pressed="false">' + E.bilingue("avecTexte") + "</button>" +
+      '<button type="button" class="secondaire" id="ralentir" aria-pressed="false">' + E.bilingue("ralentir") + "</button></div></div>" +
+      '<p class="aide" id="texte-cache">' + E.bilingue("texteCache") + "</p>" +
+      '<div class="texte-lecture" id="texte-lecture" hidden>' +
+      ph.map(function (p, i) { return '<span class="phrase" data-i="' + i + '">' + esc(p.t) + "</span> "; }).join("") + "</div>" +
+      '<p class="actions"><a class="bouton" href="index.html">' + E.bilingue("retour") + "</a></p>";
+    brancherTraduction();
+
+    var audio = document.getElementById("lecteur"), zone = document.getElementById("texte-lecture");
+    var spans = zone.querySelectorAll(".phrase"), courante = -1, avecTexte = false;
+    var moinsAnimations = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    // Début de chaque phrase, en secondes.
+    function debuts() {
+      var total = 0, cumul = 0, d = audio.duration;
+      ph.forEach(function (p) { total += p.t.length; });
+      return ph.map(function (p) {
+        var debut = typeof p.debut === "number" ? p.debut : (isFinite(d) && total ? d * cumul / total : 0);
+        cumul += p.t.length;
+        return debut;
+      });
+    }
+    function suivre() {
+      if (!avecTexte) return;
+      var t = audio.currentTime, deb = debuts(), k = 0;
+      for (var i = 0; i < deb.length; i++) if (t >= deb[i]) k = i;
+      if (audio.ended) k = deb.length - 1;
+      if (k === courante) return;
+      if (courante >= 0) spans[courante].classList.remove("en-cours");
+      courante = k;
+      spans[k].classList.add("en-cours");
+      // Défiler seulement si la phrase sort de l'écran.
+      var r = spans[k].getBoundingClientRect();
+      if (r.top < 0 || r.bottom > window.innerHeight) spans[k].scrollIntoView({ block: "center", behavior: moinsAnimations ? "auto" : "smooth" });
+    }
+    function mode(avec) {
+      avecTexte = avec;
+      zone.hidden = !avec;
+      document.getElementById("texte-cache").hidden = avec;
+      document.getElementById("mode-sans").setAttribute("aria-pressed", String(!avec));
+      document.getElementById("mode-avec").setAttribute("aria-pressed", String(avec));
+      if (courante >= 0) { spans[courante].classList.remove("en-cours"); courante = -1; }
+      if (avec) suivre();
+    }
+    document.getElementById("mode-sans").addEventListener("click", function () { mode(false); });
+    document.getElementById("mode-avec").addEventListener("click", function () {
+      mode(true);
+      if (audio.paused) { audio.currentTime = 0; var p = audio.play(); if (p && p.catch) p.catch(function () {}); }
+    });
+    document.getElementById("ralentir").addEventListener("click", function () {
+      var lent = audio.playbackRate === 1;
+      audio.playbackRate = lent ? 0.75 : 1;
+      this.setAttribute("aria-pressed", String(lent));
+    });
+    ["timeupdate", "seeked", "ended", "loadedmetadata"].forEach(function (ev) { audio.addEventListener(ev, suivre); });
+    // Pendant la lecture, on suit aussi l'audio à chaque image de l'écran (plus précis que « timeupdate »).
+    function boucle() { suivre(); if (!audio.paused && !audio.ended) requestAnimationFrame(boucle); }
+    audio.addEventListener("play", function () { requestAnimationFrame(boucle); });
+    audio.addEventListener("error", function () {
+      // Fichier introuvable : on prévient et on montre le texte.
+      document.getElementById("audio-erreur").hidden = false;
+      mode(true);
+    });
   }
 
   // ---------- Production orale ----------
