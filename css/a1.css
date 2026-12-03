@@ -61,3 +61,53 @@
 .fin-a1 { margin-top: 30px; text-align: center; }
 .fin-a1 p { margin: 8px 0; }
 .fin-a1 button[hidden] { display: none; }
+
+/* ---------- Production orale A1 (ajouté après la compréhension des écrits, sans changer les règles ci-dessus) ---------- */
+.points-a1o { margin: 4px 0; }
+
+/* Partie 2 : les 6 cartes tirées */
+.cartes-a1o { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px; margin: 0 0 4px; padding: 0; list-style: none; }
+.cartes-a1o li {
+  padding: 14px 10px;
+  border: 2px solid var(--blue);
+  border-radius: 10px;
+  background: var(--blue-soft);
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+}
+.cartes-a1o:empty { display: none; }
+
+/* Partie 3 : choix de la situation, avec les produits (sans les prix) */
+.choix-a1o { display: grid; gap: 10px; }
+.option-a1o {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+  cursor: pointer;
+}
+.option-a1o:has(input:checked) { border: 2px solid var(--blue); background: var(--blue-soft); }
+.option-a1o input { flex: none; width: 20px; height: 20px; margin: 3px 0 0; }
+.option-a1o > span { flex: 1; }
+.produits-a1o { display: block; margin-top: 6px; color: var(--muted); }
+
+/* Minuteur de préparation */
+.preparation-a1o { margin-top: 12px; padding: 14px 16px; border-radius: 10px; background: var(--card); text-align: center; }
+.preparation-a1o .boutons button { margin: 0; }
+.chrono-a1o { margin: 0; font-size: 36px; font-weight: bold; color: var(--blue); font-variant-numeric: tabular-nums; }
+.chrono-a1o.fini { color: var(--ko); font-size: 22px; }
+
+/* Exemples (après la note) */
+.modele-a1o { margin-top: 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); }
+.modele-a1o summary { min-height: 44px; padding: 10px 14px; color: var(--blue); font-weight: bold; cursor: pointer; }
+.exemples-a1o { margin: 0; padding: 0 16px 14px 34px; }
+.exemples-a1o li { margin: 4px 0; }
+.exemples-a1o li.tiree { font-weight: bold; }
+.dialogue-a1o { padding: 0 16px 14px; }
+.dialogue-a1o p { margin: 0 0 8px; padding: 6px 10px; border-radius: 8px; }
+.dialogue-a1o .client { background: var(--blue-soft); }
+.dialogue-a1o .vendeur { border: 1px solid var(--line); }

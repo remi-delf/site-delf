@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DELF A1 – Production orale</title>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/a1.css">
+</head>
+<body>
+<main>
+  <a class="retour" id="retour" href="../index.html#a1">← Accueil</a>
+  <h1>DELF A1 – Production orale</h1>
+  <p class="sub" id="sous-titre">Examen blanc · choisissez un sujet.</p>
+
+  <details class="encadre rappel" id="rappel" open>
+    <summary>Comment se passe l'épreuve ?</summary>
+    <ul>
+      <li><b>Durée :</b> 5 à 7 minutes. <b>Préparation :</b> 10 minutes, pour les parties 2 et 3. <b>25 points</b>.</li>
+      <li><b>Partie 1 – Entretien dirigé</b> (1 minute environ, sans préparation) : l'examinateur vous pose des questions simples sur vous.</li>
+      <li><b>Partie 2 – Échange d'informations</b> (2 minutes environ) : vous tirez 6 cartes. Avec chaque carte, vous posez une question à l'examinateur.</li>
+      <li><b>Partie 3 – Dialogue simulé</b> (2 minutes environ) : vous choisissez une situation. Vous êtes le client : vous demandez les prix et les quantités, puis vous payez.</li>
+      <li><b>Points :</b>
+        <ul class="points-a1o">
+          <li>Réalisation de la tâche : 4 points pour chaque partie (12 points)</li>
+          <li>Pour l'ensemble de l'épreuve : lexique 5 points, morphosyntaxe 4 points, phonologie 4 points (13 points)</li>
+        </ul>
+        Total : 12 + 13 = 25 points (demi-points possibles).
+      </li>
+    </ul>
+  </details>
+
+  <!-- Vue 1 : la liste des sujets (adresse sans ?sujet=) -->
+  <section id="vue-liste" hidden>
+    <h2>Les sujets</h2>
+    <ol class="liste-sujets" id="liste"></ol>
+  </section>
+
+  <!-- Vue 2 : un sujet (adresse avec ?sujet=1, ?sujet=2…) -->
+  <section id="vue-sujet" hidden>
+    <div id="app"></div>
+
+    <h2>5. Passez l'examen avec une IA</h2>
+    <div class="carte">
+      <ol class="etapes">
+        <li>Tirez vos 6 cartes (partie 2), choisissez votre situation (partie 3), puis préparez-vous pendant 10 minutes.</li>
+        <li>Cliquez sur « Copier le prompt ».</li>
+        <li>Ouvrez Claude ou ChatGPT, collez le texte et envoyez-le.</li>
+        <li>Si possible, passez en <b>mode vocal</b> : l'IA joue l'examinateur et vous lui parlez, comme le jour de l'examen.</li>
+        <li>À la fin, l'IA vous donne une note sur 25.</li>
+      </ol>
+      <p><button type="button" id="copier">📋 Copier le prompt</button></p>
+      <p id="copie" aria-live="polite"></p>
+      <details class="voir-prompt">
+        <summary>Voir le texte du prompt</summary>
+        <textarea id="texte-prompt" readonly rows="14"></textarea>
+      </details>
+    </div>
+
+    <h2>6. Enregistrez votre note</h2>
+    <div class="carte">
+      <p>Écrivez la note sur 25 donnée par l'IA. Elle apparaîtra dans la liste des sujets.</p>
+      <p class="ligne-note">
+        <input id="note" type="text" inputmode="decimal" placeholder="ex. 15,5" aria-label="Note sur 25"> <span>/ 25</span>
+        <button type="button" id="enregistrer">Enregistrer</button>
+      </p>
+      <p id="msg-note" aria-live="polite"></p>
+    </div>
+
+    <h2>7. Les exemples</h2>
+    <div class="carte" id="modeles-bloque">
+      <p>Les exemples de questions et l'exemple de dialogue s'affichent ici <b>après</b> votre entraînement, quand vous avez enregistré votre note.</p>
+    </div>
+    <div id="modeles" hidden></div>
+
+    <p class="boutons">
+      <a class="bouton" id="suivant" href="#">Sujet suivant</a>
+      <a class="bouton" href="production-orale.html">Retour à la liste</a>
+    </p>
+  </section>
+</main>
+<script src="../data/a1/liste_orale.js"></script>
+<script src="../data/a1/bareme_orale.js"></script>
+<script src="../data/a1/prompt_orale.js"></script>
+<script src="../js/a1/orale.js"></script>
+<script src="../js/langues.js"></script>
+</body>
+</html>
