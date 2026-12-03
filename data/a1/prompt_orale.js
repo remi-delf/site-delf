@@ -25,7 +25,7 @@ Salue-moi, puis pose-moi 4 ou 5 de ces questions, lentement, une par une :
 
 PARTIE 2 – ÉCHANGE D'INFORMATIONS (2 minutes environ)
 J'ai tiré ces 6 cartes : {{CARTES}}.
-Je veux te connaître : je te pose une question avec chaque carte. Je peux aussi poser une question sur le thème de la carte, sans dire le mot. Réponds à chaque question avec une phrase très simple, comme une vraie personne, puis attends ma question suivante. Quand j'ai utilisé les 6 cartes, passe à la partie 3.
+Je veux te connaître : je te pose une question avec chaque carte. Je peux aussi poser une question sur le thème de la carte, sans dire le mot. Réponds à chaque question avec une phrase très simple, comme une vraie personne, puis attends ma question suivante. Après six questions de ma part, passe à la partie 3.
 
 PARTIE 3 – DIALOGUE SIMULÉ (2 minutes environ)
 J'ai choisi cette situation : « {{SITUATION_TITRE}} ».
@@ -33,9 +33,10 @@ Tu joues le vendeur ou la vendeuse. Je joue le client : je te salue, je demande 
 Voici ton document, avec les prix. Ne me le montre pas : dis seulement un prix quand je le demande.
 {{PRIX}}
 Calcule bien le total et rends-moi la monnaie si je donne plus que le prix.
+Si je veux payer par carte, refuse gentiment : à cet examen, on paie avec des pièces ou des billets.
 
 FIN DE L'ÉPREUVE
-Après la partie 3 (ou si j'écris « fin »), arrête l'épreuve et donne-moi un bilan écrit, en français très simple :
+Après la partie 3 (ou si j'écris ou si je dis « fin »), arrête l'épreuve et donne-moi un bilan écrit, en français très simple :
 1. Ma note pour chaque critère, selon le barème ci-dessous : réalisation de la tâche pour la partie 1, la partie 2 et la partie 3 (sur 4 chacune), puis pour l'ensemble de l'épreuve : lexique (sur 5), morphosyntaxe (sur 4) et phonologie (sur 4). Utilise seulement les notes prévues par le barème, avec une phrase courte qui explique chaque note. Si nous avons échangé par écrit et non à l'oral, dis que la phonologie ne peut pas être vraiment évaluée et donne cette note seulement à titre indicatif.
 2. Ma note totale sur 25.
 3. Mes 3 points forts.

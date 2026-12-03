@@ -86,7 +86,7 @@
 
       "<h2>2. Échange d'informations</h2>" +
       '<p class="aide">' + esc(P2.infos.join(" · ")) + "</p>" +
-      '<p class="consigne">' + esc(P2.consigne) + "</p>" +
+      '<p class="consigne">' + esc(P2.consigne.replace(" parmi les douze ci-dessous", "")) + "</p>" +
       '<div class="carte"><p id="cartes-vide">Touchez « Tirer six cartes » : 6 cartes sont choisies au hasard parmi les 12.</p>' +
       '<ul class="cartes-a1o" id="cartes"></ul>' +
       '<p class="boutons"><button type="button" id="tirer">🃏 Tirer six cartes</button></p></div>' +
