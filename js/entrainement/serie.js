@@ -263,8 +263,9 @@
       '<button type="button" class="secondaire" id="mode-avec" aria-pressed="false">' + E.bilingue("avecTexte") + "</button>" +
       '<button type="button" class="secondaire" id="ralentir" aria-pressed="false">' + E.bilingue("ralentir") + "</button></div></div>" +
       '<p class="aide" id="texte-cache">' + E.bilingue("texteCache") + "</p>" +
-      '<div class="texte-lecture" id="texte-lecture" hidden>' +
-      ph.map(function (p, i) { return '<span class="phrase" data-i="' + i + '">' + esc(p.t) + "</span> "; }).join("") + "</div>" +
+      '<div class="texte-lecture" id="texte-lecture" hidden><p>' +
+      // « paragraphe: true » : la phrase commence un nouveau paragraphe.
+      ph.map(function (p, i) { return (p.paragraphe && i > 0 ? "</p><p>" : "") + '<span class="phrase" data-i="' + i + '">' + esc(p.t) + "</span> "; }).join("") + "</p></div>" +
       '<p class="actions"><a class="bouton" href="index.html">' + E.bilingue("retour") + "</a></p>";
     brancherTraduction();
 

@@ -32,10 +32,14 @@
     return "<li><strong>" + (i + 1) + ". " + esc(E.fr(r.titre)) + "</strong>" +
       (tr ? '<span class="tr" lang="' + codes[l] + '">' + esc(tr) + "</span>" : "") +
       (r.bientot ? '<p class="aide"><b>Bientôt disponible.</b> En attendant, entraînez-vous à l\'oral avec les examens blancs de <a href="../index.html#preparer">« Préparer le DELF »</a>.</p>' : "") +
-      r.series.map(function (s) {
-        var sc = E.lireScore("a2-" + s.id);
+      r.series.map(function (s, k) {
+        // Niveau de la série : « a2 » par défaut ; certaines séries (Écouter et lire) sont en « a1 ».
+        var niv = s.niveau === "a1" ? "a1" : "a2";
+        var sc = E.lireScore(niv + "-" + s.id);
         var etat = s.libre ? "" : sc ? ' <span class="fait">✔ ' + sc.score + " / " + sc.max + "</span>" : "";
-        return '<a class="serie" href="serie.html?niveau=a2&amp;id=' + encodeURIComponent(s.id) + '">' + esc(s.titre) + etat + "</a>";
+        // Petit titre quand un nouveau groupe commence (ex. « Niveau A1 », « Niveau A2 »).
+        var groupe = s.groupe && (k === 0 || r.series[k - 1].groupe !== s.groupe) ? '<span class="groupe-entr">' + esc(s.groupe) + "</span>" : "";
+        return groupe + '<a class="serie" href="serie.html?niveau=' + niv + "&amp;id=" + encodeURIComponent(s.id) + '">' + esc(s.titre) + etat + "</a>";
       }).join("") + "</li>";
   }).join("");
 })();
