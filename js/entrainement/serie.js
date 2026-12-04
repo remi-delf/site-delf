@@ -20,6 +20,10 @@
 
   function erreur() { app.innerHTML = '<div class="encadre"><p>Cette série n\'existe pas encore.</p></div>'; }
   var cleScore = niveau + "-" + id;
+  // Retour vers la page des rubriques du bon niveau (index.html#a1 ou #a2).
+  var rubriques = "index.html#" + niveau;
+  var lienRetour = document.querySelector("a.retour");
+  if (lienRetour) lienRetour.href = rubriques;
   var NOMS_LANGUES = { en: "anglais", zh: "chinois (simplifié)", vi: "vietnamien" };
 
   // ---------- En-tête commun ----------
@@ -110,7 +114,7 @@
       document.getElementById("zone").innerHTML =
         '<div class="encadre fin-serie"><p>' + E.bilingue("fin") + '</p><p class="score-final">' + score + " / " + max + "</p>" +
         '<div class="actions" style="justify-content:center"><button type="button" id="encore">' + E.bilingue("recommencer") + "</button>" +
-        '<a class="bouton" href="index.html">' + E.bilingue("retour") + "</a></div></div>";
+        '<a class="bouton" href="' + rubriques + '">' + E.bilingue("retour") + "</a></div></div>";
       document.getElementById("encore").addEventListener("click", function () { n = 0; score = 0; afficherItem(); });
       var s = document.querySelector(".script-audio");
       if (s) s.hidden = false;
@@ -190,7 +194,7 @@
       '<p><button type="button" id="copier">' + E.bilingue("corrigerIA") + '</button></p><p id="copie" aria-live="polite"></p>' +
       '<details class="voir-prompt"><summary>Voir le texte copié</summary><textarea id="texte-prompt" readonly rows="14"></textarea></details></div>' +
       points(R.points) +
-      '<p class="actions"><a class="bouton" href="index.html">' + E.bilingue("retour") + "</a></p>";
+      '<p class="actions"><a class="bouton" href="' + rubriques + '">' + E.bilingue("retour") + "</a></p>";
     brancherTraduction();
     var zone = document.getElementById("texte"), compteur = document.getElementById("compteur");
     zone.value = E.lireBrouillon(cleScore);
@@ -266,7 +270,7 @@
       '<div class="texte-lecture" id="texte-lecture" hidden><p>' +
       // « paragraphe: true » : la phrase commence un nouveau paragraphe.
       ph.map(function (p, i) { return (p.paragraphe && i > 0 ? "</p><p>" : "") + '<span class="phrase" data-i="' + i + '">' + esc(p.t) + "</span> "; }).join("") + "</p></div>" +
-      '<p class="actions"><a class="bouton" href="index.html">' + E.bilingue("retour") + "</a></p>";
+      '<p class="actions"><a class="bouton" href="' + rubriques + '">' + E.bilingue("retour") + "</a></p>";
     brancherTraduction();
 
     var audio = document.getElementById("lecteur"), zone = document.getElementById("texte-lecture");
@@ -338,7 +342,7 @@
       '<h2>' + E.bilingue("minuteur") + '</h2><div class="carte"><p class="minuteur" id="chrono"></p>' +
       '<div class="actions" style="justify-content:center"><button type="button" id="chrono-bouton">' + esc(E.TEXTES.demarrer.fr) + "</button></div></div>" +
       points(P.points) +
-      '<p class="actions"><a class="bouton" href="index.html">' + E.bilingue("retour") + "</a></p>";
+      '<p class="actions"><a class="bouton" href="' + rubriques + '">' + E.bilingue("retour") + "</a></p>";
     brancherTraduction();
     var reste = duree, minuterie = null, aff = document.getElementById("chrono"), bouton = document.getElementById("chrono-bouton");
     function maj() { aff.textContent = Math.floor(reste / 60) + ":" + ("0" + reste % 60).slice(-2); }

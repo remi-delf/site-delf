@@ -98,3 +98,13 @@ button .tr, .bouton .tr { color: inherit; opacity: .85; font-size: 13px; }
 .rubriques-entr .groupe-entr { display: block; margin: 12px 0 2px; color: var(--muted); font-size: 14px; font-weight: bold; text-transform: uppercase; letter-spacing: .04em; }
 .texte-lecture p { margin: 0 0 12px; }
 .texte-lecture p:last-child { margin-bottom: 0; }
+
+/* Choix du niveau (A1 / A2) : liens #a1 / #a2, même apparence que les étiquettes */
+.niveaux-entr a {
+  padding: 6px 14px; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--card); color: var(--blue); font-weight: bold; text-decoration: none;
+}
+.niveaux-entr a.actif { background: var(--blue); border-color: var(--blue); color: var(--on-blue); }
+/* Rubrique pas encore prête : carte grise « Bientôt disponible », sans lien */
+.rubriques-entr li.gris { border-left-color: var(--line); opacity: .6; }
+.rubriques-entr li.gris strong { color: var(--muted); }
