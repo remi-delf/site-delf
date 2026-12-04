@@ -1,13 +1,13 @@
 // Série 4 de orthographe A1. Contenu validé par Rémi.
 // Généré par script à partir du fichier de Rémi (questions et explications recopiées telles quelles).
-// Consigne reprise de l'A2 (traduction par l'IA, à faire relire).
+// Consigne choisie par Rémi (traduction par l'IA, à faire relire).
 window.SERIE = {
   rubrique: { fr: "Orthographe", en: "Spelling", zh: "拼写", vi: "Chính tả" },
   titre: "A / à et et / est",
-  consigne: { fr: "Écrivez les mots correctement. Attention : ici, les accents comptent.",
-    en: "Write the words correctly. Careful: here, accents count.",
-    zh: "正确拼写单词。注意：这里的重音符号也算分。",
-    vi: "Viết từ cho đúng. Lưu ý: ở đây, dấu cũng được tính." },
+  consigne: { fr: "Choisissez la bonne orthographe.",
+    en: "Choose the correct spelling.",
+    zh: "选择正确的拼写。",
+    vi: "Chọn cách viết đúng." },
   items: [
     { type: "qcm", question: "Paul ______ un vélo.", choix: ["à", "a", "as"], r: 1,
       e: "« A » est le verbe avoir au présent." },
