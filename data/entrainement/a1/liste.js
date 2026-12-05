@@ -45,7 +45,11 @@ window.LISTE_ENTRAINEMENT.a1 = [
              { id: "orthographe-04", titre: "A / à et et / est" },
              { id: "orthographe-05", titre: "Ou / où, son / sont et les majuscules" }] },
   { titre: { fr: "Production écrite", en: "Writing", zh: "书面表达", vi: "Viết" },
-    gris: true, bientotTexte: "Bientôt disponible.", series: [] },
+    series: [{ id: "ecrire-01", titre: "Mon nouveau logement", libre: true },
+             { id: "ecrire-02", titre: "Un rendez-vous chez le médecin", libre: true },
+             { id: "ecrire-03", titre: "Mon week-end à la mer", libre: true },
+             { id: "ecrire-04", titre: "Demander un service à un voisin", libre: true },
+             { id: "ecrire-05", titre: "Mon nouveau travail", libre: true }] },
   { titre: { fr: "Production orale", en: "Speaking", zh: "口语表达", vi: "Nói" },
     renvoi: { texte: "Entraînez-vous à l'oral avec les examens blancs A1 :", lien: "../a1/production-orale.html", libelle: "DELF A1 – Production orale (examens blancs)" },
     series: [] }

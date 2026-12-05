@@ -220,7 +220,9 @@
         "{{LANGUE}}": nom ? " Pour chaque explication (corrections, notes et conseils), écris d'abord en français, puis donne la même explication en " + nom + ", pour que je comprenne bien." : ""
       };
       // split/join : le texte de l'élève est recopié tel quel, même avec des caractères comme « $ ».
-      var resultat = window.PROMPT_REDACTION_ENTR || "";
+      // Prompt selon le niveau : A1 = PROMPT_REDACTION_ENTR_A1 (jamais le prompt A2), sinon le prompt A2.
+      var resultat = niveau === "a1" ? window.PROMPT_REDACTION_ENTR_A1 : window.PROMPT_REDACTION_ENTR;
+      if (typeof resultat !== "string" || !resultat) return "";
       Object.keys(valeurs).forEach(function (cle) { resultat = resultat.split(cle).join(valeurs[cle]); });
       return resultat;
     }
@@ -236,6 +238,7 @@
       var alerte = m < min ? '<br><span class="ko">Attention : votre texte a moins de ' + min + " mots. L'IA vous le dira.</span>" : "";
       var texte = prompt();
       voir.value = texte;
+      if (!texte) { copie.innerHTML = '<span class="ko">Erreur : la consigne de correction de ce niveau est introuvable. Rien n\'a été copié.</span>'; return; }
       function ok() { copie.innerHTML = '<span class="ok">✔ Consigne copiée !</span> Collez-la maintenant dans l\'IA de votre choix.' + alerte; }
       function secours() {
         voir.closest("details").open = true;
