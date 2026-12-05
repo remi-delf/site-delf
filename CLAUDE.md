@@ -5,6 +5,9 @@ sans compte ni serveur. La progression est gardée dans le navigateur (localStor
 
 ## Au début de chaque session
 - Lire ETAT.md avant toute autre chose.
+- Vérifier que la copie de travail est à jour avec main sur GitHub
+  (sans rien modifier). Si elle ne l'est pas, le dire au propriétaire
+  en une phrase simple, et la mettre à jour seulement avec son accord écrit.
 
 ## Comment travailler avec le propriétaire du site
 - Il est débutant en informatique : français simple, phrases courtes, une étape à la fois.
