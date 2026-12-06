@@ -1,4 +1,4 @@
-# État du projet — mis à jour le 05/12/2026
+# État du projet — mis à jour le 06/12/2026
 
 ## En ligne (branche main)
 ### Accueil
@@ -68,4 +68,4 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Entraînement B1 et B2 : des fichiers existent déjà (liste à confirmer).
 
 ## Prochaine étape
-À confirmer. Proposition : production écrite A1 de l'entraînement (les 5 sujets sont reçus).
+Mettre en ligne la production écrite A1 (après ma phrase), puis choisir entre : script de vérification, retrait des prénoms dans le dépôt, section B1 de l'entraînement.
