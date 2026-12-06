@@ -42,6 +42,7 @@ sans compte ni serveur. La progression est gardée dans le navigateur (localStor
 - Toute traduction écrite par l'IA (anglais, chinois, vietnamien) est signalée :
   elle doit être relue.
 - Le dépôt peut être public : n'écrire aucune information personnelle.
+- Ne jamais écrire de prénom, nom, adresse ou autre information personnelle dans les fichiers du dépôt public, y compris dans les commentaires.
 
 ## À la fin de chaque étape
 - Proposer la mise à jour de ETAT.md (dans la conversation, sans l'écrire avant accord).

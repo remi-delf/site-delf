@@ -48,3 +48,4 @@ une question à la fois, français simple.
 - Clés localStorage : aucune nouvelle clé ni changement sans accord.
 - Prévenir avant de toucher js/progression.js, js/langues.js, css/style.css.
 - Aucune information personnelle dans les fichiers ni les messages d'envoi.
+- Ne jamais écrire de prénom, nom, adresse ou autre information personnelle dans les fichiers du dépôt public, y compris dans les commentaires.
