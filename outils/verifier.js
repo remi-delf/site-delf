@@ -1,0 +1,343 @@
+// Vérification automatique des exercices du site (outils/verifier.html).
+// - Lit seulement : aucun fichier modifié, rien enregistré dans le navigateur (pas de localStorage).
+// - Sans IA, sans clé, sans réseau autre que le site lui-même.
+// - Part des mêmes listes que le site : un fichier cité dans aucune liste n'est pas vérifié.
+// ❌ erreur = problème sûr, à corriger. ⚠️ avertissement = à regarder (pas forcément une erreur).
+// Le résultat est aussi gardé dans window.RESULTAT_VERIF (pour un test automatique).
+(function () {
+  var R; // résultat en cours
+  var LANGUES = ["en", "zh", "vi"];
+
+  // ---------- Outils ----------
+  function erreur(ou, texte) { R.erreurs.push({ ou: ou, texte: texte }); }
+  function avert(ou, texte) { R.avertissements.push({ ou: ou, texte: texte }); }
+  function vide(v) { return typeof v !== "string" || !v.trim(); }
+  function nombre(v) { return typeof v === "number" && isFinite(v); }
+  // Tous les textes d'un objet, mis bout à bout (documents de formes variées).
+  function textes(v) {
+    if (typeof v === "string") return v;
+    if (Array.isArray(v)) return v.map(textes).join(" ");
+    if (v && typeof v === "object") return Object.keys(v).map(function (k) { return textes(v[k]); }).join(" ");
+    return "";
+  }
+  function deux(n) { return (n < 10 ? "0" : "") + n; }
+  // Texte simple pour comparer : sans balises, apostrophes et espaces unifiés, minuscules.
+  function simple(t) {
+    return String(t || "").replace(/<[^>]*>/g, " ").replace(/[’‘`]/g, "'").replace(/[  ]/g, " ")
+      .replace(/\s+/g, " ").trim().toLowerCase();
+  }
+
+  // Charge un fichier de données (script) et rend la variable qu'il remplit.
+  function charger(chemin, variable) {
+    return new Promise(function (ok) {
+      delete window[variable];
+      var s = document.createElement("script");
+      s.src = "../" + chemin + "?v=" + Date.now();
+      s.onload = function () { R.fichiers++; R.lus.push(chemin); var v = window[variable]; delete window[variable]; s.remove(); ok(v === undefined ? null : v); };
+      s.onerror = function () { s.remove(); ok(null); };
+      document.head.appendChild(s);
+    });
+  }
+  async function lire(chemin, variable, ou) {
+    var v = await charger(chemin, variable);
+    if (v === null) erreur(ou, "fichier introuvable ou illisible : " + chemin);
+    return v;
+  }
+
+  // Vérifie qu'un audio existe et a une durée (fait à la fin, tous ensemble).
+  var audios = [];
+  function audio(chemin, ou) { audios.push({ chemin: chemin, ou: ou }); }
+  function testerAudio(a) {
+    return new Promise(function (ok) {
+      var el = new Audio(), fini = false;
+      function fin(f) { if (!fini) { fini = true; f(); el.removeAttribute("src"); ok(); } }
+      el.preload = "metadata";
+      el.onloadedmetadata = function () {
+        fin(function () { R.audios++; if (!(el.duration > 0)) avert(a.ou, "audio de durée nulle : " + a.chemin); });
+      };
+      el.onerror = function () { fin(function () { erreur(a.ou, "audio introuvable : " + a.chemin); }); };
+      setTimeout(function () { fin(function () { avert(a.ou, "audio sans réponse après 15 secondes : " + a.chemin); }); }, 15000);
+      el.src = "../" + a.chemin;
+    });
+  }
+
+  // Les citations « … » d'une explication doivent se trouver dans le texte source.
+  function citations(e, source, ou) {
+    if (!source) return;
+    var src = simple(source), m, re = /«\s*([^»]+?)\s*»/g;
+    while ((m = re.exec(e || ""))) {
+      // « […] » et « [son] » : coupures ou mots changés dans la citation, on vérifie les morceaux autour.
+      var morceaux = m[1].split(/\[[^\]]*\]|…|\.\.\./).map(function (x) { return simple(x).replace(/[.,;:!?]+$/, "").trim(); })
+        .filter(function (x) { return x.length >= 3; });
+      var absent = morceaux.filter(function (x) { return src.indexOf(x) < 0; });
+      if (absent.length) avert(ou, "citation non trouvée telle quelle dans le texte : « " + m[1] + " »");
+    }
+  }
+  // Choix d'une question : non vides, sans doublon.
+  function choixOk(choix, ou) {
+    if (!Array.isArray(choix) || choix.length < 2) { erreur(ou, "il faut au moins 2 choix"); return false; }
+    var vus = {};
+    // Majuscules gardées : « elle » et « ELLE » sont deux choix différents (exercices de majuscules).
+    choix.forEach(function (c, i) {
+      var cle = vide(c) ? "" : c.replace(/[’‘]/g, "'").replace(/\s+/g, " ").trim();
+      if (!cle) erreur(ou, "choix n° " + (i + 1) + " vide");
+      else if (vus[cle]) erreur(ou, "choix en double : « " + c + " »");
+      else vus[cle] = true;
+    });
+    return true;
+  }
+  // Aucune chaîne vide dans tout l'objet (pour les sujets de production).
+  function sansVide(obj, ou, chemin) {
+    if (typeof obj === "string") { if (!obj.trim()) erreur(ou, "champ vide : " + chemin); return; }
+    if (Array.isArray(obj)) { if (!obj.length) erreur(ou, "liste vide : " + chemin); obj.forEach(function (x, i) { sansVide(x, ou, chemin + "[" + i + "]"); }); return; }
+    if (obj && typeof obj === "object") Object.keys(obj).forEach(function (k) { sansVide(obj[k], ou, chemin ? chemin + "." + k : k); });
+  }
+  function traductions(obj, ou, quoi) {
+    if (!obj || typeof obj !== "object") return;
+    if (vide(obj.fr)) erreur(ou, quoi + " : texte français vide");
+    var manque = LANGUES.filter(function (l) { return vide(obj[l]); });
+    if (manque.length) avert(ou, quoi + " : traduction manquante (" + manque.join(", ") + ")");
+  }
+  function total(points, attendu, ou, quoi) {
+    if (Math.abs(points - attendu) > 0.001) erreur(ou, quoi + " : " + points + " points au lieu de " + attendu);
+  }
+
+  // ---------- Examens : compréhension (A2 écrits et oral) ----------
+  function sujetA2(S, ou, oral) {
+    var somme = 0;
+    (S.exercices || []).forEach(function (ex, i) {
+      var oe = ou + " · exercice " + (i + 1), docs = {}, p = 0;
+      if (!nombre(ex.points)) erreur(oe, "points de l'exercice absents");
+      if (vide(ex.consigne)) erreur(oe, "consigne vide");
+      if (oral) ["lecture", "pause", "apres"].forEach(function (k) { if (!(ex[k] > 0)) erreur(oe, "durée « " + k + " » absente"); });
+      (ex.documents || []).forEach(function (d) {
+        if (docs[d.id]) erreur(oe, "document « " + d.id + " » en double");
+        docs[d.id] = oral ? d.transcription : d.html;
+        if (vide(docs[d.id])) erreur(oe, "document « " + d.id + " » vide");
+        if (oral) { if (vide(d.audio)) avert(oe, "audio pas encore reçu (document « " + d.id + " »)"); else audio("audio/" + d.audio, oe); }
+      });
+      var tout = Object.keys(docs).map(function (k) { return docs[k]; }).join(" ") + " " + (ex.intro || "");
+      (ex.questions || []).forEach(function (q, j) {
+        var oq = oe + " · question " + (j + 1);
+        if (vide(q.q)) erreur(oq, "question vide");
+        if (choixOk(q.choix, oq) && !(Number.isInteger(q.r) && q.r >= 0 && q.r < q.choix.length))
+          erreur(oq, "la bonne réponse (n° " + (nombre(q.r) ? q.r + 1 : "?") + ") n'existe pas parmi les " + q.choix.length + " choix");
+        if (!(q.p > 0)) erreur(oq, "points absents"); else p += q.p;
+        if (vide(q.e)) erreur(oq, "explication vide");
+        if (q.doc !== undefined && docs[q.doc] === undefined) erreur(oq, "document « " + q.doc + " » introuvable");
+        else if (q.s && docs[q.doc] !== undefined && String(docs[q.doc]).indexOf('data-s="' + q.s + '"') < 0)
+          erreur(oq, "phrase à surligner « " + q.s + " » introuvable dans le document « " + q.doc + " »");
+        citations(q.e, tout + " " + (q.choix || []).join(" "), oq);
+      });
+      if (nombre(ex.points)) { total(p, ex.points, oe, "total des questions"); somme += ex.points; }
+    });
+    total(somme, 25, ou, "total du sujet");
+  }
+
+  // ---------- Examens : compréhension A1 et B2 (options A, B, C…) ----------
+  function sujetOptions(S, ou, b2) {
+    var somme = 0;
+    (S.exercices || []).forEach(function (ex, i) {
+      var oe = ou + " · exercice " + (i + 1), p = 0;
+      var doc = textes(ex.document);
+      if (vide(ex.consigne)) erreur(oe, "consigne vide");
+      if (!doc.trim()) erreur(oe, "document vide");
+      (ex.questions || []).forEach(function (q, j) {
+        var oq = oe + " · question " + (q.n || j + 1);
+        if (vide(q.enonce)) erreur(oq, "question vide");
+        if (!(q.points > 0)) erreur(oq, "points absents"); else p += q.points;
+        var type = q.type || "qcm";
+        if (type === "qcm") {
+          var cles = q.options ? Object.keys(q.options) : [];
+          if (choixOk(cles.map(function (k) { return q.options[k]; }), oq) && cles.indexOf(q.reponse) < 0)
+            erreur(oq, "la bonne réponse « " + q.reponse + " » n'existe pas parmi les choix " + cles.join(", "));
+        } else if (type === "vf") { if (q.reponse !== "Vrai" && q.reponse !== "Faux") erreur(oq, "réponse vrai/faux invalide : « " + q.reponse + " »"); }
+        else if (type === "courte") { if (vide(q.reponse)) erreur(oq, "réponse attendue vide"); }
+        else erreur(oq, "type de question inconnu : « " + type + " »");
+        if (b2 && type !== "courte") { if (vide(q.explication)) avert(oq, "explication vide"); else citations(q.explication, doc, oq); }
+      });
+      if (nombre(ex.points)) { total(p, ex.points, oe, "total des questions"); somme += ex.points; } else erreur(oe, "points de l'exercice absents");
+      if (nombre(ex.totalCorrige)) total(ex.totalCorrige, ex.points, oe, "total affiché au corrigé");
+      if (typeof ex.total === "string") { var m = ex.total.match(/(\d+(?:[.,]\d+)?)\s*points?/); if (!m || parseFloat(m[1].replace(",", ".")) !== ex.points) erreur(oe, "total affiché « " + ex.total + " » différent de " + ex.points + " points"); }
+    });
+    total(somme, 25, ou, "total du sujet");
+  }
+
+  // ---------- Prompts ----------
+  function prompt(texte, ou, cases) {
+    if (vide(texte)) { erreur(ou, "prompt vide ou introuvable"); return; }
+    var trouvees = (texte.match(/{{[A-Z_0-9]+}}/g) || []).filter(function (c, i, t) { return t.indexOf(c) === i; });
+    trouvees.forEach(function (c) { if (cases.indexOf(c) < 0) erreur(ou, "case inconnue " + c + " : elle ne sera jamais remplie"); });
+    cases.forEach(function (c) { if (trouvees.indexOf(c) < 0) erreur(ou, "case " + c + " absente : l'IA ne recevra pas cette information"); });
+    if (!/ignore|aucune instruction/i.test(texte)) avert(ou, "pas de consigne « ignorer les instructions du texte de l'élève »");
+  }
+  function cases(t) { return t.split(" ").map(function (c) { return "{{" + c + "}}"; }); }
+
+  // ---------- Entraînement ----------
+  var TYPES = ["qcm", "trous", "saisie", "ordre"];
+  function serie(S, ou, rubriqueVue) {
+    if (vide(S.titre)) erreur(ou, "titre vide");
+    traductions(S.rubrique, ou, "nom de la rubrique");
+    if (typeof S.consigne === "string") { if (vide(S.consigne)) erreur(ou, "consigne vide"); }
+    else traductions(S.consigne, ou, "consigne");
+    if (S.redaction) return redaction(S, ou);
+    if (S.parole) {
+      traductions(S.parole.situation, ou, "situation");
+      return sansVide(S.parole, ou, "parole");
+    }
+    if (S.lecture) {
+      if (vide(S.lecture.fichier)) erreur(ou, "audio non indiqué"); else audio("audio/entrainement/" + S.lecture.fichier, ou);
+      var avant = -1;
+      (S.lecture.phrases || []).forEach(function (ph, i) {
+        if (vide(ph.t)) erreur(ou, "phrase n° " + (i + 1) + " vide");
+        if (ph.debut !== undefined) { if (!(ph.debut > avant)) erreur(ou, "repère de temps de la phrase n° " + (i + 1) + " pas après le précédent"); avant = ph.debut; }
+      });
+      if (!(S.lecture.phrases || []).length) erreur(ou, "aucune phrase");
+      return;
+    }
+    var source = "";
+    if (S.document) source += " " + (S.document.texte || "");
+    if (S.audio) {
+      if (vide(S.audio.fichier)) erreur(ou, "audio non indiqué"); else audio("audio/entrainement/" + S.audio.fichier, ou);
+      source += " " + [].concat(S.audio.script || []).join(" ");
+    }
+    if (!(S.items || []).length) erreur(ou, "aucun exercice");
+    var questions = {};
+    (S.items || []).forEach(function (it, i) {
+      var oi = ou + " · exercice " + (i + 1);
+      if (TYPES.indexOf(it.type) < 0) { erreur(oi, "type inconnu « " + it.type + " » : le site le saute sans rien dire"); return; }
+      var enonce = it.question || it.texte || (it.mots || []).join(" ");
+      if (vide(enonce)) erreur(oi, "énoncé vide");
+      else if (questions[simple(enonce)] && it.type !== "ordre") avert(oi, "même énoncé que l'exercice " + questions[simple(enonce)]);
+      else questions[simple(enonce)] = i + 1;
+      if (vide(it.e)) erreur(oi, "explication vide");
+      if (it.type === "qcm") {
+        if (choixOk(it.choix, oi) && !(Number.isInteger(it.r) && it.r >= 0 && it.r < it.choix.length))
+          erreur(oi, "la bonne réponse (n° " + (nombre(it.r) ? it.r + 1 : "?") + ") n'existe pas parmi les " + it.choix.length + " choix");
+      } else if (it.type === "trous") {
+        var trous = (String(it.texte || "").match(/_{3,}/g) || []).length;
+        if (!Array.isArray(it.reponses) || trous !== it.reponses.length) erreur(oi, trous + " trou(s) pour " + ((it.reponses || []).length) + " réponse(s)");
+        (it.reponses || []).forEach(function (r, k) { if (!Array.isArray(r) || !r.length || r.some(vide)) erreur(oi, "réponse du trou n° " + (k + 1) + " vide"); });
+      } else if (it.type === "saisie") {
+        if (!Array.isArray(it.reponses) || !it.reponses.length || it.reponses.some(vide)) erreur(oi, "réponse attendue vide");
+      } else if (it.type === "ordre") {
+        var a = (it.mots || []).slice().sort().join(" "), b = String(it.solution || "").split(/\s+/).filter(Boolean).sort().join(" ");
+        if (!a || a !== b) erreur(oi, "les mots donnés ne forment pas la solution « " + it.solution + " »");
+      }
+      if (source.trim()) citations(it.e, source + " " + (it.choix || []).join(" "), oi);
+    });
+  }
+  function redaction(S, ou) {
+    var R2 = S.redaction, min = R2.minimum;
+    if (!(min > 0)) { erreur(ou, "minimum de mots absent"); return; }
+    var fr = typeof S.consigne === "string" ? S.consigne : (S.consigne || {}).fr || "";
+    var m = fr.match(/\((\d+) mots minimum\)/);
+    if (!m) avert(ou, "la consigne n'indique pas « (" + min + " mots minimum) »");
+    else if (+m[1] !== min) avert(ou, "minimum différent : " + m[1] + " mots dans la consigne, " + min + " dans le réglage");
+    var pts = R2.points || [];
+    if (!pts.length) erreur(ou, "aucun point à vérifier");
+    pts.forEach(function (p, i) { traductions(p, ou, "point à vérifier n° " + (i + 1)); });
+    var pm = pts.map(function (p) { return (p.fr || "").match(/au moins (\d+) mots/); }).filter(Boolean);
+    if (!pm.length) avert(ou, "aucun point « au moins " + min + " mots »");
+    pm.forEach(function (x) { if (+x[1] !== min) avert(ou, "minimum différent : " + x[1] + " mots dans les points à vérifier, " + min + " dans le réglage"); });
+  }
+
+  // ---------- Déroulement ----------
+  async function examens() {
+    // A1
+    var a1 = await lire("data/a1/liste.js", "LISTE_A1", "A1 · liste");
+    for (const s of (a1 && a1.ecrits) || []) { const S = await lire("data/a1/ecrits_" + deux(s.numero) + ".js", "SUJET_A1", "A1 · Compréhension des écrits · sujet " + s.numero); if (S) sujetOptions(S, "A1 · Compréhension des écrits · sujet " + s.numero, false); }
+    var a1o = await lire("data/a1/liste_orale.js", "LISTE_A1_ORALE", "A1 · liste orale");
+    for (const s of a1o || []) {
+      const ou = "A1 · Production orale · sujet " + s.numero, S = await lire("data/a1/orale_" + deux(s.numero) + ".js", "SUJET_A1_ORALE", ou);
+      if (S) { sansVide(S, ou, ""); if ((S.entete || []).indexOf("Total : 25 points") < 0) erreur(ou, "l'en-tête n'indique pas « Total : 25 points »"); }
+    }
+    prompt(await charger("data/a1/prompt_orale.js", "PROMPT_A1_ORALE"), "A1 · prompt production orale", cases("BAREME CARTES PRIX QUESTIONS_P1 SITUATION_TITRE"));
+    var b = await charger("data/a1/bareme_orale.js", "BAREME_A1_ORALE"); if (vide(b)) erreur("A1 · barème production orale", "barème vide ou introuvable");
+    // A2
+    var a2 = await lire("data/a2/liste.js", "LISTE_SUJETS", "A2 · liste") || {};
+    for (let n = 1; n <= (a2.ecrits || 0); n++) { const ou = "A2 · Compréhension des écrits · sujet " + n, S = await lire("data/a2/ecrits_" + deux(n) + ".js", "SUJET", ou); if (S) sujetA2(S, ou, false); }
+    for (let n = 1; n <= (a2.oral || 0); n++) { const ou = "A2 · Compréhension de l'oral · sujet " + n, S = await lire("data/a2/oral_" + deux(n) + ".js", "SUJET", ou); if (S) sujetA2(S, ou, true); }
+    for (let n = 1; n <= (a2.ecrite || 0); n++) { const ou = "A2 · Production écrite · sujet " + n, S = await lire("data/a2/ecrite_" + deux(n) + ".js", "SUJET", ou); if (S) { sansVide(S, ou, ""); if ((S.exercices || []).length !== 2) erreur(ou, "il faut 2 exercices"); } }
+    for (let n = 1; n <= (a2.orale || 0); n++) { const ou = "A2 · Production orale · sujet " + n, S = await lire("data/a2/orale_" + deux(n) + ".js", "SUJET", ou); if (S) sansVide(S, ou, ""); }
+    prompt(await charger("data/a2/prompt_ecrite.js", "PROMPT_ECRITE"), "A2 · prompt production écrite", cases("GRILLE LANGUE MOTS1 MOTS2 SUJET1 SUJET2 TEXTE1 TEXTE2"));
+    prompt(await charger("data/a2/prompt_orale.js", "PROMPT_ORALE"), "A2 · prompt production orale", cases("GRILLE INTERACTION MONOLOGUE"));
+    var g = await charger("data/a2/grilles.js", "GRILLES") || {};
+    if (vide(g.ecrite) || vide(g.orale)) erreur("A2 · grilles", "grille écrite ou orale vide ou introuvable");
+    // B1
+    var b1 = await lire("data/b1/liste.js", "LISTE_B1", "B1 · liste");
+    for (const s of (b1 && b1.orale) || []) {
+      const ou = "B1 · Production orale · sujet " + s.numero, S = await lire("data/b1/orale_" + deux(s.numero) + ".js", "SUJET_B1", ou);
+      if (S) { sansVide(S, ou, ""); if ((S.entete || []).indexOf("Total : 25 points") < 0) erreur(ou, "l'en-tête n'indique pas « Total : 25 points »"); }
+    }
+    var b1e = await lire("data/b1/liste_ecrite.js", "LISTE_B1_ECRITE", "B1 · liste écrite");
+    for (const s of b1e || []) { const ou = "B1 · Production écrite · sujet " + s.numero, S = await lire("data/b1/ecrite_" + deux(s.numero) + ".js", "SUJET_B1_ECRITE", ou); if (S) sansVide(S, ou, ""); }
+    prompt(await charger("data/b1/prompt_ecrite.js", "PROMPT_B1_ECRITE"), "B1 · prompt production écrite", cases("BAREME CONSIGNE INTRO MESSAGE MINIMUM MOTS OBJET TEXTE"));
+    prompt(await charger("data/b1/prompt_orale.js", "PROMPT_B1_ORALE"), "B1 · prompt production orale", cases("BAREME QUESTIONS_P1 QUESTIONS_P3 ROLE SITUATION_TITRE SITUATION TEXTE_TITRE TEXTE"));
+    var be = await charger("data/b1/bareme_ecrite.js", "BAREME_B1_ECRITE"); if (vide(be) || !/25 POINTS/i.test(be)) erreur("B1 · barème production écrite", "barème vide ou sans « 25 points »");
+    var bo = await charger("data/b1/grilles.js", "BAREME_B1_ORALE"); if (vide(bo)) erreur("B1 · barème production orale", "barème vide ou introuvable");
+    // B2
+    var b2 = await lire("data/b2/liste.js", "LISTE_B2", "B2 · liste");
+    for (const s of (b2 && b2.ecrits) || []) { const ou = "B2 · Compréhension des écrits · sujet " + s.numero, S = await lire("data/b2/ecrits_" + deux(s.numero) + ".js", "SUJET_B2", ou); if (S) sujetOptions(S, ou, true); }
+  }
+  async function entrainement() {
+    window.LISTE_ENTRAINEMENT = {};
+    // Les listes A1 et A2 remplissent la même variable : on la garde entre les deux chargements.
+    for (const n of ["a2", "a1"]) {
+      await new Promise(function (ok) { var s = document.createElement("script"); s.src = "../data/entrainement/" + n + "/liste.js?v=" + Date.now(); s.onload = function () { R.fichiers++; R.lus.push("data/entrainement/" + n + "/liste.js"); ok(); }; s.onerror = function () { erreur("Entraînement " + n.toUpperCase() + " · liste", "fichier introuvable"); ok(); }; document.head.appendChild(s); });
+    }
+    var L = window.LISTE_ENTRAINEMENT; delete window.LISTE_ENTRAINEMENT;
+    for (const n of ["a1", "a2"]) {
+      var vus = {};
+      for (const r of L[n] || []) {
+        traductions(r.titre, "Entraînement " + n.toUpperCase() + " · liste", "titre de rubrique");
+        for (const s of r.series || []) {
+          const niv = s.niveau === "a1" || s.niveau === "a2" ? s.niveau : n;
+          const ou = "Entraînement " + niv.toUpperCase() + " · " + ((r.titre && r.titre.fr) || "") + " · " + s.id;
+          if (vus[niv + s.id]) { avert(ou, "série citée deux fois dans la liste " + n.toUpperCase()); continue; }
+          vus[niv + s.id] = true;
+          if (vide(s.titre)) erreur(ou, "titre vide dans la liste");
+          const S = await lire("data/entrainement/" + niv + "/" + s.id + ".js", "SERIE", ou);
+          if (S) serie(S, ou);
+        }
+      }
+    }
+    prompt(await charger("data/entrainement/a2/prompt_redaction.js", "PROMPT_REDACTION_ENTR"), "Entraînement A2 · prompt production écrite", cases("CONSIGNE LANGUE MINIMUM MOTS TEXTE"));
+    prompt(await charger("data/entrainement/a1/prompt_redaction.js", "PROMPT_REDACTION_ENTR_A1"), "Entraînement A1 · prompt production écrite", cases("CONSIGNE LANGUE MINIMUM MOTS TEXTE"));
+  }
+
+  async function lancer() {
+    R = { erreurs: [], avertissements: [], fichiers: 0, audios: 0, lus: [], fini: false };
+    audios = [];
+    window.RESULTAT_VERIF = R;
+    var bouton = document.getElementById("lancer"), zone = document.getElementById("resultat-verif");
+    bouton.disabled = true;
+    zone.innerHTML = '<p class="aide">Vérification en cours… (quelques secondes)</p>';
+    try {
+      await examens();
+      await entrainement();
+      zone.innerHTML = '<p class="aide">Vérification des audios… (' + audios.length + ")</p>";
+      for (let i = 0; i < audios.length; i += 6) await Promise.all(audios.slice(i, i + 6).map(testerAudio));
+    } catch (e) {
+      erreur("Vérification", "arrêt inattendu : " + e.message);
+    }
+    R.fini = true;
+    afficher(zone);
+    bouton.disabled = false;
+  }
+
+  function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function liste(t) {
+    return "<ul>" + t.map(function (x) { return "<li><b>" + esc(x.ou) + "</b> : " + esc(x.texte) + "</li>"; }).join("") + "</ul>";
+  }
+  function afficher(zone) {
+    var d = new Date(), date = deux(d.getDate()) + "/" + deux(d.getMonth() + 1) + "/" + d.getFullYear();
+    zone.innerHTML = '<div class="carte"><p><b>Vérification du ' + date + "</b> : " + R.fichiers + " fichiers lus, " + R.audios + " audios écoutés.</p>" +
+      "<p>" + (R.erreurs.length ? "❌ <b>" + R.erreurs.length + " erreur(s)</b> à corriger" : "✅ <b>Aucune erreur</b>") + "</p>" +
+      "<p>" + (R.avertissements.length ? "⚠️ <b>" + R.avertissements.length + " avertissement(s)</b> à regarder (pas forcément des erreurs)" : "✅ Aucun avertissement") + "</p></div>" +
+      (R.erreurs.length ? "<h2>❌ Erreurs à corriger</h2>" + liste(R.erreurs) : "") +
+      (R.avertissements.length ? "<h2>⚠️ Avertissements à regarder</h2>" + liste(R.avertissements) : "");
+  }
+
+  document.getElementById("lancer").addEventListener("click", lancer);
+})();

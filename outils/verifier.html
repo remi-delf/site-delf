@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Vérification des exercices (outil)</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<main>
+  <a class="retour" href="../index.html">← Accueil</a>
+  <h1>Vérification des exercices</h1>
+  <p class="sub">Outil pour le propriétaire du site : il relit tous les exercices et signale les problèmes. Il ne modifie rien.</p>
+
+  <div class="encadre">
+    <p><b>Ce que la page vérifie :</b> bonnes réponses présentes parmi les choix, champs vides, doublons,
+    total des points (25 par sujet de compréhension), documents et phrases cités, audios présents,
+    traductions présentes, minimum de mots, cases des prompts.</p>
+    <p><b>Ce qu'elle ne peut pas vérifier :</b> la qualité du français, le niveau, le sens des réponses,
+    le contenu des audios (prononciation) et la justesse des traductions.</p>
+  </div>
+
+  <p><button type="button" id="lancer">Lancer la vérification</button></p>
+  <div id="resultat-verif" aria-live="polite"></div>
+</main>
+<footer class="avertissement">Site d'entraînement indépendant, non officiel, sans lien avec France Éducation international. Les sujets sont originaux, créés avec l'aide de l'IA et relus.</footer>
+<script src="verifier.js"></script>
+</body>
+</html>
