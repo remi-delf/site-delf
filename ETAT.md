@@ -26,8 +26,11 @@ Les productions écrites et orales se corrigent avec une IA (bouton « Copier le
 | 5 | Grammaire | 5 séries | 1 série |
 | 6 | Conjugaison | 5 séries | 1 série |
 | 7 | Orthographe | 5 séries | 1 série |
-| 8 | Production écrite | bientôt | 1 sujet (bouton IA) |
+| 8 | Production écrite | 5 sujets (bouton IA) | 1 sujet (bouton IA) |
 | 9 | Production orale | lien vers les examens blancs A1 | bientôt |
+
+### Outils pour Claude
+- Skill ajouter-sujets (étapes pour ajouter des sujets d'examen blanc).
 
 ### Clés localStorage utilisées (ne pas renommer)
 delf-progression, delf-langue, delf-brouillon-a2-ecrite-N-i, delf-entrainement,
@@ -41,8 +44,6 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
   écrit du propriétaire.
 
 ## Reste à faire
-- Entraînement A1 : production écrite (5 sujets reçus ; il faut un prompt A1, charger
-  le prompt selon le niveau, et décider des traductions).
 - Entraînement A1 : compréhension orale (séries 1 à 5 et 3 exercices « objets cités »,
   avec leurs audios : pas encore enregistrés).
 - Entraînement B1 : section complète (9 rubriques), contenus à rassembler et vérifier.
@@ -50,6 +51,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
   C1 et C2.
 - Bouton « Reprendre » (étape 2) : à refaire.
 - Relecture des traductions anglais, chinois, vietnamien par des locuteurs.
+- Relire les traductions de la production écrite A1 (entraînement, 5 sujets).
 - Écouter et lire : ajouter des repères de temps si le texte est décalé
   (à confirmer après test à l'oreille).
 - Compréhension des écrits A1 (examens) : le corrigé n'a pas d'explications
