@@ -63,6 +63,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
   (sujet 1 ex. 1 q. 4, sujet 2 ex. 1 q. 1, sujet 8 ex. 1 q. 2) : à rendre exactes ou à laisser.
 - Entraînement A2 : data/entrainement/a2/parler-01.js existe mais n'est cité dans aucune
   liste (production orale A2 « bientôt »).
+- Prénom encore présent dans les commentaires de 116 fichiers (data/) : à retirer ou à laisser.
 
 ## Contenus prêts hors du dépôt (déclarés par le propriétaire, non vérifiés par Claude)
 - Production orale B2 : 5 sujets d'examen blanc.

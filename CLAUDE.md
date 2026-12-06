@@ -41,7 +41,7 @@ sans compte ni serveur. La progression est gardée dans le navigateur (localStor
 - Aucune aide ni traduction dans les examens blancs (sauf l'avertissement en bas de page).
 - Toute traduction écrite par l'IA (anglais, chinois, vietnamien) est signalée :
   elle doit être relue.
-- Le dépôt peut être public : n'écrire aucune information personnelle.
+- Le dépôt est public : n'écrire aucune information personnelle.
 - Ne jamais écrire de prénom, nom, adresse ou autre information personnelle dans les fichiers du dépôt public, y compris dans les commentaires.
 
 ## À la fin de chaque étape
