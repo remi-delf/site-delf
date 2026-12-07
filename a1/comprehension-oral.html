@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DELF A1 – Compréhension de l'oral</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<main>
+  <a class="retour" id="retour" href="../index.html#a1">← Accueil</a>
+  <h1>DELF A1 – Compréhension de l'oral</h1>
+  <p class="sub" id="sous-titre">Examen blanc · choisissez un sujet.</p>
+
+  <details class="encadre rappel" id="rappel" open>
+    <summary>Comment se passe l'épreuve ?</summary>
+    <ul>
+      <li><b>Durée :</b> 20 minutes environ. <b>5 exercices</b>, <b>25 points</b>.</li>
+      <li><b>Documents :</b> messages sur un répondeur, annonces, petits dialogues de la vie de tous les jours.</li>
+      <li><b>Déroulé :</b> pour chaque document, vous avez un temps pour lire les questions. Puis vous entendez le document <b>deux fois</b>, avec une pause entre les deux écoutes pour répondre.</li>
+      <li><b>Questions :</b> choisir la bonne réponse (A, B ou C), associer un dialogue à une situation, dire si un objet est cité (oui ou non).</li>
+      <li><b>Conseils :</b>
+        <ul>
+          <li>Lisez bien les questions avant l'écoute : elles vous disent quoi écouter.</li>
+          <li>Vous n'avez pas besoin de comprendre tous les mots.</li>
+          <li>Faites attention aux chiffres, aux heures, aux jours et aux lieux.</li>
+          <li>Répondez à toutes les questions : une réponse fausse n'enlève pas de points.</li>
+        </ul>
+      </li>
+    </ul>
+  </details>
+
+  <!-- Vue 1 : la liste des sujets (adresse sans ?sujet=) -->
+  <section id="vue-liste" hidden>
+    <h2>Les sujets</h2>
+    <ol class="liste-sujets" id="liste"></ol>
+  </section>
+
+  <!-- Vue 2 : un sujet (adresse avec ?sujet=1, ?sujet=2…) -->
+  <section id="vue-sujet" hidden>
+    <p class="aide">Mettez le son ou des écouteurs. Comme à l'examen, vous entendez chaque document deux fois, et la correction arrive après la deuxième écoute.</p>
+
+    <div id="app"></div>
+
+    <div id="total">Score total : 0</div>
+
+    <div id="fin" class="encadre" hidden>
+      <p class="resultat">Sujet terminé ! Votre note : <span id="resultat"></span></p>
+      <p class="boutons">
+        <a class="bouton" id="suivant" href="#">Sujet suivant</a>
+        <a class="bouton" href="comprehension-oral.html">Retour à la liste</a>
+      </p>
+      <p id="dernier" hidden>C'est le dernier sujet pour l'instant.</p>
+      <p><button class="secondaire" id="recommencer">Recommencer ce sujet</button></p>
+    </div>
+  </section>
+</main>
+<script src="../data/a1/liste_comprehension_oral.js"></script>
+<script src="../js/progression.js"></script>
+<script src="../js/a1/comprehension-oral.js"></script>
+<script src="../js/langues.js"></script>
+</body>
+</html>

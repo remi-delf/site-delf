@@ -102,8 +102,9 @@
     if (Math.abs(points - attendu) > 0.001) erreur(ou, quoi + " : " + points + " points au lieu de " + attendu);
   }
 
-  // ---------- Examens : compréhension (A2 écrits et oral) ----------
-  function sujetA2(S, ou, oral) {
+  // ---------- Examens : compréhension (A2 écrits et oral, A1 oral) ----------
+  // sansExplication (A1 oral) : pas de phrase d'explication, mais une phrase surlignée obligatoire.
+  function sujetA2(S, ou, oral, sansExplication) {
     var somme = 0;
     (S.exercices || []).forEach(function (ex, i) {
       var oe = ou + " · exercice " + (i + 1), docs = {}, p = 0;
@@ -123,7 +124,8 @@
         if (choixOk(q.choix, oq) && !(Number.isInteger(q.r) && q.r >= 0 && q.r < q.choix.length))
           erreur(oq, "la bonne réponse (n° " + (nombre(q.r) ? q.r + 1 : "?") + ") n'existe pas parmi les " + q.choix.length + " choix");
         if (!(q.p > 0)) erreur(oq, "points absents"); else p += q.p;
-        if (vide(q.e)) erreur(oq, "explication vide");
+        if (sansExplication) { if (vide(q.s)) erreur(oq, "phrase à surligner absente"); }
+        else if (vide(q.e)) erreur(oq, "explication vide");
         if (q.doc !== undefined && docs[q.doc] === undefined) erreur(oq, "document « " + q.doc + " » introuvable");
         else if (q.s && docs[q.doc] !== undefined && String(docs[q.doc]).indexOf('data-s="' + q.s + '"') < 0)
           erreur(oq, "phrase à surligner « " + q.s + " » introuvable dans le document « " + q.doc + " »");
@@ -252,6 +254,8 @@
       const ou = "A1 · Production orale · sujet " + s.numero, S = await lire("data/a1/orale_" + deux(s.numero) + ".js", "SUJET_A1_ORALE", ou);
       if (S) { sansVide(S, ou, ""); if ((S.entete || []).indexOf("Total : 25 points") < 0) erreur(ou, "l'en-tête n'indique pas « Total : 25 points »"); }
     }
+    var a1co = await lire("data/a1/liste_comprehension_oral.js", "LISTE_A1_COMPREHENSION_ORAL", "A1 · liste compréhension de l'oral");
+    for (const n of a1co || []) { const ou = "A1 · Compréhension de l'oral · sujet " + n, S = await lire("data/a1/comprehension_oral_" + deux(n) + ".js", "SUJET_A1_COMPREHENSION_ORAL", ou); if (S) sujetA2(S, ou, true, true); }
     prompt(await charger("data/a1/prompt_orale.js", "PROMPT_A1_ORALE"), "A1 · prompt production orale", cases("BAREME CARTES PRIX QUESTIONS_P1 SITUATION_TITRE"));
     var b = await charger("data/a1/bareme_orale.js", "BAREME_A1_ORALE"); if (vide(b)) erreur("A1 · barème production orale", "barème vide ou introuvable");
     // A2
