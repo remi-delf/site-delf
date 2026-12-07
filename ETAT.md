@@ -1,4 +1,4 @@
-# État du projet — mis à jour le 06/12/2026
+# État du projet — mis à jour le 07/12/2026
 
 ## En ligne (branche main)
 ### Accueil
@@ -9,12 +9,15 @@
 ### Préparer le DELF (examens blancs)
 | Niveau | Compréhension de l'oral | Compréhension des écrits | Production écrite | Production orale |
 |---|---|---|---|---|
-| A1 | bientôt | 3 sujets | bientôt | 5 sujets |
+| A1 | 3 sujets (24 audios) | 3 sujets | bientôt | 5 sujets |
 | A2 | 2 sujets | 9 sujets | 10 sujets | 10 sujets |
 | B1 | bientôt | bientôt | 5 sujets | 5 sujets |
 | B2 | bientôt | 5 sujets | bientôt | bientôt |
 
 Les productions écrites et orales se corrigent avec une IA (bouton « Copier le prompt »).
+
+Compréhension de l'oral A1 : 3 examens blancs (a1/comprehension-oral.html), scores dans
+delf-progression « a1-oral ». Pas encore de carte sur l'accueil : page ouverte seulement par lien direct.
 
 ### Apprendre et s'entraîner (entrainement/index.html, #a1 ou #a2 ; A2 par défaut)
 | # | Rubrique | A1 | A2 |
@@ -50,7 +53,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Entraînement A1 : compréhension orale (séries 1 à 5 et 3 exercices « objets cités »,
   avec leurs audios : pas encore enregistrés).
 - Entraînement B1 : section complète (9 rubriques), contenus à rassembler et vérifier.
-- Examens blancs manquants : A1 (oral, écrit), B1 (oral, écrits), B2 (oral, écrit, orale),
+- Examens blancs manquants : A1 (écrit), B1 (oral, écrits), B2 (oral, écrit, orale),
   C1 et C2.
 - Bouton « Reprendre » (étape 2) : à refaire.
 - Relecture des traductions anglais, chinois, vietnamien par des locuteurs.
@@ -67,10 +70,9 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 
 ## Contenus prêts hors du dépôt (déclarés par le propriétaire, non vérifiés par Claude)
 - Production orale B2 : 5 sujets d'examen blanc.
-- Compréhension orale A1 : textes de 3 examens blancs, 3 exercices « objets cités »
-  et 5 séries. Audios pas encore reçus.
+- Compréhension orale A1 : 3 exercices « objets cités » et 5 séries d'entraînement. Audios reçus.
 - Écouter et lire : textes B1 et B2. Audios à faire.
 - Entraînement B1 et B2 : des fichiers existent déjà (liste à confirmer).
 
 ## Prochaine étape
-Mettre en ligne la consigne « ignorer les instructions » des 5 prompts (après ma phrase), puis choisir entre : retrait des prénoms dans le dépôt, section B1 de l'entraînement.
+Carte « Compréhension de l'oral » A1 sur l'accueil (branche accueil-a1-oral).
