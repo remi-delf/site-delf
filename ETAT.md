@@ -17,7 +17,7 @@
 Les productions écrites et orales se corrigent avec une IA (bouton « Copier le prompt »).
 
 Compréhension de l'oral A1 : 3 examens blancs (a1/comprehension-oral.html), scores dans
-delf-progression « a1-oral ». Pas encore de carte sur l'accueil : page ouverte seulement par lien direct.
+delf-progression « a1-oral ».
 
 ### Apprendre et s'entraîner (entrainement/index.html, #a1 ou #a2 ; A2 par défaut)
 | # | Rubrique | A1 | A2 |
@@ -73,4 +73,4 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Entraînement B1 et B2 : des fichiers existent déjà (liste à confirmer).
 
 ## Prochaine étape
-Carte « Compréhension de l'oral » A1 sur l'accueil (branche accueil-a1-oral).
+Fichiers B1 à recevoir et à analyser. Plus tard : enlever le prénom du dépôt public, relire les traductions.
