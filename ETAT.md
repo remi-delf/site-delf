@@ -23,7 +23,7 @@ delf-progression « a1-oral ». Pas encore de carte sur l'accueil : page ouverte
 | # | Rubrique | A1 | A2 |
 |---|---|---|---|
 | 1 | Compréhension écrite | 5 séries | 7 séries |
-| 2 | Compréhension orale | bientôt | 2 séries (audios) |
+| 2 | Compréhension orale | 5 séries + 3 objets cités (audios) | 2 séries (audios) |
 | 3 | Écouter et lire | 5 textes | 8 textes |
 | 4 | Vocabulaire | 5 séries | 1 série |
 | 5 | Grammaire | 5 séries | 1 série |
@@ -50,14 +50,13 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
   écrit du propriétaire.
 
 ## Reste à faire
-- Entraînement A1 : compréhension orale (séries 1 à 5 et 3 exercices « objets cités »,
-  avec leurs audios : pas encore enregistrés).
 - Entraînement B1 : section complète (9 rubriques), contenus à rassembler et vérifier.
 - Examens blancs manquants : A1 (écrit), B1 (oral, écrits), B2 (oral, écrit, orale),
   C1 et C2.
 - Bouton « Reprendre » (étape 2) : à refaire.
 - Relecture des traductions anglais, chinois, vietnamien par des locuteurs.
 - Relire les traductions de la production écrite A1 (entraînement, 5 sujets).
+- Relire les traductions des consignes de la compréhension orale A1 (entraînement, 2 consignes).
 - Écouter et lire : ajouter des repères de temps si le texte est décalé
   (à confirmer après test à l'oreille).
 - Compréhension des écrits A1 (examens) : le corrigé n'a pas d'explications
@@ -70,7 +69,6 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 
 ## Contenus prêts hors du dépôt (déclarés par le propriétaire, non vérifiés par Claude)
 - Production orale B2 : 5 sujets d'examen blanc.
-- Compréhension orale A1 : 3 exercices « objets cités » et 5 séries d'entraînement. Audios reçus.
 - Écouter et lire : textes B1 et B2. Audios à faire.
 - Entraînement B1 et B2 : des fichiers existent déjà (liste à confirmer).
 
