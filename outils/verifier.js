@@ -288,12 +288,12 @@
   }
   async function entrainement() {
     window.LISTE_ENTRAINEMENT = {};
-    // Les listes A1 et A2 remplissent la même variable : on la garde entre les deux chargements.
-    for (const n of ["a2", "a1"]) {
+    // Les listes A1, A2 et B1 remplissent la même variable : on la garde entre les chargements.
+    for (const n of ["a2", "a1", "b1"]) {
       await new Promise(function (ok) { var s = document.createElement("script"); s.src = "../data/entrainement/" + n + "/liste.js?v=" + Date.now(); s.onload = function () { R.fichiers++; R.lus.push("data/entrainement/" + n + "/liste.js"); ok(); }; s.onerror = function () { erreur("Entraînement " + n.toUpperCase() + " · liste", "fichier introuvable"); ok(); }; document.head.appendChild(s); });
     }
     var L = window.LISTE_ENTRAINEMENT; delete window.LISTE_ENTRAINEMENT;
-    for (const n of ["a1", "a2"]) {
+    for (const n of ["a1", "a2", "b1"]) {
       var vus = {};
       for (const r of L[n] || []) {
         traductions(r.titre, "Entraînement " + n.toUpperCase() + " · liste", "titre de rubrique");

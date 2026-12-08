@@ -20,7 +20,7 @@
 
   function erreur() { app.innerHTML = '<div class="encadre"><p>Cette série n\'existe pas encore.</p></div>'; }
   var cleScore = niveau + "-" + id;
-  // Retour vers la page des rubriques du bon niveau (index.html#a1 ou #a2).
+  // Retour vers la page des rubriques du bon niveau (index.html#a1, #a2 ou #b1).
   var rubriques = "index.html#" + niveau;
   var lienRetour = document.querySelector("a.retour");
   if (lienRetour) lienRetour.href = rubriques;
@@ -220,8 +220,9 @@
         "{{LANGUE}}": nom ? " Pour chaque explication (corrections, notes et conseils), écris d'abord en français, puis donne la même explication en " + nom + ", pour que je comprenne bien." : ""
       };
       // split/join : le texte de l'élève est recopié tel quel, même avec des caractères comme « $ ».
-      // Prompt selon le niveau : A1 = PROMPT_REDACTION_ENTR_A1 (jamais le prompt A2), sinon le prompt A2.
-      var resultat = niveau === "a1" ? window.PROMPT_REDACTION_ENTR_A1 : window.PROMPT_REDACTION_ENTR;
+      // Prompt selon le niveau : A1 = PROMPT_REDACTION_ENTR_A1, A2 = PROMPT_REDACTION_ENTR.
+      // Autre niveau (B1…) : aucun prompt (message d'erreur, rien n'est copié). Jamais le prompt d'un autre niveau.
+      var resultat = niveau === "a1" ? window.PROMPT_REDACTION_ENTR_A1 : niveau === "a2" ? window.PROMPT_REDACTION_ENTR : "";
       if (typeof resultat !== "string" || !resultat) return "";
       Object.keys(valeurs).forEach(function (cle) { resultat = resultat.split(cle).join(valeurs[cle]); });
       return resultat;
