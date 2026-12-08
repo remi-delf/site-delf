@@ -22,18 +22,20 @@ delf-progression « a1-oral ».
 Compréhension de l'oral B1 : 1 examen blanc (b1/comprehension-oral.html), scores dans
 delf-progression « b1-oral ».
 
-### Apprendre et s'entraîner (entrainement/index.html, #a1 ou #a2 ; A2 par défaut)
-| # | Rubrique | A1 | A2 |
-|---|---|---|---|
-| 1 | Compréhension écrite | 5 séries | 7 séries |
-| 2 | Compréhension orale | 5 séries + 3 objets cités (audios) | 2 séries (audios) |
-| 3 | Écouter et lire | 5 textes | 8 textes |
-| 4 | Vocabulaire | 5 séries | 1 série |
-| 5 | Grammaire | 5 séries | 1 série |
-| 6 | Conjugaison | 5 séries | 1 série |
-| 7 | Orthographe | 5 séries | 1 série |
-| 8 | Production écrite | 5 sujets (bouton IA) | 1 sujet (bouton IA) |
-| 9 | Production orale | lien vers les examens blancs A1 | bientôt |
+### Apprendre et s'entraîner (entrainement/index.html, #a1, #a2 ou #b1 ; A2 par défaut)
+| # | Rubrique | A1 | A2 | B1 |
+|---|---|---|---|---|
+| 1 | Compréhension écrite | 5 séries | 7 séries | grise |
+| 2 | Compréhension orale | 5 séries + 3 objets cités (audios) | 2 séries (audios) | 7 dialogues (audios) |
+| 3 | Écouter et lire | 5 textes | 8 textes | 5 textes |
+| 4 | Vocabulaire | 5 séries | 1 série | grise |
+| 5 | Grammaire | 5 séries | 1 série | grise |
+| 6 | Conjugaison | 5 séries | 1 série | grise |
+| 7 | Orthographe | 5 séries | 1 série | grise |
+| 8 | Production écrite | 5 sujets (bouton IA) | 1 sujet (bouton IA) | grise |
+| 9 | Production orale | lien vers les examens blancs A1 | bientôt | grise |
+
+B1 : 7 rubriques en cartes grises « Bientôt disponible ». Scores dans delf-entrainement (« b1-ecoute-01 »…).
 
 ### Outils
 - Skill ajouter-sujets (étapes pour ajouter des sujets d'examen blanc).
@@ -60,6 +62,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Relecture des traductions anglais, chinois, vietnamien par des locuteurs.
 - Relire les traductions de la production écrite A1 (entraînement, 5 sujets).
 - Relire les traductions des consignes de la compréhension orale A1 (entraînement, 2 consignes).
+- Relire les consignes et traductions déjà signalées « à relire » (commentaires des fichiers), y compris celles reprises dans l'entraînement B1.
 - Écouter et lire : ajouter des repères de temps si le texte est décalé
   (à confirmer après test à l'oreille).
 - Compréhension des écrits A1 (examens) : le corrigé n'a pas d'explications
@@ -76,4 +79,4 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Entraînement B1 et B2 : des fichiers existent déjà (liste à confirmer).
 
 ## Prochaine étape
-Entraînement B1 (compréhension orale et Écouter et lire) : analyse à faire. Examen blanc B1 de compréhension des écrits : contenu à écrire. Plus tard : enlever le prénom du dépôt public, relire les traductions.
+Examen blanc B1 de compréhension des écrits : contenu à écrire. Plus tard : enlever le prénom du dépôt public, relire les traductions.
