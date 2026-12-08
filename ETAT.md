@@ -20,7 +20,7 @@ Compréhension de l'oral A1 : 3 examens blancs (a1/comprehension-oral.html), sco
 delf-progression « a1-oral ».
 
 Compréhension de l'oral B1 : 1 examen blanc (b1/comprehension-oral.html), scores dans
-delf-progression « b1-oral ». Pas encore de carte sur l'accueil : page ouverte seulement par lien direct.
+delf-progression « b1-oral ».
 
 ### Apprendre et s'entraîner (entrainement/index.html, #a1 ou #a2 ; A2 par défaut)
 | # | Rubrique | A1 | A2 |
@@ -76,4 +76,4 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Entraînement B1 et B2 : des fichiers existent déjà (liste à confirmer).
 
 ## Prochaine étape
-Fichiers B1 à recevoir et à analyser. Plus tard : enlever le prénom du dépôt public, relire les traductions.
+Entraînement B1 (compréhension orale et Écouter et lire) : analyse à faire. Examen blanc B1 de compréhension des écrits : contenu à écrire. Plus tard : enlever le prénom du dépôt public, relire les traductions.
