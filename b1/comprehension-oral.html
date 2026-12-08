@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DELF B1 – Compréhension de l'oral</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<main>
+  <a class="retour" id="retour" href="../index.html#b1">← Accueil</a>
+  <h1>DELF B1 – Compréhension de l'oral</h1>
+  <p class="sub" id="sous-titre">Examen blanc · choisissez un sujet.</p>
+
+  <details class="encadre rappel" id="rappel" open>
+    <summary>Comment se passe l'épreuve ?</summary>
+    <ul>
+      <li><b>Durée :</b> 19 minutes environ sur ce site. <b>3 exercices</b>, <b>5 documents</b>, <b>25 questions</b>, <b>25 points</b>.</li>
+      <li><b>Documents :</b> un message sur un répondeur, une annonce, un témoignage, la présentation d'un lieu et une chronique à la radio. Chaque document dure environ une minute.</li>
+      <li><b>Déroulé :</b> pour chaque document, vous avez 45 secondes pour lire les questions. Puis vous entendez le document <b>deux fois</b>, avec une pause de 30 secondes entre les deux écoutes. Après la deuxième écoute, vous avez encore 30 secondes pour compléter vos réponses.</li>
+      <li><b>Questions :</b> choisissez la bonne réponse (A, B ou C). Chaque question vaut 1 point.</li>
+      <li><b>Différence avec l'examen :</b> cet examen blanc suit l'organisation de l'épreuve (3 exercices, 2 écoutes, 25 points), mais ses documents sont plus courts. Le jour de l'examen, les documents sont plus longs et l'épreuve dure plus longtemps.</li>
+      <li><b>Conseils :</b>
+        <ul>
+          <li>Lisez bien les questions avant l'écoute : elles vous disent quoi écouter.</li>
+          <li>Pendant la première écoute, répondez à ce que vous pouvez. Pendant la deuxième, vérifiez et complétez.</li>
+          <li>Faites attention aux mots comme « mais », « cependant » ou « malgré » : ils changent souvent le sens de la phrase.</li>
+          <li>Répondez à toutes les questions : une réponse fausse n'enlève pas de points.</li>
+        </ul>
+      </li>
+    </ul>
+  </details>
+
+  <!-- Vue 1 : la liste des sujets (adresse sans ?sujet=) -->
+  <section id="vue-liste" hidden>
+    <h2>Les sujets</h2>
+    <ol class="liste-sujets" id="liste"></ol>
+  </section>
+
+  <!-- Vue 2 : un sujet (adresse avec ?sujet=1, ?sujet=2…) -->
+  <section id="vue-sujet" hidden>
+    <p class="aide">Mettez le son ou des écouteurs. Comme à l'examen, vous entendez chaque document deux fois, et la correction arrive après la deuxième écoute.</p>
+
+    <div id="app"></div>
+
+    <div id="total">Score total : 0</div>
+
+    <div id="fin" class="encadre" hidden>
+      <p class="resultat">Sujet terminé ! Votre note : <span id="resultat"></span></p>
+      <p class="boutons">
+        <a class="bouton" id="suivant" href="#">Sujet suivant</a>
+        <a class="bouton" href="comprehension-oral.html">Retour à la liste</a>
+      </p>
+      <p id="dernier" hidden>C'est le dernier sujet pour l'instant.</p>
+      <p><button class="secondaire" id="recommencer">Recommencer ce sujet</button></p>
+    </div>
+  </section>
+</main>
+<script src="../data/b1/liste_comprehension_oral.js"></script>
+<script src="../js/progression.js"></script>
+<script src="../js/b1/comprehension-oral.js"></script>
+<script src="../js/langues.js"></script>
+</body>
+</html>

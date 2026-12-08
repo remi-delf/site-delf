@@ -102,8 +102,8 @@
     if (Math.abs(points - attendu) > 0.001) erreur(ou, quoi + " : " + points + " points au lieu de " + attendu);
   }
 
-  // ---------- Examens : compréhension (A2 écrits et oral, A1 oral) ----------
-  // sansExplication (A1 oral) : pas de phrase d'explication, mais une phrase surlignée obligatoire.
+  // ---------- Examens : compréhension (A2 écrits et oral, A1 et B1 oral) ----------
+  // sansExplication (A1 et B1 oral) : pas de phrase d'explication, mais une phrase surlignée obligatoire.
   function sujetA2(S, ou, oral, sansExplication) {
     var somme = 0;
     (S.exercices || []).forEach(function (ex, i) {
@@ -269,6 +269,8 @@
     var g = await charger("data/a2/grilles.js", "GRILLES") || {};
     if (vide(g.ecrite) || vide(g.orale)) erreur("A2 · grilles", "grille écrite ou orale vide ou introuvable");
     // B1
+    var b1co = await lire("data/b1/liste_comprehension_oral.js", "LISTE_B1_COMPREHENSION_ORAL", "B1 · liste compréhension de l'oral");
+    for (const n of b1co || []) { const ou = "B1 · Compréhension de l'oral · sujet " + n, S = await lire("data/b1/comprehension_oral_" + deux(n) + ".js", "SUJET_B1_COMPREHENSION_ORAL", ou); if (S) sujetA2(S, ou, true, true); }
     var b1 = await lire("data/b1/liste.js", "LISTE_B1", "B1 · liste");
     for (const s of (b1 && b1.orale) || []) {
       const ou = "B1 · Production orale · sujet " + s.numero, S = await lire("data/b1/orale_" + deux(s.numero) + ".js", "SUJET_B1", ou);
