@@ -136,6 +136,31 @@
     total(somme, 25, ou, "total du sujet");
   }
 
+  // ---------- Examen B1 écrits : contrôles en plus de sujetA2 ----------
+  // 25 questions, 3 choix, 1 point chacune ; chaque preuve surlignée une seule fois ; aucun chiffre dans les textes.
+  function sujetB1Ecrits(S, ou) {
+    var nb = 0;
+    (S.exercices || []).forEach(function (ex, i) {
+      var oe = ou + " · exercice " + (i + 1);
+      var html = (ex.documents || []).map(function (d) { return d.html || ""; }).join(" ");
+      var lu = [ex.consigne].concat((ex.documents || []).map(function (d) { return d.html; })).join(" ");
+      (ex.questions || []).forEach(function (q, j) {
+        nb++;
+        var oq = oe + " · question " + (q.n || j + 1);
+        lu += " " + q.q + " " + (q.choix || []).join(" ");
+        if (!Array.isArray(q.choix) || q.choix.length !== 3) erreur(oq, "il faut exactement 3 choix");
+        if (q.p !== 1) erreur(oq, "il faut 1 point par question");
+        var fois = html.split('data-s="' + q.s + '"').length - 1;
+        if (fois !== 1) erreur(oq, "preuve surlignée " + fois + " fois au lieu d'une");
+        var m = html.match(new RegExp('<span data-s="' + q.s + '">([^<]*)</span>'));
+        if (m && !m[1].trim()) erreur(oq, "preuve vide");
+      });
+      var chiffres = lu.replace(/<[^>]*>/g, " ").match(/\d/g);
+      if (chiffres) erreur(oe, "chiffre écrit en chiffres dans les textes ou les questions : " + chiffres.join(" "));
+    });
+    if (nb !== 25) erreur(ou, nb + " questions au lieu de 25");
+  }
+
   // ---------- Examens : compréhension A1 et B2 (options A, B, C…) ----------
   function sujetOptions(S, ou, b2) {
     var somme = 0;
@@ -271,6 +296,8 @@
     // B1
     var b1co = await lire("data/b1/liste_comprehension_oral.js", "LISTE_B1_COMPREHENSION_ORAL", "B1 · liste compréhension de l'oral");
     for (const n of b1co || []) { const ou = "B1 · Compréhension de l'oral · sujet " + n, S = await lire("data/b1/comprehension_oral_" + deux(n) + ".js", "SUJET_B1_COMPREHENSION_ORAL", ou); if (S) sujetA2(S, ou, true, true); }
+    var b1ce = await lire("data/b1/liste_comprehension_ecrits.js", "LISTE_B1_COMPREHENSION_ECRITS", "B1 · liste compréhension des écrits");
+    for (const n of b1ce || []) { const ou = "B1 · Compréhension des écrits · sujet " + n, S = await lire("data/b1/comprehension_ecrits_" + deux(n) + ".js", "SUJET_B1_COMPREHENSION_ECRITS", ou); if (S) { sujetA2(S, ou, false, true); sujetB1Ecrits(S, ou); } }
     var b1 = await lire("data/b1/liste.js", "LISTE_B1", "B1 · liste");
     for (const s of (b1 && b1.orale) || []) {
       const ou = "B1 · Production orale · sujet " + s.numero, S = await lire("data/b1/orale_" + deux(s.numero) + ".js", "SUJET_B1", ou);

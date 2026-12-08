@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DELF B1 – Compréhension des écrits</title>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+/* Mise en page propre à cette page, en plus de css/style.css (qui n'est pas modifié).
+   Recopié de css/a1.css (qui n'est pas modifié) : chronomètre, document repliable, bas de page. */
+.chrono-b1 {
+  position: sticky; top: 0; z-index: 5;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+  margin: 8px 0 4px; padding: 6px 10px;
+  border: 1px solid var(--line); border-radius: 10px; background: var(--card);
+}
+.chrono-b1[hidden] { display: none; }
+.chrono-b1 .temps { flex: 1; font-size: 22px; font-weight: bold; color: var(--blue); font-variant-numeric: tabular-nums; }
+.chrono-b1.fini .temps { color: var(--ko); font-size: 18px; }
+.chrono-b1 button { margin: 0; padding: 6px 14px; }
+.exercice-b1 h2 { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.pts-ex { flex: none; font-size: 15px; font-weight: normal; color: var(--muted); }
+.exercice-b1 .consigne p { margin: 0 0 6px; }
+.texte-b1 { margin-top: 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); }
+.texte-b1 summary { min-height: 44px; padding: 10px 16px; color: var(--blue); font-weight: bold; cursor: pointer; }
+.texte-b1 .lecture { padding: 4px 18px 16px; font-size: 18px; line-height: 1.7; overflow-wrap: break-word; }
+.texte-b1 .lecture p { margin: 0 0 10px; }
+.texte-b1 .lecture p:last-child { margin-bottom: 0; }
+.q .choix label span { flex: 1; }
+.q .fb p { margin: 4px 0; }
+.q .preuve { font-style: italic; }
+.hl.vue { outline: 2px solid var(--blue); outline-offset: 1px; }
+.voir { margin: 4px 0 0; padding: 4px 12px; font-size: 15px; }
+.fin-b1 { margin-top: 30px; text-align: center; }
+.fin-b1 p { margin: 8px 0; }
+.fin-b1 button[hidden] { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <a class="retour" id="retour" href="../index.html#b1">← Accueil</a>
+  <h1>DELF B1 – Compréhension des écrits</h1>
+  <p class="sub" id="sous-titre">Examen blanc · choisissez un sujet.</p>
+
+  <details class="encadre rappel" id="rappel" open>
+    <summary>Comment se passe l'épreuve ?</summary>
+    <ul>
+      <!-- Rappel : recopié par script du message du propriétaire -->
+      <li><b>Durée :</b> 45 minutes. 2 exercices, 25 questions, 25 points.</li>
+      <li><b>Documents :</b> exercice 1 : trois courts documents à comparer (annonces, programmes). Exercice 2 : un article d'environ 500 mots.</li>
+      <li><b>Questions :</b> choisissez la bonne réponse (A, B ou C). Chaque question vaut 1 point.</li>
+      <li><b>Conseils :</b> lisez d'abord les questions, puis le texte ; vous n'avez pas besoin de comprendre tous les mots ; repérez dans le texte la phrase qui prouve votre réponse.</li>
+      <!-- fin du rappel -->
+    </ul>
+  </details>
+
+  <!-- Vue 1 : la liste des sujets (adresse sans ?sujet=) -->
+  <section id="vue-liste" hidden>
+    <h2>Les sujets</h2>
+    <ol class="liste-sujets" id="liste"></ol>
+  </section>
+
+  <!-- Vue 2 : un sujet (adresse avec ?sujet=1, ?sujet=2…) -->
+  <section id="vue-sujet" hidden>
+    <div class="chrono-b1" id="chrono">
+      <span class="temps" id="chrono-temps" aria-live="off">45:00</span>
+      <button type="button" id="chrono-demarrer">▶ Démarrer</button>
+      <button type="button" class="secondaire" id="chrono-zero" aria-label="Remettre le chronomètre à 45 minutes">↺</button>
+      <button type="button" class="secondaire" id="chrono-cacher">Cacher</button>
+    </div>
+    <p id="chrono-montrer-zone" hidden><button type="button" class="secondaire" id="chrono-montrer">⏱ Afficher le chronomètre (45 minutes)</button></p>
+
+    <p class="aide">Répondez à toutes les questions, puis touchez «&nbsp;Corriger&nbsp;» en bas de la page. Attention&nbsp;: si vous fermez la page avant de corriger, vos réponses sont perdues.</p>
+
+    <div id="app"></div>
+
+    <div class="encadre fin-b1" id="fin">
+      <p><button type="button" id="corriger">Corriger</button></p>
+      <p class="resultat" id="resultat" aria-live="polite"></p>
+      <p class="boutons">
+        <button type="button" class="secondaire" id="recommencer">Recommencer ce sujet</button>
+        <a class="bouton" id="suivant" href="#">Sujet suivant</a>
+        <a class="bouton" href="comprehension-ecrits.html">Retour à la liste</a>
+      </p>
+      <p id="dernier" hidden>C'est le dernier sujet pour l'instant.</p>
+    </div>
+  </section>
+</main>
+<script src="../data/b1/liste_comprehension_ecrits.js"></script>
+<script src="../js/progression.js"></script>
+<script src="../js/b1/comprehension-ecrits.js"></script>
+<script src="../js/langues.js"></script>
+</body>
+</html>
