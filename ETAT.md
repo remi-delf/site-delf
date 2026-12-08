@@ -11,7 +11,7 @@
 |---|---|---|---|---|
 | A1 | 3 sujets (24 audios) | 3 sujets | bientôt | 5 sujets |
 | A2 | 2 sujets | 9 sujets | 10 sujets | 10 sujets |
-| B1 | 1 sujet (5 audios) | bientôt | 5 sujets | 5 sujets |
+| B1 | 1 sujet (5 audios) | 1 sujet | 5 sujets | 5 sujets |
 | B2 | bientôt | 5 sujets | bientôt | bientôt |
 
 Les productions écrites et orales se corrigent avec une IA (bouton « Copier le prompt »).
@@ -22,7 +22,7 @@ delf-progression « a1-oral ».
 Compréhension de l'oral B1 : 1 examen blanc (b1/comprehension-oral.html), scores dans
 delf-progression « b1-oral ».
 
-Examen blanc B1 « Compréhension des écrits » : 1 sujet (25 questions), en ligne. Carte de l'accueil : plus tard, autre branche.
+Compréhension des écrits B1 : 1 examen blanc (b1/comprehension-ecrits.html), 25 questions, scores dans delf-progression « b1-ecrits ».
 
 ### Apprendre et s'entraîner (entrainement/index.html, #a1, #a2 ou #b1 ; A2 par défaut)
 | # | Rubrique | A1 | A2 | B1 |
@@ -58,7 +58,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 
 ## Reste à faire
 - Entraînement B1 : 2 rubriques sur 9 sont faites (compréhension orale et Écouter et lire) ; les 7 autres : contenus à rassembler et vérifier.
-- Examens blancs manquants : A1 (écrit), B1 (écrits), B2 (oral, écrit, orale),
+- Examens blancs manquants : A1 (écrit), B2 (oral, écrit, orale),
   C1 et C2.
 - Bouton « Reprendre » (étape 2) : à refaire.
 - Relecture des traductions anglais, chinois, vietnamien par des locuteurs.
@@ -81,4 +81,4 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Entraînement B1 (sauf compréhension orale et Écouter et lire, déjà en ligne) et B2 : des fichiers existent déjà (liste à confirmer).
 
 ## Prochaine étape
-Carte de l'accueil B1 pour la compréhension des écrits (branche séparée). Plus tard : enlever le prénom du dépôt public, relire les traductions.
+Prochain choix : rubriques d'entraînement B1 (7 en gris), bouton « Reprendre » ou examens blancs manquants. Plus tard : enlever le prénom du dépôt public, relire les traductions.
