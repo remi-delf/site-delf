@@ -1,4 +1,4 @@
-# État du projet — mis à jour le 08/12/2026
+# État du projet — mis à jour le 09/12/2026
 
 ## En ligne (branche main)
 ### Accueil
@@ -30,14 +30,14 @@ Compréhension des écrits B1 : 1 examen blanc (b1/comprehension-ecrits.html), 2
 | 1 | Compréhension écrite | 5 séries | 7 séries | grise |
 | 2 | Compréhension orale | 5 séries + 3 objets cités (audios) | 2 séries (audios) | 7 dialogues (audios) |
 | 3 | Écouter et lire | 5 textes | 8 textes | 5 textes |
-| 4 | Vocabulaire | 5 séries | 1 série | grise |
-| 5 | Grammaire | 5 séries | 1 série | grise |
-| 6 | Conjugaison | 5 séries | 1 série | grise |
-| 7 | Orthographe | 5 séries | 1 série | grise |
+| 4 | Vocabulaire | 5 séries | 1 série | 5 séries |
+| 5 | Grammaire | 5 séries | 1 série | 5 séries |
+| 6 | Conjugaison | 5 séries | 1 série | 5 séries |
+| 7 | Orthographe | 5 séries | 1 série | 5 séries |
 | 8 | Production écrite | 5 sujets (bouton IA) | 1 sujet (bouton IA) | grise |
 | 9 | Production orale | lien vers les examens blancs A1 | bientôt | grise |
 
-B1 : 7 rubriques en cartes grises « Bientôt disponible ». Scores dans delf-entrainement (« b1-ecoute-01 »…).
+B1 : 3 rubriques en cartes grises « Bientôt disponible » (compréhension écrite, production écrite, production orale). Scores dans delf-entrainement (« b1-ecoute-01 », « b1-vocabulaire-01 »…).
 
 ### Outils
 - Skill ajouter-sujets (étapes pour ajouter des sujets d'examen blanc).
@@ -57,7 +57,8 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
   écrit du propriétaire.
 
 ## Reste à faire
-- Entraînement B1 : 2 rubriques sur 9 sont faites (compréhension orale et Écouter et lire) ; les 7 autres : contenus à rassembler et vérifier.
+- Entraînement B1 : 6 rubriques sur 9 sont faites (compréhension orale, Écouter et lire, vocabulaire, grammaire, conjugaison, orthographe) ; les 3 autres : contenus à rassembler et vérifier.
+- Entraînement (tous niveaux) : espace insécable avant ? ; : ! à l'affichage, sur une branche à part.
 - Examens blancs manquants : A1 (écrit), B2 (oral, écrit, orale),
   C1 et C2.
 - Bouton « Reprendre » (étape 2) : à refaire.
@@ -78,7 +79,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 ## Contenus prêts hors du dépôt (déclarés par le propriétaire, non vérifiés par Claude)
 - Production orale B2 : 5 sujets d'examen blanc.
 - Écouter et lire : textes B1 et B2. Audios à faire.
-- Entraînement B1 (sauf compréhension orale et Écouter et lire, déjà en ligne) et B2 : des fichiers existent déjà (liste à confirmer).
+- Entraînement B1 (compréhension écrite, production écrite et production orale) et B2 : des fichiers existent déjà (liste à confirmer).
 
 ## Prochaine étape
-Prochain choix : rubriques d'entraînement B1 (7 en gris), bouton « Reprendre » ou examens blancs manquants. Plus tard : enlever le prénom du dépôt public, relire les traductions.
+Prochain choix : rubriques d'entraînement B1 restantes (3 en gris), espaces avant ? ; : ! dans l'entraînement, bouton « Reprendre » ou examens blancs manquants. Plus tard : enlever le prénom du dépôt public, relire les traductions.
