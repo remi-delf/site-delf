@@ -34,10 +34,10 @@ Compréhension des écrits B1 : 1 examen blanc (b1/comprehension-ecrits.html), 2
 | 5 | Grammaire | 5 séries | 1 série | 5 séries |
 | 6 | Conjugaison | 5 séries | 1 série | 5 séries |
 | 7 | Orthographe | 5 séries | 1 série | 5 séries |
-| 8 | Production écrite | 5 sujets (bouton IA) | 1 sujet (bouton IA) | grise |
+| 8 | Production écrite | 5 sujets (bouton IA) | 1 sujet (bouton IA) | 5 sujets (bouton IA) |
 | 9 | Production orale | lien vers les examens blancs A1 | bientôt | grise |
 
-B1 : 2 rubriques en cartes grises « Bientôt disponible » (production écrite, production orale). Scores dans delf-entrainement (« b1-ecoute-01 », « b1-vocabulaire-01 », « b1-lecture-01 »…).
+B1 : 1 rubrique en carte grise « Bientôt disponible » (production orale). Scores dans delf-entrainement (« b1-ecoute-01 », « b1-vocabulaire-01 », « b1-lecture-01 »…) ; brouillons de production écrite aussi (« b1-ecrire-01 »…).
 
 ### Outils
 - Skill ajouter-sujets (étapes pour ajouter des sujets d'examen blanc).
@@ -57,13 +57,14 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
   écrit du propriétaire.
 
 ## Reste à faire
-- Entraînement B1 : 7 rubriques sur 9 sont faites (compréhension écrite, compréhension orale, Écouter et lire, vocabulaire, grammaire, conjugaison, orthographe) ; les 2 autres (production écrite, production orale) : contenus à rassembler et vérifier.
+- Entraînement B1 : 8 rubriques sur 9 sont faites (compréhension écrite, compréhension orale, Écouter et lire, vocabulaire, grammaire, conjugaison, orthographe, production écrite) ; la dernière (production orale) : contenus à rassembler et vérifier.
 - Entraînement (tous niveaux) : espace insécable avant ? ; : ! à l'affichage, sur une branche à part.
 - Examens blancs manquants : A1 (écrit), B2 (oral, écrit, orale),
   C1 et C2.
 - Bouton « Reprendre » (étape 2) : à refaire.
 - Relecture des traductions anglais, chinois, vietnamien par des locuteurs.
 - Relire les traductions de la production écrite A1 (entraînement, 5 sujets).
+- Relire les traductions et le prompt de la production écrite B1 (entraînement, 5 sujets).
 - Relire les traductions des consignes de la compréhension orale A1 (entraînement, 2 consignes).
 - Relire les consignes et traductions déjà signalées « à relire » (commentaires des fichiers), y compris celles reprises dans l'entraînement B1.
 - Écouter et lire : ajouter des repères de temps si le texte est décalé
@@ -79,7 +80,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 ## Contenus prêts hors du dépôt (déclarés par le propriétaire, non vérifiés par Claude)
 - Production orale B2 : 5 sujets d'examen blanc.
 - Écouter et lire : textes B1 et B2. Audios à faire.
-- Entraînement B1 (production écrite et production orale) et B2 : des fichiers existent déjà (liste à confirmer).
+- Entraînement B1 (production orale) et B2 : des fichiers existent déjà (liste à confirmer).
 
 ## Prochaine étape
-Prochain choix : rubriques d'entraînement B1 restantes (production écrite, production orale), espaces avant ? ; : ! dans l'entraînement, bouton « Reprendre » ou examens blancs manquants. Plus tard : enlever le prénom du dépôt public, relire les traductions.
+Prochain choix : rubrique d'entraînement B1 restante (production orale), espaces avant ? ; : ! dans l'entraînement, bouton « Reprendre » ou examens blancs manquants. Plus tard : enlever le prénom du dépôt public, relire les traductions.
