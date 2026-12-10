@@ -6,7 +6,11 @@
 window.LISTE_ENTRAINEMENT = window.LISTE_ENTRAINEMENT || {};
 window.LISTE_ENTRAINEMENT.b1 = [
   { titre: {"fr": "Compréhension écrite", "en": "Reading", "zh": "阅读理解", "vi": "Đọc hiểu"},
-    gris: true, bientotTexte: "Bientôt disponible.", series: [] },
+    series: [{ id: "lecture-01", titre: "Les jeunes et le sport" },
+             { id: "lecture-02", titre: "Report d’une réunion" },
+             { id: "lecture-03", titre: "Témoignage d’un déménagement" },
+             { id: "lecture-04", titre: "Cours de cuisine" },
+             { id: "lecture-05", titre: "Lettre de motivation pour un emploi d’été" }] },
   { titre: {"fr": "Compréhension orale", "en": "Listening", "zh": "听力理解", "vi": "Nghe hiểu"},
     series: [{ id: "ecoute-01", titre: "Le samedi de Romane" },
              { id: "ecoute-02", titre: "Le week-end de Florian" },
