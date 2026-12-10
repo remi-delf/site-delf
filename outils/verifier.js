@@ -337,6 +337,7 @@
     }
     prompt(await charger("data/entrainement/a2/prompt_redaction.js", "PROMPT_REDACTION_ENTR"), "Entraînement A2 · prompt production écrite", cases("CONSIGNE LANGUE MINIMUM MOTS TEXTE"));
     prompt(await charger("data/entrainement/a1/prompt_redaction.js", "PROMPT_REDACTION_ENTR_A1"), "Entraînement A1 · prompt production écrite", cases("CONSIGNE LANGUE MINIMUM MOTS TEXTE"));
+    prompt(await charger("data/entrainement/b1/prompt_redaction.js", "PROMPT_REDACTION_ENTR_B1"), "Entraînement B1 · prompt production écrite", cases("CONSIGNE LANGUE MINIMUM MOTS TEXTE"));
   }
 
   async function lancer() {

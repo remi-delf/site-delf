@@ -220,9 +220,9 @@
         "{{LANGUE}}": nom ? " Pour chaque explication (corrections, notes et conseils), écris d'abord en français, puis donne la même explication en " + nom + ", pour que je comprenne bien." : ""
       };
       // split/join : le texte de l'élève est recopié tel quel, même avec des caractères comme « $ ».
-      // Prompt selon le niveau : A1 = PROMPT_REDACTION_ENTR_A1, A2 = PROMPT_REDACTION_ENTR.
-      // Autre niveau (B1…) : aucun prompt (message d'erreur, rien n'est copié). Jamais le prompt d'un autre niveau.
-      var resultat = niveau === "a1" ? window.PROMPT_REDACTION_ENTR_A1 : niveau === "a2" ? window.PROMPT_REDACTION_ENTR : "";
+      // Prompt selon le niveau : A1 = PROMPT_REDACTION_ENTR_A1, A2 = PROMPT_REDACTION_ENTR, B1 = PROMPT_REDACTION_ENTR_B1.
+      // Autre niveau (B2…) : aucun prompt (message d'erreur, rien n'est copié). Jamais le prompt d'un autre niveau.
+      var resultat = niveau === "a1" ? window.PROMPT_REDACTION_ENTR_A1 : niveau === "a2" ? window.PROMPT_REDACTION_ENTR : niveau === "b1" ? window.PROMPT_REDACTION_ENTR_B1 : "";
       if (typeof resultat !== "string" || !resultat) return "";
       Object.keys(valeurs).forEach(function (cle) { resultat = resultat.split(cle).join(valeurs[cle]); });
       return resultat;

@@ -50,7 +50,11 @@ window.LISTE_ENTRAINEMENT.b1 = [
              { id: "orthographe-04", titre: "Les accents et les doubles consonnes" },
              { id: "orthographe-05", titre: "Les mots fréquents difficiles à écrire" }] },
   { titre: {"fr": "Production écrite", "en": "Writing", "zh": "书面表达", "vi": "Viết"},
-    gris: true, bientotTexte: "Bientôt disponible.", series: [] },
+    series: [{ id: "ecrire-01", titre: "Une sortie mémorable", libre: true },
+             { id: "ecrire-02", titre: "Le vélo en ville", libre: true },
+             { id: "ecrire-03", titre: "Un cours du soir", libre: true },
+             { id: "ecrire-04", titre: "Un achat défectueux", libre: true },
+             { id: "ecrire-05", titre: "Les jeux vidéo des enfants", libre: true }] },
   { titre: {"fr": "Production orale", "en": "Speaking", "zh": "口语表达", "vi": "Nói"},
     gris: true, bientotTexte: "Bientôt disponible.", series: [] }
 ];
