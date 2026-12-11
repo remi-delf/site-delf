@@ -65,7 +65,13 @@ window.Entr = (function () {
   };
   var CODES = { en: "en", zh: "zh-Hans", vi: "vi" };
   function langue() { return window.Langues ? Langues.lire() : "fr"; }
-  function esc(t) { return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+  // Texte à afficher : caractères HTML protégés, puis espace insécable (U+00A0, comme l'examen B1
+  // des écrits) avant ? ; : ! et à l'intérieur des « », pour que le signe ne parte pas seul à la ligne.
+  // À l'affichage seulement : les fichiers de données, les réponses et les prompts copiés ne changent pas.
+  function esc(t) {
+    return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;")
+      .replace(/ ([?;:!»])/g, " $1").replace(/« /g, "« ");
+  }
   // Texte en français, avec la traduction dessous si une langue d'aide est choisie.
   function bilingue(cle) {
     var l = langue(), t = TEXTES[cle], tr = l !== "fr" && t[l];
