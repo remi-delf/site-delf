@@ -44,6 +44,7 @@ B1 : les 9 rubriques sont ouvertes (plus de carte grise). Scores dans delf-entra
 - Page de vérification des exercices : outils/verifier.html (lecture seule, sans lien
   depuis l'accueil, aucune clé localStorage). Ne vérifie pas le français, le niveau,
   le sens des réponses, les audios eux-mêmes ni les traductions.
+- Affichage : espace insécable avant ? ; : ! et à l'intérieur des « » (à l'affichage seulement, les fichiers de données ne changent pas).
 
 ### Clés localStorage utilisées (ne pas renommer)
 delf-progression, delf-langue, delf-brouillon-a2-ecrite-N-i, delf-entrainement,
@@ -57,7 +58,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
   écrit du propriétaire.
 
 ## Reste à faire
-- Entraînement (tous niveaux) : espace insécable avant ? ; : ! à l'affichage, sur une branche à part.
+- Espaces insécables : la phrase « Faire corriger par une IA » (js/entrainement/serie.js) reste à corriger, avec l'accueil et les examens blancs.
 - Examens blancs manquants : A1 (écrit), B2 (oral, écrit, orale),
   C1 et C2.
 - Bouton « Reprendre » (étape 2) : à refaire.
@@ -83,4 +84,4 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Entraînement B2 : des fichiers existent déjà (liste à confirmer).
 
 ## Prochaine étape
-Prochain choix : espaces avant ? ; : ! dans l'entraînement, bouton « Reprendre », examens blancs manquants ou entraînement B2. Plus tard : enlever le prénom du dépôt public, relire les traductions.
+Prochain choix : bouton « Reprendre », examens blancs manquants ou entraînement B2. Plus tard : enlever le prénom du dépôt public, relire les traductions.
