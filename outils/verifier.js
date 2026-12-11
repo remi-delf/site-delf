@@ -210,6 +210,8 @@
     if (S.redaction) return redaction(S, ou);
     if (S.parole) {
       traductions(S.parole.situation, ou, "situation");
+      (S.parole.points || []).forEach(function (p, i) { traductions(p, ou, "point à vérifier n° " + (i + 1)); });
+      if (!(nombre(S.parole.duree) && S.parole.duree > 0)) erreur(ou, "durée du minuteur absente ou pas un nombre positif");
       return sansVide(S.parole, ou, "parole");
     }
     if (S.lecture) {

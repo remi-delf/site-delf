@@ -56,5 +56,9 @@ window.LISTE_ENTRAINEMENT.b1 = [
              { id: "ecrire-04", titre: "Un achat défectueux", libre: true },
              { id: "ecrire-05", titre: "Les jeux vidéo des enfants", libre: true }] },
   { titre: {"fr": "Production orale", "en": "Speaking", "zh": "口语表达", "vi": "Nói"},
-    gris: true, bientotTexte: "Bientôt disponible.", series: [] }
+    series: [{ id: "parler-01", titre: "Se présenter à l'oral", libre: true },
+             { id: "parler-02", titre: "S'inscrire à la médiathèque", libre: true },
+             { id: "parler-03", titre: "Retrouver un sac perdu", libre: true },
+             { id: "parler-04", titre: "Faire ses courses", libre: true },
+             { id: "parler-05", titre: "Ville ou campagne", libre: true }] }
 ];
