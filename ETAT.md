@@ -1,4 +1,4 @@
-# État du projet — mis à jour le 11/12/2026
+# État du projet — mis à jour le 12/12/2026
 
 ## En ligne (branche main)
 ### Accueil
@@ -45,6 +45,7 @@ B1 : les 9 rubriques sont ouvertes (plus de carte grise). Scores dans delf-entra
   depuis l'accueil, aucune clé localStorage). Ne vérifie pas le français, le niveau,
   le sens des réponses, les audios eux-mêmes ni les traductions.
 - Affichage : espace insécable avant ? ; : ! et à l'intérieur des « » (à l'affichage seulement, les fichiers de données ne changent pas).
+- Bouton « Reprendre » : page de l'entraînement, partie « derniere » dans la clé delf-entrainement, sans nouvelle clé.
 
 ### Clés localStorage utilisées (ne pas renommer)
 delf-progression, delf-langue, delf-brouillon-a2-ecrite-N-i, delf-entrainement,
@@ -62,7 +63,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Examens blancs manquants : A1 (écrit), B2 (oral, écrit, orale),
   C1 et C2.
 - Bouton « Reprendre » (étape 2) : à refaire.
-- Relecture des traductions anglais, chinois, vietnamien par des locuteurs.
+- Relecture des traductions anglais, chinois, vietnamien par des locuteurs ; traductions de « Reprendre » (en, zh, vi) à faire relire.
 - Relire les traductions de la production écrite A1 (entraînement, 5 sujets).
 - Relire les traductions et le prompt de la production écrite B1 (entraînement, 5 sujets).
 - Relire les traductions de la production orale B1 (entraînement, 5 sujets : consigne, situations et points).
@@ -84,4 +85,4 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Entraînement B2 : des fichiers existent déjà (liste à confirmer).
 
 ## Prochaine étape
-Prochain choix : bouton « Reprendre », examens blancs manquants ou entraînement B2. Plus tard : enlever le prénom du dépôt public, relire les traductions.
+Prochain choix : examens blancs manquants ou entraînement B2. Plus tard : enlever le prénom du dépôt public, relire les traductions.
