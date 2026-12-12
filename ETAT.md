@@ -52,9 +52,7 @@ delf-progression, delf-langue, delf-brouillon-a2-ecrite-N-i, delf-entrainement,
 delf-a1, delf-a1-orale, delf-b1, delf-b2.
 
 ## En test (pas en ligne)
-- Branche preferences-reprendre : bouton « Reprendre » sur l'accueil (clé delf-preferences).
-  Commencée en novembre, jamais validée. Elle part d'un ancien accueil : à refaire
-  pour qu'elle connaisse A1, B1 et B2.
+- Branche preferences-reprendre (novembre, jamais validée, pas en ligne) : ancienne idée de bouton « Reprendre » sur l'accueil, avec une clé delf-preferences. Remplacée par le bouton « Reprendre » de la page de l'entraînement. À garder pour mémoire ou à supprimer plus tard, seulement avec l'accord écrit du propriétaire.
 - Les autres branches sur GitHub sont déjà en ligne. Ne rien supprimer sans l'accord
   écrit du propriétaire.
 
@@ -62,7 +60,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Espaces insécables : la phrase « Faire corriger par une IA » (js/entrainement/serie.js) reste à corriger, avec l'accueil et les examens blancs.
 - Examens blancs manquants : A1 (écrit), B2 (oral, écrit, orale),
   C1 et C2.
-- Bouton « Reprendre » (étape 2) : à refaire.
+- Bouton « Reprendre » sur l'accueil : à décider plus tard (la page de l'entraînement l'a déjà).
 - Relecture des traductions anglais, chinois, vietnamien par des locuteurs ; traductions de « Reprendre » (en, zh, vi) à faire relire.
 - Relire les traductions de la production écrite A1 (entraînement, 5 sujets).
 - Relire les traductions et le prompt de la production écrite B1 (entraînement, 5 sujets).
@@ -81,7 +79,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 
 ## Contenus prêts hors du dépôt (déclarés par le propriétaire, non vérifiés par Claude)
 - Production orale B2 : 5 sujets d'examen blanc.
-- Écouter et lire : textes B1 et B2. Audios à faire.
+- Écouter et lire : textes B2. Audios à faire. (B1 : 5 textes en ligne ; autres textes B1 éventuels à confirmer.)
 - Entraînement B2 : des fichiers existent déjà (liste à confirmer).
 
 ## Prochaine étape
