@@ -53,6 +53,8 @@
 
   // ---------- Démarrage ----------
   function demarrer(S) {
+    // La série s'est bien ouverte : on la retient pour le bouton « Reprendre » (entrainement/index.html).
+    E.garderDerniere(niveau, id);
     if (S.redaction) return redaction(S);
     if (S.parole) return parole(S);
     if (S.lecture) return lecture(S);

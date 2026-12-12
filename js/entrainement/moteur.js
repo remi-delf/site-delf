@@ -4,6 +4,8 @@
 //   et s'inscrit avec Entr.ajouterType("nom", {...}). Un type inconnu est sauté.
 // - Scores et brouillons : une seule clé, « delf-entrainement »,
 //   séparée des examens blancs (delf-progression n'est jamais utilisée ici).
+//   Dans la même clé, la partie « derniere » garde la dernière série ouverte
+//   ({ niveau, id }) pour le bouton « Reprendre » de entrainement/index.html.
 // - Langue d'aide : lue (sans la modifier) avec Langues.lire() de js/langues.js.
 
 window.Entr = (function () {
@@ -26,6 +28,14 @@ window.Entr = (function () {
   }
   function lireBrouillon(id) { var b = lireTout().brouillons; return b && typeof b[id] === "string" ? b[id] : ""; }
   function garderBrouillon(id, texte) { var d = lireTout(); partie(d, "brouillons")[id] = texte; ecrireTout(d); }
+  // Dernière série ouverte : seulement le niveau et le nom (les scores et brouillons ne changent pas).
+  // Valeur absente, abîmée ou bizarre : null (pas de bouton « Reprendre »).
+  function garderDerniere(niveau, id) { var d = lireTout(); d.derniere = { niveau: niveau, id: id }; ecrireTout(d); }
+  function lireDerniere() {
+    var x = lireTout().derniere;
+    return x && typeof x === "object" && typeof x.niveau === "string" && typeof x.id === "string" &&
+      /^[a-z0-9]+$/.test(x.niveau) && /^[a-z0-9-]+$/.test(x.id) ? { niveau: x.niveau, id: x.id } : null;
+  }
 
   // ---------- Langue d'aide et textes de l'interface ----------
   // Traductions faites par l'IA : à faire relire.
@@ -45,6 +55,7 @@ window.Entr = (function () {
     ecouter: { fr: "▶ Écouter", en: "Listen", zh: "听", vi: "Nghe" },
     texteAudio: { fr: "Voir le texte de l'audio", en: "Show the audio text", zh: "显示录音文字", vi: "Xem lời của đoạn nghe" },
     audioBientot: { fr: "Audio bientôt disponible : lisez le texte.", en: "Audio coming soon: read the text.", zh: "音频即将上线：请先阅读文字。", vi: "Sắp có âm thanh: hãy đọc lời." },
+    reprendre: { fr: "Reprendre", en: "Resume", zh: "继续", vi: "Tiếp tục" },
     effacer: { fr: "Effacer", en: "Clear", zh: "清除", vi: "Xóa" },
     sauver: { fr: "Sauvegarder le brouillon", en: "Save the draft", zh: "保存草稿", vi: "Lưu bản nháp" },
     sauve: { fr: "Brouillon sauvegardé sur cet appareil.", en: "Draft saved on this device.", zh: "草稿已保存在本设备上。", vi: "Đã lưu bản nháp trên thiết bị này." },
@@ -107,6 +118,7 @@ window.Entr = (function () {
   return {
     lireScore: lireScore, garderScore: garderScore,
     lireBrouillon: lireBrouillon, garderBrouillon: garderBrouillon,
+    garderDerniere: garderDerniere, lireDerniere: lireDerniere,
     TEXTES: TEXTES, langue: langue, bilingue: bilingue, esc: esc,
     fr: fr, traduction: traduction, spanTraduction: spanTraduction,
     egal: egal, ajouterType: ajouterType, types: types

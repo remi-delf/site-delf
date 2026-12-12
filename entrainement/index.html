@@ -16,6 +16,9 @@
   <!-- Niveau choisi dans l'adresse : index.html#a1, #a2 ou #b1 (A2 par défaut). -->
   <div class="niveaux-entr" aria-label="Niveau"><a href="#a1" data-niveau="a1">A1</a><a href="#a2" data-niveau="a2">A2</a><a href="#b1" data-niveau="b1">B1</a></div>
 
+  <!-- Bouton « Reprendre » : la dernière série ouverte (partie « derniere » de delf-entrainement), sur tous les niveaux. -->
+  <p class="reprendre-entr" id="reprendre" hidden></p>
+
   <h2>Choisissez une rubrique</h2>
   <ul class="rubriques-entr" id="rubriques"></ul>
 </main>
@@ -62,6 +65,26 @@
   }
   window.addEventListener("hashchange", afficher);
   afficher();
+
+  // Bouton « Reprendre » : affiché seulement si la dernière série ouverte est encore dans une liste.
+  // Le titre vient de la liste ; le niveau est écrit sur le bouton (il peut être différent du niveau affiché).
+  var D = E.lireDerniere(), zone = document.getElementById("reprendre"), titre = "";
+  if (D) NIVEAUX.forEach(function (n) {
+    ((window.LISTE_ENTRAINEMENT && window.LISTE_ENTRAINEMENT[n]) || []).forEach(function (r) {
+      (r.series || []).forEach(function (s) {
+        var niv = s.niveau === "a1" || s.niveau === "a2" ? s.niveau : n;
+        if (!titre && niv === D.niveau && s.id === D.id) titre = s.titre;
+      });
+    });
+  });
+  if (titre) {
+    var trR = E.traduction(E.TEXTES.reprendre);
+    zone.innerHTML = '<a class="bouton" href="serie.html?niveau=' + D.niveau + "&amp;id=" + encodeURIComponent(D.id) + '">' +
+      esc("Reprendre : Niveau " + D.niveau.toUpperCase() + " · " + titre) + "</a>" +
+      // Traduction sous le bouton (dans le bouton, le style commun la mettrait à côté du texte).
+      (trR ? '<span class="tr" lang="' + codes[l] + '">' + esc(trR) + "</span>" : "");
+    zone.hidden = false;
+  }
 })();
 </script>
 </body>
