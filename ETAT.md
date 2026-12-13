@@ -1,4 +1,4 @@
-# État du projet — mis à jour le 12/12/2026
+# État du projet — mis à jour le 13/12/2026
 
 ## En ligne (branche main)
 ### Accueil
@@ -29,7 +29,7 @@ Compréhension des écrits B1 : 1 examen blanc (b1/comprehension-ecrits.html), 2
 |---|---|---|---|---|
 | 1 | Compréhension écrite | 5 séries | 7 séries | 5 séries |
 | 2 | Compréhension orale | 5 séries + 3 objets cités (audios) | 2 séries (audios) | 7 dialogues (audios) |
-| 3 | Écouter et lire | 5 textes | 8 textes | 5 textes |
+| 3 | Écouter et lire | 5 textes | 10 textes | 5 textes |
 | 4 | Vocabulaire | 5 séries | 1 série | 5 séries |
 | 5 | Grammaire | 5 séries | 1 série | 5 séries |
 | 6 | Conjugaison | 5 séries | 1 série | 5 séries |
@@ -38,6 +38,8 @@ Compréhension des écrits B1 : 1 examen blanc (b1/comprehension-ecrits.html), 2
 | 9 | Production orale | lien vers les examens blancs A1 | bientôt | 5 sujets (minuteur) |
 
 B1 : les 9 rubriques sont ouvertes (plus de carte grise). Scores dans delf-entrainement (« b1-ecoute-01 », « b1-vocabulaire-01 », « b1-lecture-01 »…) ; brouillons de production écrite aussi (« b1-ecrire-01 »…). La production orale n'enregistre rien.
+
+A2 « Écouter et lire » : 10 textes (ajout de « Un nouveau travail à la boulangerie » et « Un magasin de meubles »).
 
 ### Outils
 - Skill ajouter-sujets (étapes pour ajouter des sujets d'examen blanc).
@@ -67,6 +69,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Relire les traductions de la production orale B1 (entraînement, 5 sujets : consigne, situations et points).
 - Relire les traductions des consignes de la compréhension orale A1 (entraînement, 2 consignes).
 - Relire les consignes et traductions déjà signalées « à relire » (commentaires des fichiers), y compris celles reprises dans l'entraînement B1.
+- Relire la traduction anglaise des 2 textes A2 « Un nouveau travail à la boulangerie » et « Un magasin de meubles » (non affichée sur le site, gardée par le propriétaire).
 - Écouter et lire : ajouter des repères de temps si le texte est décalé
   (à confirmer après test à l'oreille).
 - Compréhension des écrits A1 (examens) : le corrigé n'a pas d'explications
