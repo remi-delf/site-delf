@@ -7,7 +7,10 @@
 window.LISTE_ENTRAINEMENT = window.LISTE_ENTRAINEMENT || {};
 window.LISTE_ENTRAINEMENT.b2 = [
   { titre: {"fr": "Compréhension écrite", "en": "Reading", "zh": "阅读理解", "vi": "Đọc hiểu"},
-    gris: true, bientotTexte: "Bientôt disponible.", series: [] },
+    series: [{ id: "lecture-01", titre: "L'agriculture en ville" },
+             { id: "lecture-02", titre: "La semaine de quatre jours" },
+             { id: "lecture-03", titre: "Les bibliothèques humaines" },
+             { id: "lecture-04", titre: "Les écrans à l'école" }] },
   { titre: {"fr": "Compréhension orale", "en": "Listening", "zh": "听力理解", "vi": "Nghe hiểu"},
     gris: true, bientotTexte: "Bientôt disponible.", series: [] },
   { titre: {"fr": "Écouter et lire", "en": "Listen and read", "zh": "边听边读", "vi": "Nghe và đọc"},
