@@ -24,20 +24,22 @@ delf-progression « b1-oral ».
 
 Compréhension des écrits B1 : 1 examen blanc (b1/comprehension-ecrits.html), 25 questions, scores dans delf-progression « b1-ecrits ».
 
-### Apprendre et s'entraîner (entrainement/index.html, #a1, #a2 ou #b1 ; A2 par défaut)
-| # | Rubrique | A1 | A2 | B1 |
-|---|---|---|---|---|
-| 1 | Compréhension écrite | 5 séries | 7 séries | 5 séries |
-| 2 | Compréhension orale | 5 séries + 3 objets cités (audios) | 2 séries (audios) | 7 dialogues (audios) |
-| 3 | Écouter et lire | 5 textes | 10 textes | 5 textes |
-| 4 | Vocabulaire | 5 séries | 1 série | 5 séries |
-| 5 | Grammaire | 5 séries | 1 série | 5 séries |
-| 6 | Conjugaison | 5 séries | 1 série | 5 séries |
-| 7 | Orthographe | 5 séries | 1 série | 5 séries |
-| 8 | Production écrite | 5 sujets (bouton IA) | 1 sujet (bouton IA) | 5 sujets (bouton IA) |
-| 9 | Production orale | lien vers les examens blancs A1 | bientôt | 5 sujets (minuteur) |
+### Apprendre et s'entraîner (entrainement/index.html, #a1, #a2, #b1 ou #b2 ; A2 par défaut)
+| # | Rubrique | A1 | A2 | B1 | B2 |
+|---|---|---|---|---|---|
+| 1 | Compréhension écrite | 5 séries | 7 séries | 5 séries | bientôt |
+| 2 | Compréhension orale | 5 séries + 3 objets cités (audios) | 2 séries (audios) | 7 dialogues (audios) | bientôt |
+| 3 | Écouter et lire | 5 textes | 10 textes | 5 textes | 5 textes |
+| 4 | Vocabulaire | 5 séries | 1 série | 5 séries | bientôt |
+| 5 | Grammaire | 5 séries | 1 série | 5 séries | bientôt |
+| 6 | Conjugaison | 5 séries | 1 série | 5 séries | bientôt |
+| 7 | Orthographe | 5 séries | 1 série | 5 séries | bientôt |
+| 8 | Production écrite | 5 sujets (bouton IA) | 1 sujet (bouton IA) | 5 sujets (bouton IA) | bientôt |
+| 9 | Production orale | lien vers les examens blancs A1 | bientôt | 5 sujets (minuteur) | bientôt |
 
 B1 : les 9 rubriques sont ouvertes (plus de carte grise). Scores dans delf-entrainement (« b1-ecoute-01 », « b1-vocabulaire-01 », « b1-lecture-01 »…) ; brouillons de production écrite aussi (« b1-ecrire-01 »…). La production orale n'enregistre rien.
+
+B2 : onglet ouvert avec « Écouter et lire » seulement (5 textes « série a », audios audio/entrainement/b2a_lire_…, pas de score). Les 8 autres rubriques sont en carte grise « Bientôt disponible. ».
 
 A2 « Écouter et lire » : 10 textes (ajout de « Un nouveau travail à la boulangerie » et « Un magasin de meubles »).
 
@@ -78,12 +80,13 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
   (sujet 1 ex. 1 q. 4, sujet 2 ex. 1 q. 1, sujet 8 ex. 1 q. 2) : à rendre exactes ou à laisser.
 - Entraînement A2 : data/entrainement/a2/parler-01.js existe mais n'est cité dans aucune
   liste (production orale A2 « bientôt »).
+- Entraînement B1 : déplacer « Le passé composé et l'imparfait » (grammaire-02) et « Le conditionnel et l'hypothèse » (grammaire-05) en Conjugaison (3ᵉ et 5ᵉ places, consigne de conjugaison, mêmes noms de fichiers, questions inchangées). À mettre en ligne seulement avec les 2 nouvelles séries de grammaire (grammaire-06 et grammaire-07, place à décider).
 - Prénom encore présent dans les commentaires de 116 fichiers (data/) : à retirer ou à laisser.
 
 ## Contenus prêts hors du dépôt (déclarés par le propriétaire, non vérifiés par Claude)
 - Production orale B2 : 5 sujets d'examen blanc.
-- Écouter et lire : textes B2. Audios à faire. (B1 : 5 textes en ligne ; autres textes B1 éventuels à confirmer.)
-- Entraînement B2 : des fichiers existent déjà (liste à confirmer).
+- Écouter et lire : B2 série a en ligne (5 textes). Autres textes B1 ou B2 éventuels à confirmer.
+- Entraînement B2 : fichiers hors du site : compréhension écrite, compréhension orale (sans audios), production écrite, production orale, fiches mémo (2 séries de chaque) ; lexique, grammaire, conjugaison à retrouver ; QCM à corriger (bonne réponse toujours la 2e).
 
 ## Prochaine étape
-Prochain choix : examens blancs manquants ou entraînement B2. Plus tard : enlever le prénom du dépôt public, relire les traductions.
+Prochain choix : examens blancs manquants ou autres rubriques de l'entraînement B2. Plus tard : enlever le prénom du dépôt public, relire les traductions.
