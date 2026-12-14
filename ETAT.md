@@ -45,6 +45,8 @@ B2 : onglet ouvert avec « Écouter et lire » seulement (5 textes « série a �
 
 A2 « Écouter et lire » : 10 textes (ajout de « Un nouveau travail à la boulangerie » et « Un magasin de meubles »).
 
+A1 Grammaire « Le pluriel » (grammaire-02) : 6 nouvelles questions (journaux, gâteaux, cheveux noirs, yeux, animaux, prix). Les mots inventés (chatx, livrex…) ont disparu. Le fichier d'origine du propriétaire, hors du site, a encore les anciennes questions.
+
 ### Outils
 - Skill ajouter-sujets (étapes pour ajouter des sujets d'examen blanc).
 - Page de vérification des exercices : outils/verifier.html (lecture seule, sans lien
