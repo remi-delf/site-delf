@@ -9,17 +9,17 @@ window.SERIE = {
     zh: "选择或写出正确的形式。",
     vi: "Chọn hoặc viết dạng đúng." },
   items: [
-    { type: "qcm", question: "J'ai deux ______.", choix: ["chat", "chatx", "chats"], r: 2,
+    { type: "qcm", question: "J'ai deux ______.", choix: ["chat", "chien", "chats"], r: 2,
       e: "On ajoute généralement un « s » au nom au pluriel." },
-    { type: "qcm", question: "Les ______ sont dans le sac.", choix: ["livres", "livre", "livrex"], r: 0,
+    { type: "qcm", question: "Les ______ sont dans le sac.", choix: ["livres", "livre", "cahier"], r: 0,
       e: "Le nom prend un « s » au pluriel." },
-    { type: "qcm", question: "Dans le jardin, il y a trois ______.", choix: ["arbre", "arbrex", "arbres"], r: 2,
+    { type: "qcm", question: "Dans le jardin, il y a trois ______.", choix: ["arbre", "banc", "arbres"], r: 2,
       e: "On ajoute un « s » à « arbre »." },
-    { type: "qcm", question: "Mes ______ sont propres.", choix: ["chaussures", "chaussure", "chaussurex"], r: 0,
+    { type: "qcm", question: "Mes ______ sont propres.", choix: ["chaussures", "chaussure", "chemise"], r: 0,
       e: "« Chaussures » est au pluriel." },
-    { type: "qcm", question: "Elle achète des ______.", choix: ["fleur", "fleurs", "fleurx"], r: 1,
+    { type: "qcm", question: "Elle achète des ______.", choix: ["fleur", "fleurs", "pomme"], r: 1,
       e: "Le pluriel de « fleur » s'écrit avec un « s »." },
-    { type: "qcm", question: "Les ______ sont ouvertes.", choix: ["fenêtre", "fenêtres", "fenêtrex"], r: 1,
+    { type: "qcm", question: "Les ______ sont ouvertes.", choix: ["fenêtre", "fenêtres", "porte"], r: 1,
       e: "Le nom féminin prend un « s » au pluriel." }
   ]
 };
