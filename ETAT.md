@@ -27,7 +27,7 @@ Compréhension des écrits B1 : 1 examen blanc (b1/comprehension-ecrits.html), 2
 ### Apprendre et s'entraîner (entrainement/index.html, #a1, #a2, #b1 ou #b2 ; A2 par défaut)
 | # | Rubrique | A1 | A2 | B1 | B2 |
 |---|---|---|---|---|---|
-| 1 | Compréhension écrite | 5 séries | 7 séries | 5 séries | bientôt |
+| 1 | Compréhension écrite | 5 séries | 7 séries | 5 séries | 4 séries |
 | 2 | Compréhension orale | 5 séries + 3 objets cités (audios) | 2 séries (audios) | 7 dialogues (audios) | bientôt |
 | 3 | Écouter et lire | 5 textes | 10 textes | 5 textes | 5 textes |
 | 4 | Vocabulaire | 5 séries | 1 série | 5 séries | bientôt |
@@ -41,7 +41,7 @@ B1 : les 9 rubriques sont ouvertes (plus de carte grise). Scores dans delf-entra
 
 B1 Grammaire : négation, comparaison, pronoms compléments, pronoms relatifs, connecteurs logiques. B1 Conjugaison : 7 séries, dont grammaire-02 et grammaire-05 (déplacées de la grammaire ; noms de fichiers gardés pour garder les scores des élèves).
 
-B2 : onglet ouvert avec « Écouter et lire » seulement (5 textes « série a », audios audio/entrainement/b2a_lire_…, pas de score). Les 8 autres rubriques sont en carte grise « Bientôt disponible. ».
+B2 : onglet ouvert avec « Compréhension écrite » (4 séries : lecture-01 à lecture-04, scores dans delf-entrainement « b2-lecture-01 »…) et « Écouter et lire » (5 textes « série a », audios audio/entrainement/b2a_lire_…, pas de score). Les 7 autres rubriques sont en carte grise « Bientôt disponible. ».
 
 A2 « Écouter et lire » : 10 textes (ajout de « Un nouveau travail à la boulangerie » et « Un magasin de meubles »).
 
@@ -75,6 +75,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Relire les traductions de la production orale B1 (entraînement, 5 sujets : consigne, situations et points).
 - Relire les traductions des consignes de la compréhension orale A1 (entraînement, 2 consignes).
 - Relire les consignes et traductions déjà signalées « à relire » (commentaires des fichiers), y compris celles reprises dans l'entraînement B1.
+- Relire les 28 explications de la compréhension écrite B2 (entraînement, 4 séries), écrites par l'IA.
 - Relire la traduction anglaise des 2 textes A2 « Un nouveau travail à la boulangerie » et « Un magasin de meubles » (non affichée sur le site, gardée par le propriétaire).
 - Écouter et lire : ajouter des repères de temps si le texte est décalé
   (à confirmer après test à l'oreille).
@@ -89,7 +90,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 ## Contenus prêts hors du dépôt (déclarés par le propriétaire, non vérifiés par Claude)
 - Production orale B2 : 5 sujets d'examen blanc.
 - Écouter et lire : B2 série a en ligne (5 textes). Autres textes B1 ou B2 éventuels à confirmer.
-- Entraînement B2 : fichiers hors du site : compréhension écrite, compréhension orale (sans audios), production écrite, production orale, fiches mémo (2 séries de chaque) ; lexique, grammaire, conjugaison à retrouver ; QCM à corriger (bonne réponse toujours la 2e).
+- Entraînement B2 : compréhension écrite en ligne (4 séries, textes des 2 PDF « Comprehension_Ecrite »). Fichiers hors du site : compréhension orale (sans audios), production écrite, production orale, fiches mémo (2 séries de chaque) ; lexique, grammaire, conjugaison à retrouver ; QCM à corriger (bonne réponse toujours la 2e).
 
 ## Prochaine étape
 Prochain choix : examens blancs manquants ou autres rubriques de l'entraînement B2. Plus tard : enlever le prénom du dépôt public, relire les traductions.
