@@ -32,12 +32,14 @@ Compréhension des écrits B1 : 1 examen blanc (b1/comprehension-ecrits.html), 2
 | 3 | Écouter et lire | 5 textes | 10 textes | 5 textes | 5 textes |
 | 4 | Vocabulaire | 5 séries | 1 série | 5 séries | bientôt |
 | 5 | Grammaire | 5 séries | 1 série | 5 séries | bientôt |
-| 6 | Conjugaison | 5 séries | 1 série | 5 séries | bientôt |
+| 6 | Conjugaison | 5 séries | 1 série | 7 séries | bientôt |
 | 7 | Orthographe | 5 séries | 1 série | 5 séries | bientôt |
 | 8 | Production écrite | 5 sujets (bouton IA) | 1 sujet (bouton IA) | 5 sujets (bouton IA) | bientôt |
 | 9 | Production orale | lien vers les examens blancs A1 | bientôt | 5 sujets (minuteur) | bientôt |
 
 B1 : les 9 rubriques sont ouvertes (plus de carte grise). Scores dans delf-entrainement (« b1-ecoute-01 », « b1-vocabulaire-01 », « b1-lecture-01 »…) ; brouillons de production écrite aussi (« b1-ecrire-01 »…). La production orale n'enregistre rien.
+
+B1 Grammaire : négation, comparaison, pronoms compléments, pronoms relatifs, connecteurs logiques. B1 Conjugaison : 7 séries, dont grammaire-02 et grammaire-05 (déplacées de la grammaire ; noms de fichiers gardés pour garder les scores des élèves).
 
 B2 : onglet ouvert avec « Écouter et lire » seulement (5 textes « série a », audios audio/entrainement/b2a_lire_…, pas de score). Les 8 autres rubriques sont en carte grise « Bientôt disponible. ».
 
@@ -80,7 +82,6 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
   (sujet 1 ex. 1 q. 4, sujet 2 ex. 1 q. 1, sujet 8 ex. 1 q. 2) : à rendre exactes ou à laisser.
 - Entraînement A2 : data/entrainement/a2/parler-01.js existe mais n'est cité dans aucune
   liste (production orale A2 « bientôt »).
-- Entraînement B1 : déplacer « Le passé composé et l'imparfait » (grammaire-02) et « Le conditionnel et l'hypothèse » (grammaire-05) en Conjugaison (3ᵉ et 5ᵉ places, consigne de conjugaison, mêmes noms de fichiers, questions inchangées). À mettre en ligne seulement avec les 2 nouvelles séries de grammaire (grammaire-06 et grammaire-07, place à décider).
 - Prénom encore présent dans les commentaires de 116 fichiers (data/) : à retirer ou à laisser.
 
 ## Contenus prêts hors du dépôt (déclarés par le propriétaire, non vérifiés par Claude)
