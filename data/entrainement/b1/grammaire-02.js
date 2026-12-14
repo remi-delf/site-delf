@@ -1,10 +1,12 @@
 // Série 2 de grammaire B1. Contenu fourni par le propriétaire.
 // Généré par script à partir du fichier du propriétaire (questions, choix et explications recopiés tels quels).
 // Rubrique et consigne reprises telles quelles de l'A1 (traduction par l'IA, à faire relire).
+// Déplacée en Conjugaison : le nom de fichier « grammaire-02 » est gardé pour garder les scores des élèves.
+// Rubrique et consigne reprises telles quelles de conjugaison-01.
 window.SERIE = {
-  rubrique: {"fr": "Grammaire", "en": "Grammar", "zh": "语法", "vi": "Ngữ pháp"},
+  rubrique: {"fr": "Conjugaison", "en": "Verb conjugation", "zh": "动词变位", "vi": "Chia động từ"},
   titre: "Le passé composé et l'imparfait",
-  consigne: {"fr": "Choisissez ou écrivez la bonne forme.", "en": "Choose or write the correct form.", "zh": "选择或写出正确的形式。", "vi": "Chọn hoặc viết dạng đúng."},
+  consigne: {"fr": "Conjuguez les verbes au bon temps.", "en": "Conjugate the verbs in the correct tense.", "zh": "把动词变成正确的时态。", "vi": "Chia động từ ở thì đúng."},
   items: [
     { type: "qcm", question: "À huit heures hier soir, je ______ déjà depuis deux heures.", choix: ["travaillais", "ai travaillé", "travaillerai"], r: 0,
       e: "« Travaillais » est à l'imparfait, utilisé ici pour une action qui durait déjà à ce moment-là." },
