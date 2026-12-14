@@ -1,4 +1,4 @@
-# État du projet — mis à jour le 13/12/2026
+# État du projet — mis à jour le 14/12/2026
 
 ## En ligne (branche main)
 ### Accueil
