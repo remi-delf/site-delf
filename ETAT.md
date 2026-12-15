@@ -12,7 +12,7 @@
 | A1 | 3 sujets (24 audios) | 3 sujets | bientôt | 5 sujets |
 | A2 | 2 sujets | 9 sujets | 10 sujets | 10 sujets |
 | B1 | 1 sujet (5 audios) | 1 sujet | 5 sujets | 5 sujets |
-| B2 | bientôt | 5 sujets | bientôt | bientôt |
+| B2 | bientôt | 5 sujets | 3 sujets | bientôt |
 
 Les productions écrites et orales se corrigent avec une IA (bouton « Copier le prompt »).
 
@@ -23,6 +23,8 @@ Compréhension de l'oral B1 : 1 examen blanc (b1/comprehension-oral.html), score
 delf-progression « b1-oral ».
 
 Compréhension des écrits B1 : 1 examen blanc (b1/comprehension-ecrits.html), 25 questions, scores dans delf-progression « b1-ecrits ».
+
+Production écrite B2 : 3 examens blancs (b2/production-ecrite.html, sujets du PDF 1 « Production_Ecrite »), 1 heure, 250 mots minimum, notes dans delf-b2 partie « ecrite ». Barème et prompt d'entraînement, non officiels, reformulés d'après la grille officielle B2.
 
 ### Apprendre et s'entraîner (entrainement/index.html, #a1, #a2, #b1 ou #b2 ; A2 par défaut)
 | # | Rubrique | A1 | A2 | B1 | B2 |
@@ -66,7 +68,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 
 ## Reste à faire
 - Espaces insécables : la phrase « Faire corriger par une IA » (js/entrainement/serie.js) reste à corriger, avec l'accueil et les examens blancs.
-- Examens blancs manquants : A1 (écrit), B2 (oral, écrit, orale),
+- Examens blancs manquants : A1 (écrit), B2 (oral, orale),
   C1 et C2.
 - Bouton « Reprendre » sur l'accueil : à décider plus tard (la page de l'entraînement l'a déjà).
 - Relecture des traductions anglais, chinois, vietnamien par des locuteurs ; traductions de « Reprendre » (en, zh, vi) à faire relire.
@@ -75,6 +77,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Relire les traductions de la production orale B1 (entraînement, 5 sujets : consigne, situations et points).
 - Relire les traductions des consignes de la compréhension orale A1 (entraînement, 2 consignes).
 - Relire les consignes et traductions déjà signalées « à relire » (commentaires des fichiers), y compris celles reprises dans l'entraînement B1.
+- Relire le barème et le prompt de la production écrite B2 (examen blanc : data/b2/bareme_ecrite.js et prompt_ecrite.js), écrits par l'IA.
 - Relire les 28 explications de la compréhension écrite B2 (entraînement, 4 séries), écrites par l'IA.
 - Relire la traduction anglaise des 2 textes A2 « Un nouveau travail à la boulangerie » et « Un magasin de meubles » (non affichée sur le site, gardée par le propriétaire).
 - Écouter et lire : ajouter des repères de temps si le texte est décalé
