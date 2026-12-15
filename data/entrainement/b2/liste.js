@@ -28,7 +28,9 @@ window.LISTE_ENTRAINEMENT.b2 = [
   { titre: {"fr": "Orthographe", "en": "Spelling", "zh": "拼写", "vi": "Chính tả"},
     gris: true, bientotTexte: "Bientôt disponible.", series: [] },
   { titre: {"fr": "Production écrite", "en": "Writing", "zh": "书面表达", "vi": "Viết"},
-    gris: true, bientotTexte: "Bientôt disponible.", series: [] },
+    series: [{ id: "ecrire-01", titre: "La cantine d'entreprise", libre: true },
+             { id: "ecrire-02", titre: "Les vols courts", libre: true },
+             { id: "ecrire-03", titre: "L'éclairage public la nuit", libre: true }] },
   { titre: {"fr": "Production orale", "en": "Speaking", "zh": "口语表达", "vi": "Nói"},
     gris: true, bientotTexte: "Bientôt disponible.", series: [] }
 ];
