@@ -30,7 +30,7 @@ Production écrite B2 : 3 examens blancs (b2/production-ecrite.html, sujets du P
 | # | Rubrique | A1 | A2 | B1 | B2 |
 |---|---|---|---|---|---|
 | 1 | Compréhension écrite | 5 séries | 7 séries | 5 séries | 4 séries |
-| 2 | Compréhension orale | 5 séries + 3 objets cités (audios) | 2 séries (audios) | 7 dialogues (audios) | bientôt |
+| 2 | Compréhension orale | 5 séries + 3 objets cités (audios) | 2 séries (audios) | 7 dialogues (audios) | 6 séries (audios) |
 | 3 | Écouter et lire | 5 textes | 10 textes | 5 textes | 5 textes |
 | 4 | Vocabulaire | 5 séries | 1 série | 5 séries | bientôt |
 | 5 | Grammaire | 5 séries | 1 série | 5 séries | bientôt |
@@ -43,7 +43,7 @@ B1 : les 9 rubriques sont ouvertes (plus de carte grise). Scores dans delf-entra
 
 B1 Grammaire : négation, comparaison, pronoms compléments, pronoms relatifs, connecteurs logiques. B1 Conjugaison : 7 séries, dont grammaire-02 et grammaire-05 (déplacées de la grammaire ; noms de fichiers gardés pour garder les scores des élèves).
 
-B2 : onglet ouvert avec « Compréhension écrite » (4 séries : lecture-01 à lecture-04, scores dans delf-entrainement « b2-lecture-01 »…), « Écouter et lire » (5 textes « série a », audios audio/entrainement/b2a_lire_…, pas de score) et « Production écrite » (3 séries : ecrire-01 à ecrire-03, sujets du PDF 2 « Production_Ecrite », bouton IA avec un prompt B2, brouillons dans delf-entrainement « b2-ecrire-01 »…). Les 6 autres rubriques sont en carte grise « Bientôt disponible. ».
+B2 : onglet ouvert avec « Compréhension écrite » (4 séries : lecture-01 à lecture-04, scores dans delf-entrainement « b2-lecture-01 »…), « Compréhension orale » (6 séries : ecoute-01 à ecoute-06, audios audio/entrainement/b2_entr_oral_…, scores dans delf-entrainement « b2-ecoute-01 »…), « Écouter et lire » (5 textes « série a », audios audio/entrainement/b2a_lire_…, pas de score) et « Production écrite » (3 séries : ecrire-01 à ecrire-03, sujets du PDF 2 « Production_Ecrite », bouton IA avec un prompt B2, brouillons dans delf-entrainement « b2-ecrire-01 »…). Les 5 autres rubriques sont en carte grise « Bientôt disponible. ».
 
 A2 « Écouter et lire » : 10 textes (ajout de « Un nouveau travail à la boulangerie » et « Un magasin de meubles »).
 
@@ -80,6 +80,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Relire le barème et le prompt de la production écrite B2 (examen blanc : data/b2/bareme_ecrite.js et prompt_ecrite.js), écrits par l'IA.
 - Relire les 28 explications de la compréhension écrite B2 (entraînement, 4 séries), écrites par l'IA.
 - Relire les traductions (consignes et points à cocher) et le prompt de la production écrite B2 de l'entraînement (3 séries, data/entrainement/b2/), écrits par l'IA.
+- Relire les 36 questions, les explications et la traduction de la consigne de la compréhension orale B2 (entraînement, 6 séries), écrites par l'IA. Les 6 audios ont déjà été vérifiés à l'oreille par le propriétaire.
 - Relire la traduction anglaise des 2 textes A2 « Un nouveau travail à la boulangerie » et « Un magasin de meubles » (non affichée sur le site, gardée par le propriétaire).
 - Écouter et lire : ajouter des repères de temps si le texte est décalé
   (à confirmer après test à l'oreille).
@@ -94,7 +95,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 ## Contenus prêts hors du dépôt (déclarés par le propriétaire, non vérifiés par Claude)
 - Production orale B2 : 5 sujets d'examen blanc.
 - Écouter et lire : B2 série a en ligne (5 textes). Autres textes B1 ou B2 éventuels à confirmer.
-- Entraînement B2 : compréhension écrite en ligne (4 séries, textes des 2 PDF « Comprehension_Ecrite »). Fichiers hors du site : compréhension orale (sans audios), production écrite, production orale, fiches mémo (2 séries de chaque) ; lexique, grammaire, conjugaison à retrouver ; QCM à corriger (bonne réponse toujours la 2e).
+- Entraînement B2 : compréhension écrite en ligne (4 séries, textes des 2 PDF « Comprehension_Ecrite ») ; compréhension orale en ligne (6 séries, 6 audios du propriétaire). Fichiers hors du site : PDF de production écrite, production orale et fiches mémo (2 séries de chaque) ; lexique, grammaire, conjugaison à retrouver ; QCM à corriger (bonne réponse toujours la 2e).
 
 ## Prochaine étape
 Prochain choix : examens blancs manquants ou autres rubriques de l'entraînement B2. Plus tard : enlever le prénom du dépôt public, relire les traductions.
