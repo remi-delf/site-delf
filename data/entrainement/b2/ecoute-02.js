@@ -11,13 +11,13 @@ window.SERIE = {
   items: [
     { type: "qcm", question: "Pourquoi les trains de nuit avaient-ils été abandonnés ?", choix: ["À cause des avions à bas prix et des trains rapides", "Parce que les voyageurs y dormaient vraiment très mal", "Parce que la plupart des gares fermaient la nuit"], r: 0,
       e: "Le chroniqueur dit qu'ils ont été abandonnés « face à la concurrence féroce des compagnies aériennes à bas prix »." },
-    { type: "qcm", question: "Pourquoi reviennent-ils aujourd'hui ?", choix: ["Les billets d'avion sont devenus beaucoup plus chers", "Beaucoup de voyageurs veulent éviter l'avion", "Les grandes villes ont interdit les voitures"], r: 1,
+    { type: "qcm", question: "Pourquoi reviennent-ils aujourd'hui ?", choix: ["Les billets d'avion sont devenus beaucoup plus chers", "Beaucoup de voyageurs veulent éviter l'avion pour le climat", "Les grandes villes ont interdit les voitures"], r: 1,
       e: "Le chroniqueur parle du « souhait de nombreux citoyens de réduire leur empreinte carbone en évitant l'avion »." },
     { type: "qcm", question: "Quel pays a lancé ce renouveau ?", choix: ["La France", "La Belgique", "L'Autriche"], r: 2,
       e: "Le renouveau a été « impulsée par les chemins de fer autrichiens »." },
     { type: "qcm", question: "Quel avantage pratique le chroniqueur cite-t-il ?", choix: ["On arrive directement à l'aéroport", "On peut travailler dans un vrai bureau", "On économise une nuit d'hôtel"], r: 2,
       e: "Le chroniqueur dit : « économisant ainsi une nuit d'hôtel »." },
-    { type: "qcm", question: "Comment sont les nouveaux trains ?", choix: ["Plus confortables, avec cabines individuelles", "Plus bruyants et moins confortables qu'autrefois", "Sans lits ni cabines, avec seulement des sièges"], r: 0,
+    { type: "qcm", question: "Comment sont les nouveaux trains ?", choix: ["Plus confortables, avec des cabines individuelles", "Plus bruyants et moins confortables qu'autrefois", "Sans lits ni cabines, avec seulement des sièges"], r: 0,
       e: "Le chroniqueur parle de « cabines individuelles plus confortables »." },
     { type: "qcm", question: "Quel problème reste-t-il ?", choix: ["Les trains roulent beaucoup trop vite", "Il manque des wagons adaptés", "Personne ne veut plus voyager la nuit"], r: 1,
       e: "Le chroniqueur parle d'« une pénurie de wagons adaptés »." }

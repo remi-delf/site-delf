@@ -11,15 +11,15 @@ window.SERIE = {
   items: [
     { type: "qcm", question: "De quel covoiturage parle le chroniqueur ?", choix: ["Celui pour partir en week-end ou en vacances", "Celui entre le domicile et le travail", "Celui pour voyager d'un pays à un autre"], r: 1,
       e: "Le chroniqueur parle du « covoiturage domicile-travail »." },
-    { type: "qcm", question: "Pourquoi les régions encouragent-elles ce covoiturage ?", choix: ["Pour réduire les embouteillages", "Pour vendre davantage de voitures", "Pour remplacer les trains régionaux"], r: 0,
+    { type: "qcm", question: "Pourquoi les régions encouragent-elles ce covoiturage ?", choix: ["Pour réduire les embouteillages", "Pour vendre des voitures", "Pour remplacer les trains régionaux"], r: 0,
       e: "Le chroniqueur dit : « Pour réduire les embouteillages aux heures de pointe »." },
-    { type: "qcm", question: "Comment les régions aident-elles ?", choix: ["Elles offrent des voitures aux conducteurs", "Elles interdisent de rouler seul en voiture", "Elles financent une partie des trajets"], r: 2,
+    { type: "qcm", question: "Comment les régions aident-elles ?", choix: ["Elles offrent des voitures neuves", "Elles interdisent de rouler seul en voiture", "Elles financent une partie des trajets"], r: 2,
       e: "Le chroniqueur dit : « de nombreuses régions subventionnent désormais les trajets »." },
-    { type: "qcm", question: "Qu'ont créé certaines métropoles ?", choix: ["Des péages plus chers pour les voitures seules", "Des voies réservées et des parkings gratuits", "Des lignes de bus qui circulent toute la nuit"], r: 1,
+    { type: "qcm", question: "Qu'ont créé certaines métropoles ?", choix: ["Des péages plus chers pour les voitures seules", "Des voies réservées sur autoroute et des parkings relais gratuits", "Des lignes de bus qui circulent toute la nuit"], r: 1,
       e: "Le chroniqueur cite « des voies réservées sur les autoroutes et des parkings relais gratuits »." },
     { type: "qcm", question: "Pourquoi beaucoup d'automobilistes hésitent-ils encore ?", choix: ["Les applications de covoiturage coûtent cher", "Ils ont peur de perdre leur autonomie", "Ils trouvent les voitures des autres peu sûres"], r: 1,
       e: "Le chroniqueur dit : « principalement par peur de perdre leur autonomie »." },
-    { type: "qcm", question: "Que propose la « garantie retour » ?", choix: ["Un taxi ou un train si le conducteur annule", "Le remboursement de l'essence du conducteur", "Une voiture de location pour toute la semaine"], r: 0,
+    { type: "qcm", question: "Que propose la « garantie retour » ?", choix: ["Un taxi ou un billet de train si le conducteur annule", "Le remboursement de l'essence du conducteur", "Une voiture de location pour toute la semaine"], r: 0,
       e: "Le chroniqueur dit : « l'application finance un taxi ou un billet de train pour ramener le passager chez lui »." }
   ]
 };

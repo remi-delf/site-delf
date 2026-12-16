@@ -15,11 +15,11 @@ window.SERIE = {
       e: "L'intervenant dit que cette mesure « profite avant tout aux catégories diplômées et aux touristes »." },
     { type: "qcm", question: "Que perdraient les musées avec la gratuité pour tous ?", choix: ["Des recettes précieuses", "Une partie de leurs œuvres", "Leurs visiteurs les plus fidèles"], r: 0,
       e: "L'intervenant dit : « Plutôt que de renoncer à des recettes précieuses »." },
-    { type: "qcm", question: "Selon lui, quel est le vrai obstacle ?", choix: ["Le prix du billet d'entrée, beaucoup trop élevé", "Des horaires d'ouverture mal adaptés au public", "L'idée que ces lieux ne sont pas pour eux"], r: 2,
+    { type: "qcm", question: "Selon lui, quel est le vrai obstacle ?", choix: ["Le prix du billet d'entrée, beaucoup trop élevé", "Des horaires d'ouverture mal adaptés au public", "L'idée que les musées ne sont pas faits pour eux"], r: 2,
       e: "L'intervenant dit : « elle est avant tout symbolique : beaucoup pensent que ces lieux ne sont pas faits pour eux »." },
-    { type: "qcm", question: "Pour qui veut-il garder la gratuité ?", choix: ["Pour les touristes venus de l'étranger en groupe", "Pour les jeunes et les demandeurs d'emploi", "Pour tous les visiteurs, chaque dimanche matin"], r: 1,
+    { type: "qcm", question: "Pour qui veut-il garder la gratuité ?", choix: ["Pour les touristes venus de l'étranger en groupe", "Pour les jeunes et les demandeurs d'emploi", "Pour tous les visiteurs le dimanche"], r: 1,
       e: "L'intervenant veut « maintenir la gratuité pour les jeunes et les demandeurs d'emploi »." },
-    { type: "qcm", question: "Que propose-t-il aussi ?", choix: ["Construire de nouveaux musées en centre-ville", "Fermer les musées un jour de plus par semaine", "Aller vers le public dans les quartiers"], r: 2,
+    { type: "qcm", question: "Que propose-t-il aussi ?", choix: ["Construire de nouveaux musées en centre-ville", "Fermer les musées un jour de plus par semaine", "Aller vers le public dans les quartiers et les écoles"], r: 2,
       e: "L'intervenant veut « investir massivement dans la médiation culturelle hors les murs, directement dans les quartiers et les écoles »." }
   ]
 };
