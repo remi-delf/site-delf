@@ -33,7 +33,7 @@ Production écrite B2 : 3 examens blancs (b2/production-ecrite.html, sujets du P
 | 2 | Compréhension orale | 5 séries + 3 objets cités (audios) | 2 séries (audios) | 7 dialogues (audios) | 6 séries (audios) |
 | 3 | Écouter et lire | 5 textes | 10 textes | 5 textes | 5 textes |
 | 4 | Vocabulaire | 5 séries | 1 série | 5 séries | 5 séries |
-| 5 | Grammaire | 5 séries | 1 série | 5 séries | bientôt |
+| 5 | Grammaire | 5 séries | 1 série | 5 séries | 5 séries |
 | 6 | Conjugaison | 5 séries | 1 série | 7 séries | 6 séries |
 | 7 | Orthographe | 5 séries | 1 série | 5 séries | bientôt |
 | 8 | Production écrite | 5 sujets (bouton IA) | 1 sujet (bouton IA) | 5 sujets (bouton IA) | 3 séries |
@@ -43,7 +43,7 @@ B1 : les 9 rubriques sont ouvertes (plus de carte grise). Scores dans delf-entra
 
 B1 Grammaire : négation, comparaison, pronoms compléments, pronoms relatifs, connecteurs logiques. B1 Conjugaison : 7 séries, dont grammaire-02 et grammaire-05 (déplacées de la grammaire ; noms de fichiers gardés pour garder les scores des élèves).
 
-B2 : onglet ouvert avec « Compréhension écrite » (4 séries : lecture-01 à lecture-04, scores dans delf-entrainement « b2-lecture-01 »…), « Compréhension orale » (6 séries : ecoute-01 à ecoute-06, audios audio/entrainement/b2_entr_oral_…, scores dans delf-entrainement « b2-ecoute-01 »…), « Vocabulaire » (5 séries : vocabulaire-01 à vocabulaire-05, scores dans delf-entrainement « b2-vocabulaire-01 »…), « Conjugaison » (6 séries : conjugaison-01 à conjugaison-06, scores dans delf-entrainement « b2-conjugaison-01 »…), « Écouter et lire » (5 textes « série a », audios audio/entrainement/b2a_lire_…, pas de score) et « Production écrite » (3 séries : ecrire-01 à ecrire-03, sujets du PDF 2 « Production_Ecrite », bouton IA avec un prompt B2, brouillons dans delf-entrainement « b2-ecrire-01 »…). Les 3 autres rubriques sont en carte grise « Bientôt disponible. ».
+B2 : onglet ouvert avec « Compréhension écrite » (4 séries : lecture-01 à lecture-04, scores dans delf-entrainement « b2-lecture-01 »…), « Compréhension orale » (6 séries : ecoute-01 à ecoute-06, audios audio/entrainement/b2_entr_oral_…, scores dans delf-entrainement « b2-ecoute-01 »…), « Vocabulaire » (5 séries : vocabulaire-01 à vocabulaire-05, scores dans delf-entrainement « b2-vocabulaire-01 »…), « Grammaire » (5 séries : grammaire-01 à grammaire-05, scores dans delf-entrainement « b2-grammaire-01 »…), « Conjugaison » (6 séries : conjugaison-01 à conjugaison-06, scores dans delf-entrainement « b2-conjugaison-01 »…), « Écouter et lire » (5 textes « série a », audios audio/entrainement/b2a_lire_…, pas de score) et « Production écrite » (3 séries : ecrire-01 à ecrire-03, sujets du PDF 2 « Production_Ecrite », bouton IA avec un prompt B2, brouillons dans delf-entrainement « b2-ecrire-01 »…). Les 2 autres rubriques sont en carte grise « Bientôt disponible. ».
 
 A2 « Écouter et lire » : 10 textes (ajout de « Un nouveau travail à la boulangerie » et « Un magasin de meubles »).
 
@@ -83,6 +83,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Relire les 36 questions, les explications et la traduction de la consigne de la compréhension orale B2 (entraînement, 6 séries), écrites par l'IA. Les 6 audios ont déjà été vérifiés à l'oreille par le propriétaire.
 - Relire la consigne du vocabulaire B2 (entraînement, 5 séries), reprise du B1, traduction par l'IA.
 - Relire la consigne de la conjugaison B2 (entraînement, 6 séries), reprise du B1, traduction par l'IA.
+- Relire la consigne de la grammaire B2 (entraînement, 5 séries), reprise du B1, traduction par l'IA.
 - Relire la traduction anglaise des 2 textes A2 « Un nouveau travail à la boulangerie » et « Un magasin de meubles » (non affichée sur le site, gardée par le propriétaire).
 - Écouter et lire : ajouter des repères de temps si le texte est décalé
   (à confirmer après test à l'oreille).
