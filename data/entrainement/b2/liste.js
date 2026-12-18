@@ -54,5 +54,10 @@ window.LISTE_ENTRAINEMENT.b2 = [
              { id: "ecrire-02", titre: "Les vols courts", libre: true },
              { id: "ecrire-03", titre: "L'éclairage public la nuit", libre: true }] },
   { titre: {"fr": "Production orale", "en": "Speaking", "zh": "口语表达", "vi": "Nói"},
-    gris: true, bientotTexte: "Bientôt disponible.", series: [] }
+    series: [{ id: "parler-01", titre: "Les quotas touristiques", libre: true },
+             { id: "parler-02", titre: "Le droit à la déconnexion", libre: true },
+             { id: "parler-03", titre: "Le vote obligatoire", libre: true },
+             { id: "parler-04", titre: "Les devoirs à la maison", libre: true },
+             { id: "parler-05", titre: "La vidéosurveillance en ville", libre: true },
+             { id: "parler-06", titre: "La semaine de quatre jours", libre: true }] }
 ];

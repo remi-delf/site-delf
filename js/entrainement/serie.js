@@ -337,15 +337,23 @@
   }
 
   // ---------- Production orale ----------
+  // Champs facultatifs (B2), affichés seulement s'ils existent, en français seulement :
+  // document (texte déclencheur), problematique, pistes (liste, dans un bloc fermé), conseil (phrase au-dessus du minuteur).
+  // Le modèle de réponse (modele) est facultatif : sans lui, le bloc « Voir un modèle de réponse » n'est pas affiché.
   function parole(S) {
     var P = S.parole, duree = P.duree || 120;
     app.innerHTML = entete(S) +
       '<div class="carte"><h3>' + esc(E.fr(P.situation)) + "</h3>" + E.spanTraduction(P.situation) + "</div>" +
+      (P.document ? '<h2>Document</h2><div class="carte"><p>' + esc(P.document) + "</p></div>" : "") +
+      (P.problematique ? '<h2>Problématique</h2><div class="carte"><p>' + esc(P.problematique) + "</p></div>" : "") +
+      (P.pistes ? '<details class="carte"><summary>Voir des pistes</summary><ul>' +
+        P.pistes.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul></details>" : "") +
       '<h2>' + E.bilingue("phrasesUtiles") + '</h2><ul class="phrases-utiles">' +
       P.phrases.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul>" +
-      '<details class="carte"><summary>' + esc(E.TEXTES.modele.fr) + "</summary>" +
-      P.modele.split("\n").map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + "</details>" +
-      '<h2>' + E.bilingue("minuteur") + '</h2><div class="carte"><p class="minuteur" id="chrono"></p>' +
+      (P.modele ? '<details class="carte"><summary>' + esc(E.TEXTES.modele.fr) + "</summary>" +
+      P.modele.split("\n").map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + "</details>" : "") +
+      '<h2>' + E.bilingue("minuteur") + '</h2><div class="carte">' + (P.conseil ? "<p>" + esc(P.conseil) + "</p>" : "") +
+      '<p class="minuteur" id="chrono"></p>' +
       '<div class="actions" style="justify-content:center"><button type="button" id="chrono-bouton">' + esc(E.TEXTES.demarrer.fr) + "</button></div></div>" +
       points(P.points) +
       '<p class="actions"><a class="bouton" href="' + rubriques + '">' + E.bilingue("retour") + "</a></p>";
