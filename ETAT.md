@@ -1,4 +1,4 @@
-# État du projet — mis à jour le 14/12/2026
+# État du projet — mis à jour le 19/12/2026
 
 ## En ligne (branche main)
 ### Accueil
@@ -12,7 +12,7 @@
 | A1 | 3 sujets (24 audios) | 3 sujets | bientôt | 5 sujets |
 | A2 | 2 sujets | 9 sujets | 10 sujets | 10 sujets |
 | B1 | 1 sujet (5 audios) | 1 sujet | 5 sujets | 5 sujets |
-| B2 | bientôt | 5 sujets | 3 sujets | bientôt |
+| B2 | bientôt | 5 sujets | 3 sujets | 5 sujets |
 
 Les productions écrites et orales se corrigent avec une IA (bouton « Copier le prompt »).
 
@@ -25,6 +25,8 @@ delf-progression « b1-oral ».
 Compréhension des écrits B1 : 1 examen blanc (b1/comprehension-ecrits.html), 25 questions, scores dans delf-progression « b1-ecrits ».
 
 Production écrite B2 : 3 examens blancs (b2/production-ecrite.html, sujets du PDF 1 « Production_Ecrite »), 1 heure, 250 mots minimum, notes dans delf-b2 partie « ecrite ». Barème et prompt d'entraînement, non officiels, reformulés d'après la grille officielle B2.
+
+Production orale B2 : 5 examens blancs (b2/production-orale.html). Tirage de 2 sujets au hasard, le candidat en choisit 1. Minuteur de préparation de 30 minutes, puis minuteur du monologue de 7 minutes (étape 3, épreuve avec une IA). Note entière sur 25, enregistrée dans delf-b2 partie « orale ». Les modèles (problème, exposé, questions) s'affichent seulement après la note. Barème d'entraînement d'après la grille officielle B2 (non officiel) et prompt de correction par IA (bouton « Copier le prompt »).
 
 ### Apprendre et s'entraîner (entrainement/index.html, #a1, #a2, #b1 ou #b2 ; A2 par défaut)
 | # | Rubrique | A1 | A2 | B1 | B2 |
@@ -68,7 +70,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 
 ## Reste à faire
 - Espaces insécables : la phrase « Faire corriger par une IA » (js/entrainement/serie.js) reste à corriger, avec l'accueil et les examens blancs.
-- Examens blancs manquants : A1 (écrit), B2 (oral, orale),
+- Examens blancs manquants : A1 (écrit), B2 (oral),
   C1 et C2.
 - Bouton « Reprendre » sur l'accueil : à décider plus tard (la page de l'entraînement l'a déjà).
 - Relecture des traductions anglais, chinois, vietnamien par des locuteurs ; traductions de « Reprendre » (en, zh, vi) à faire relire.
@@ -86,6 +88,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Relire la consigne de la grammaire B2 (entraînement, 5 séries), reprise du B1, traduction par l'IA.
 - Relire la consigne de l'orthographe B2 (entraînement, 5 séries), reprise du B1, traduction par l'IA.
 - Relire la consigne de la production orale B2 (entraînement, 6 sujets), reprise du B1, traduction par l'IA.
+- Relire les 5 sujets, le barème et le prompt de la production orale B2 (examen blanc : data/b2/orale_01.js à orale_05.js, bareme_orale.js et prompt_orale.js), écrits par l'IA.
 - Relire la traduction anglaise des 2 textes A2 « Un nouveau travail à la boulangerie » et « Un magasin de meubles » (non affichée sur le site, gardée par le propriétaire).
 - Écouter et lire : ajouter des repères de temps si le texte est décalé
   (à confirmer après test à l'oreille).
@@ -98,9 +101,9 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Prénom encore présent dans les commentaires de 116 fichiers (data/) : à retirer ou à laisser.
 
 ## Contenus prêts hors du dépôt (déclarés par le propriétaire, non vérifiés par Claude)
-- Production orale B2 : 5 sujets d'examen blanc.
+- Production orale B2 : 5 sujets d'examen blanc, en ligne depuis le 19/12/2026 (b2/production-orale.html).
 - Écouter et lire : B2 série a en ligne (5 textes). Autres textes B1 ou B2 éventuels à confirmer.
 - Entraînement B2 : compréhension écrite en ligne (4 séries, textes des 2 PDF « Comprehension_Ecrite ») ; compréhension orale en ligne (6 séries, 6 audios du propriétaire) ; production orale en ligne (6 sujets, textes des 2 PDF « Production_Orale »). Fichiers hors du site : PDF de production écrite, production orale et fiches mémo (2 séries de chaque) ; lexique, grammaire, conjugaison à retrouver ; QCM à corriger (bonne réponse toujours la 2e).
 
 ## Prochaine étape
-Prochain choix : examens blancs manquants (B2 : compréhension de l'oral et production orale). Plus tard : enlever le prénom du dépôt public, relire les traductions.
+Prochain choix : examens blancs manquants (B2 : compréhension de l'oral). Plus tard : enlever le prénom du dépôt public, relire les traductions.
