@@ -2,7 +2,7 @@
 // Sans ?sujet= : tirage de 2 sujets au hasard (l'élève en choisit 1) et liste « Choisir un sujet précis »
 // (data/b2/liste_orale.js).
 // Avec ?sujet=1… : charge data/b2/orale_01.js… (window.SUJET_B2_ORALE). L'élève lit le document,
-// lance les minuteurs (préparation 30 minutes, puis monologue 7 minutes), copie le prompt
+// lance les minuteurs (préparation 30 minutes à l'étape 2 ; monologue 7 minutes à l'étape 3, sous les points a à f), copie le prompt
 // (data/b2/prompt_orale.js), le colle dans une IA, puis enregistre sa note sur 25 (nombre entier).
 // Aucune aide sur la page : le problème à dégager, l'exposé modèle et les questions de l'examinateur
 // s'affichent seulement après la note. Le problème à dégager et l'exposé modèle ne vont jamais dans le prompt.
@@ -163,14 +163,7 @@
       '<div class="preparation-b1">' +
       '<p class="chrono-b1" id="chrono-prep" aria-live="off">30:00</p>' +
       '<p class="boutons"><button type="button" id="prep-demarrer">▶ Démarrer la préparation (30 minutes)</button>' +
-      '<button type="button" class="secondaire" id="prep-zero">↺ Remettre à 30:00</button></p></div>' +
-
-      "<h2>3. Monologue (5 à 7 minutes)</h2>" +
-      '<div class="preparation-b1">' +
-      '<p class="aide">Lancez ce minuteur quand vous commencez à parler. Ensuite vient le débat (10 à 13 minutes).</p>' +
-      '<p class="chrono-b1" id="chrono-mono" aria-live="off">7:00</p>' +
-      '<p class="boutons"><button type="button" id="mono-demarrer">▶ Démarrer le monologue (7 minutes)</button>' +
-      '<button type="button" class="secondaire" id="mono-zero">↺ Remettre à 7:00</button></p></div>';
+      '<button type="button" class="secondaire" id="prep-zero">↺ Remettre à 30:00</button></p></div>';
 
     minuteur(PREPARATION, "chrono-prep", "prep-demarrer", "prep-zero", "▶ Démarrer la préparation (30 minutes)", "Préparation terminée");
     minuteur(MONOLOGUE, "chrono-mono", "mono-demarrer", "mono-zero", "▶ Démarrer le monologue (7 minutes)", "7 minutes : passez au débat");

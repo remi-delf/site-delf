@@ -51,15 +51,23 @@
   <section id="vue-sujet" hidden>
     <div id="app"></div>
 
-    <h2>4. Passez l'épreuve avec une IA</h2>
+    <h2>3. Passez l'épreuve avec une IA</h2>
     <div class="carte">
-      <ol class="etapes">
+      <!-- Points notés a, b, c… pour ne pas les confondre avec les 5 étapes de la page. -->
+      <ol class="etapes" type="a">
         <li>Préparez votre sujet pendant 30 minutes.</li>
         <li>Cliquez sur « Copier le prompt ».</li>
-        <li>Ouvrez Claude ou ChatGPT, collez le texte et envoyez-le.</li>
-        <li>Si possible, passez en <b>mode vocal</b> : vous faites votre monologue, puis l'IA joue l'examinateur pour le débat. Vous pouvez aussi faire le débat avec un partenaire.</li>
-        <li>À la fin, l'IA vous donne une note pour chaque critère et une note sur 25.</li>
+        <li>Ouvrez Claude ou ChatGPT, collez le texte et envoyez-le. Si possible, passez en <b>mode vocal</b>.</li>
+        <li>L'IA joue l'examinateur : vous faites votre monologue, puis vous débattez avec elle. Vous pouvez aussi faire le débat avec un partenaire.</li>
+        <li>Lancez le minuteur de la page quand vous commencez le monologue : l'IA ne compte pas le temps. À l'examen, le monologue dure de 5 à 7 minutes. Quand vous avez fini, dites « J'ai terminé » à l'IA.</li>
+        <li>À la fin, l'IA vous donne une note pour chaque critère et une note sur 25. Entrez-la ensuite sur la page.</li>
       </ol>
+      <div class="preparation-b1">
+        <p class="aide">Lancez ce minuteur quand vous commencez à parler.</p>
+        <p class="chrono-b1" id="chrono-mono" aria-live="off">7:00</p>
+        <p class="boutons"><button type="button" id="mono-demarrer">▶ Démarrer le monologue (7 minutes)</button>
+        <button type="button" class="secondaire" id="mono-zero">↺ Remettre à 7:00</button></p>
+      </div>
       <p class="aide">C'est une correction par IA, non officielle : le barème est un barème d'entraînement d'après la grille officielle du DELF B2.</p>
       <p><button type="button" id="copier">📋 Copier le prompt</button></p>
       <p id="copie" aria-live="polite"></p>
@@ -69,7 +77,7 @@
       </details>
     </div>
 
-    <h2>5. Enregistrez votre note</h2>
+    <h2>4. Enregistrez votre note</h2>
     <div class="carte">
       <p>Écrivez la note sur 25 donnée par l'IA (un nombre entier). Elle apparaîtra dans la liste des sujets.</p>
       <p class="ligne-note">
@@ -79,7 +87,7 @@
       <p id="msg-note" aria-live="polite"></p>
     </div>
 
-    <h2>6. Après votre note</h2>
+    <h2>5. Après votre note</h2>
     <div class="carte" id="modeles-bloque">
       <p>Le problème à dégager, l'exposé modèle et les questions de l'examinateur s'affichent ici <b>après</b> votre entraînement, quand vous avez enregistré votre note.</p>
     </div>
