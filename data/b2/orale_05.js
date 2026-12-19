@@ -5,7 +5,7 @@
 window.SUJET_B2_ORALE = {
   numero: 5,
   titre: "Faut-il encourager le régime végétarien ?",
-  consigne: "Présentez le problème posé par le document, puis donnez votre opinion de façon claire et argumentée. Ensuite, défendez votre point de vue pendant le débat avec l'examinateur.",
+  consigne: "Expliquez le problème du document. Donnez votre opinion avec des arguments. Puis défendez-la pendant le débat.",
   document: [
     "De plus en plus de personnes choisissent de manger moins de viande, voire d'adopter un régime végétarien. Pour certains, réduire la consommation de viande permet de prendre soin de sa santé et de limiter les effets de l'alimentation sur l'environnement.",
     "D'autres estiment que chacun doit pouvoir conserver ses habitudes alimentaires. Ils soulignent qu'un changement de régime demande une organisation particulière et que les repas végétariens ne conviennent pas forcément aux goûts ou aux besoins de chaque personne. Ils préfèrent donc une évolution progressive, sans pression sociale.",

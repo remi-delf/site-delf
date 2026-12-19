@@ -5,7 +5,7 @@
 window.SUJET_B2_ORALE = {
   numero: 1,
   titre: "Les jeux vidéo : un loisir comme un autre ?",
-  consigne: "Présentez le problème posé par le document, puis donnez votre opinion de façon claire et argumentée. Ensuite, défendez votre point de vue pendant le débat avec l'examinateur.",
+  consigne: "Expliquez le problème du document. Donnez votre opinion avec des arguments. Puis défendez-la pendant le débat.",
   document: [
     "Les jeux vidéo occupent une place importante dans les loisirs de nombreux adolescents et adultes. Pour certains, ils représentent une activité intéressante : ils permettent de se détendre, de partager des moments avec des amis et parfois de développer la réflexion ou l'esprit d'équipe. Certains jeux demandent en effet de résoudre des problèmes et de prendre des décisions rapidement.",
     "Cependant, d'autres personnes s'inquiètent du temps passé devant les écrans. Elles estiment que les jeux peuvent isoler les joueurs, perturber leur sommeil ou les détourner d'activités plus utiles, comme le sport et les rencontres en personne. Selon elles, il est donc nécessaire de fixer des limites, surtout pour les plus jeunes.",

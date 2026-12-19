@@ -5,7 +5,7 @@
 window.SUJET_B2_ORALE = {
   numero: 3,
   titre: "Les enfants passent-ils trop de temps devant les écrans ?",
-  consigne: "Présentez le problème posé par le document, puis donnez votre opinion de façon claire et argumentée. Ensuite, défendez votre point de vue pendant le débat avec l'examinateur.",
+  consigne: "Expliquez le problème du document. Donnez votre opinion avec des arguments. Puis défendez-la pendant le débat.",
   document: [
     "Les écrans font désormais partie de la vie quotidienne des enfants. Ils les utilisent pour regarder des vidéos, jouer, communiquer ou parfois faire leurs devoirs. Certains parents considèrent que ces outils peuvent être utiles, notamment lorsqu'ils permettent de découvrir de nouvelles choses ou de rester en contact avec des proches.",
     "D'autres parents sont plus inquiets. Ils estiment qu'un enfant qui passe plusieurs heures devant un écran risque de dormir moins, de bouger moins et de consacrer moins de temps aux activités en famille. Pour eux, les adultes doivent donc fixer des règles précises et limiter l'utilisation des écrans.",

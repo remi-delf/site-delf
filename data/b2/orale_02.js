@@ -5,7 +5,7 @@
 window.SUJET_B2_ORALE = {
   numero: 2,
   titre: "La lecture numérique va-t-elle remplacer le livre papier ?",
-  consigne: "Présentez le problème posé par le document, puis donnez votre opinion de façon claire et argumentée. Ensuite, défendez votre point de vue pendant le débat avec l'examinateur.",
+  consigne: "Expliquez le problème du document. Donnez votre opinion avec des arguments. Puis défendez-la pendant le débat.",
   document: [
     "La lecture évolue avec les nouvelles technologies. De nombreuses personnes utilisent désormais une tablette ou une liseuse pour lire des romans, des articles ou des documents. Pour certains lecteurs, ces supports sont pratiques : ils permettent d'emporter de nombreux livres, de modifier la taille des caractères et d'accéder facilement à de nouveaux textes.",
     "D'autres personnes restent attachées au livre papier. Elles apprécient son aspect concret et estiment que la lecture sur écran peut rendre la concentration plus difficile. Elles craignent également que l'habitude de consulter rapidement des contenus numériques réduise le plaisir de lire un ouvrage long.",

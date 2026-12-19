@@ -5,7 +5,7 @@
 window.SUJET_B2_ORALE = {
   numero: 4,
   titre: "Le bénévolat devrait-il être davantage encouragé ?",
-  consigne: "Présentez le problème posé par le document, puis donnez votre opinion de façon claire et argumentée. Ensuite, défendez votre point de vue pendant le débat avec l'examinateur.",
+  consigne: "Expliquez le problème du document. Donnez votre opinion avec des arguments. Puis défendez-la pendant le débat.",
   document: [
     "Le bénévolat occupe une place importante dans de nombreuses associations. Pour certains, donner de son temps gratuitement permet d'aider les autres, de créer des liens et de participer à la vie locale. Des étudiants ou des personnes en activité peuvent aussi acquérir de nouvelles compétences grâce à ces expériences. Certains proposent même de le rendre obligatoire pour les jeunes.",
     "Cependant, certaines personnes pensent que le bénévolat ne doit pas devenir une obligation. Elles estiment que chacun doit pouvoir choisir librement la manière dont il utilise son temps et que les associations devraient disposer de professionnels rémunérés pour leurs activités essentielles.",
