@@ -9,7 +9,7 @@
 ### Préparer le DELF (examens blancs)
 | Niveau | Compréhension de l'oral | Compréhension des écrits | Production écrite | Production orale |
 |---|---|---|---|---|
-| A1 | 3 sujets (24 audios) | 3 sujets | bientôt | 5 sujets |
+| A1 | 3 sujets (24 audios) | 3 sujets | 5 sujets | 5 sujets |
 | A2 | 2 sujets | 9 sujets | 10 sujets | 10 sujets |
 | B1 | 1 sujet (5 audios) | 1 sujet | 5 sujets | 5 sujets |
 | B2 | 1 sujet (5 audios) | 5 sujets | 3 sujets | 5 sujets |
@@ -18,6 +18,8 @@ Les productions écrites et orales se corrigent avec une IA (bouton « Copier le
 
 Compréhension de l'oral A1 : 3 examens blancs (a1/comprehension-oral.html), scores dans
 delf-progression « a1-oral ».
+
+Production écrite A1 : 5 sujets d'examen blanc (a1/production-ecrite.html), en ligne depuis le 20/12/2026. 30 minutes, 2 exercices : une fiche de 10 cases (10 points, « Nom » déjà rempli) et un message de 40 mots minimum (15 points). Correction par IA (bouton « Copier le prompt », explications aussi dans la langue choisie, comme en A2). Note en 2 champs (exercice 1 sur 10, exercice 2 sur 15), total calculé par la page, enregistré dans delf-a1 partie « ecrite ». L'exemple de réponse et les éléments attendus s'affichent seulement après la note. Barème d'entraînement de l'exercice 2, non officiel, inspiré de la grille officielle. Les 4 épreuves A1 sont maintenant en examen blanc (compréhension de l'oral, compréhension des écrits, production écrite, production orale).
 
 Compréhension de l'oral B1 : 1 examen blanc (b1/comprehension-oral.html), scores dans
 delf-progression « b1-oral ».
@@ -72,7 +74,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 
 ## Reste à faire
 - Espaces insécables : la phrase « Faire corriger par une IA » (js/entrainement/serie.js) reste à corriger, avec l'accueil et les examens blancs.
-- Examens blancs manquants : A1 (écrit), C1 et C2.
+- Examens blancs manquants : C1 et C2.
 - Bouton « Reprendre » sur l'accueil : à décider plus tard (la page de l'entraînement l'a déjà).
 - Relecture des traductions anglais, chinois, vietnamien par des locuteurs ; traductions de « Reprendre » (en, zh, vi) à faire relire.
 - Relire les traductions de la production écrite A1 (entraînement, 5 sujets).
@@ -91,6 +93,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Relire la consigne de la production orale B2 (entraînement, 6 sujets), reprise du B1, traduction par l'IA.
 - Relire les 5 sujets, le barème et le prompt de la production orale B2 (examen blanc : data/b2/orale_01.js à orale_05.js, bareme_orale.js et prompt_orale.js), écrits par l'IA.
 - Faire relire par un professeur de français les 20 questions et les 5 textes de la compréhension de l'oral B2 (examen blanc, data/b2/comprehension_oral_01.js), écrits par l'IA. À noter : les 5 audios sont générés par l'IA.
+- Faire relire par un professeur de français les 5 sujets de la production écrite A1 (examen blanc, data/a1/ecrite_01.js à ecrite_05.js), écrits par l'IA.
 - Relire la traduction anglaise des 2 textes A2 « Un nouveau travail à la boulangerie » et « Un magasin de meubles » (non affichée sur le site, gardée par le propriétaire).
 - Écouter et lire : ajouter des repères de temps si le texte est décalé
   (à confirmer après test à l'oreille).
@@ -108,4 +111,4 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Entraînement B2 : compréhension écrite en ligne (4 séries, textes des 2 PDF « Comprehension_Ecrite ») ; compréhension orale en ligne (6 séries, 6 audios du propriétaire) ; production orale en ligne (6 sujets, textes des 2 PDF « Production_Orale »). Fichiers hors du site : PDF de production écrite, production orale et fiches mémo (2 séries de chaque) ; lexique, grammaire, conjugaison à retrouver ; QCM à corriger (bonne réponse toujours la 2e).
 
 ## Prochaine étape
-Prochain choix : examens blancs manquants (A1 : production écrite ; puis C1 et C2). Plus tard : enlever le prénom du dépôt public, relire les traductions.
+Prochain choix : examens blancs manquants (C1 et C2). Plus tard : enlever le prénom du dépôt public, relire les traductions.
