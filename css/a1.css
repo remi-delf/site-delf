@@ -111,3 +111,32 @@
 .dialogue-a1o p { margin: 0 0 8px; padding: 6px 10px; border-radius: 8px; }
 .dialogue-a1o .client { background: var(--blue-soft); }
 .dialogue-a1o .vendeur { border: 1px solid var(--line); }
+
+/* ---------- Production écrite A1 (ajouté après la production orale, sans changer les règles ci-dessus) ---------- */
+.titre-ex-a1 { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+
+/* Exercice 1 : la fiche, une case par ligne */
+.fiche-a1 { display: grid; gap: 8px; margin-top: 10px; }
+.case-a1 { display: grid; grid-template-columns: minmax(120px, 34%) 1fr; align-items: center; gap: 8px; margin: 0; }
+.case-a1 label { font-weight: bold; }
+.case-a1 input {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+}
+.case-a1 input:disabled { color: var(--muted); background: var(--line); }
+
+/* Exercice 2 : le message */
+.redaction-a1 { font-size: 17px; background: var(--card); }
+
+/* Exemple de réponse (après la note) */
+.modele-a1 h3 { margin: 6px 0 8px; }
+.modele-a1 ul { margin: 0; padding-left: 22px; }
+.message-a1 { margin-bottom: 14px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); }
+.message-a1 p { margin: 0 0 8px; }
+.message-a1 p:last-child { margin-bottom: 0; }

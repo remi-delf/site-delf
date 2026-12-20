@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DELF A1 – Production écrite</title>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/a1.css">
+</head>
+<body>
+<main>
+  <a class="retour" id="retour" href="../index.html#a1">← Accueil</a>
+  <h1>DELF A1 – Production écrite</h1>
+  <p class="sub" id="sous-titre">Examen blanc · choisissez un sujet.</p>
+
+  <details class="encadre rappel" id="rappel" open>
+    <summary>Comment se passe l'épreuve ?</summary>
+    <ul>
+      <li><b>Durée :</b> 30 minutes. <b>2 exercices</b>, <b>25 points</b>.</li>
+      <li><b>Exercice 1 (10 points) :</b> remplir une fiche avec 10 cases. 1 point par case.</li>
+      <li><b>Exercice 2 (15 points) :</b> écrire un message simple à un ami. <b>40 mots minimum.</b></li>
+      <li><b>Correction :</b> vous copiez le prompt et une IA corrige vos deux exercices.</li>
+    </ul>
+  </details>
+
+  <!-- Vue 1 : la liste des sujets (adresse sans ?sujet=) -->
+  <section id="vue-liste" hidden>
+    <h2>Les sujets</h2>
+    <ol class="liste-sujets" id="liste"></ol>
+  </section>
+
+  <!-- Vue 2 : un sujet (adresse avec ?sujet=1, ?sujet=2…) -->
+  <section id="vue-sujet" hidden>
+    <div class="chrono-a1" id="chrono">
+      <span class="temps" id="chrono-temps" aria-live="off">30:00</span>
+      <button type="button" id="chrono-demarrer">▶ Démarrer</button>
+      <button type="button" class="secondaire" id="chrono-zero" aria-label="Remettre le chronomètre à 30 minutes">↺</button>
+      <button type="button" class="secondaire" id="chrono-cacher">Cacher</button>
+    </div>
+    <p id="chrono-montrer-zone" hidden><button type="button" class="secondaire" id="chrono-montrer">⏱ Afficher le chronomètre (30 minutes)</button></p>
+
+    <h2 class="titre-ex-a1">1. Exercice 1 <span class="pts-ex">10 points</span></h2>
+    <div class="carte" id="exercice1"></div>
+
+    <h2 class="titre-ex-a1">2. Exercice 2 <span class="pts-ex">15 points</span></h2>
+    <div class="carte" id="exercice2"></div>
+    <p class="aide">Votre fiche et votre texte sont gardés sur cet appareil, même si vous fermez la page.</p>
+
+    <h2>3. Faites corriger par une IA</h2>
+    <div class="carte">
+      <ol class="etapes">
+        <li>Cliquez sur « Copier le prompt » : il contient les consignes, votre fiche, votre texte et le barème.</li>
+        <li>Ouvrez Claude ou ChatGPT, collez le texte et envoyez-le.</li>
+        <li>L'IA vous donne une note sur 10 pour l'exercice 1, une note sur 15 pour l'exercice 2, vos erreurs corrigées et des conseils.</li>
+      </ol>
+      <p id="info-langue" class="aide"></p>
+      <p><button type="button" id="copier">📋 Copier le prompt</button></p>
+      <p id="copie" aria-live="polite"></p>
+      <details class="voir-prompt">
+        <summary>Voir le texte du prompt</summary>
+        <textarea id="texte-prompt" readonly rows="14"></textarea>
+      </details>
+    </div>
+
+    <h2>4. Enregistrez votre note</h2>
+    <div class="carte">
+      <p>Écrivez les deux notes données par l'IA. La page calcule le total sur 25.</p>
+      <p class="ligne-note">
+        <label for="note1">Exercice 1 :</label>
+        <input id="note1" type="text" inputmode="numeric" placeholder="ex. 9" aria-label="Note de l'exercice 1 sur 10"> <span>/ 10</span>
+      </p>
+      <p class="ligne-note">
+        <label for="note2">Exercice 2 :</label>
+        <input id="note2" type="text" inputmode="decimal" placeholder="ex. 10,5" aria-label="Note de l'exercice 2 sur 15"> <span>/ 15</span>
+      </p>
+      <p><button type="button" id="enregistrer">Enregistrer</button></p>
+      <p id="msg-note" aria-live="polite"></p>
+    </div>
+
+    <h2>5. L'exemple de réponse</h2>
+    <div class="carte" id="modele-bloque">
+      <p>L'exemple de réponse et les éléments attendus s'affichent ici <b>après</b> votre entraînement, quand vous avez enregistré votre note.</p>
+    </div>
+    <p id="modele-bouton-zone" hidden><button type="button" id="voir-modele">Voir l'exemple de réponse</button></p>
+    <div id="modele" hidden></div>
+
+    <p class="boutons">
+      <a class="bouton" id="suivant" href="#">Sujet suivant</a>
+      <a class="bouton" href="production-ecrite.html">Retour à la liste</a>
+    </p>
+  </section>
+</main>
+<script src="../data/a1/liste_ecrite.js"></script>
+<script src="../data/a1/bareme_ecrite.js"></script>
+<script src="../data/a1/prompt_ecrite.js"></script>
+<script src="../js/langues.js"></script>
+<script src="../js/a1/ecrite.js"></script>
+</body>
+</html>
