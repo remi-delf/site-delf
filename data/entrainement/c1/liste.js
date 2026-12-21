@@ -6,7 +6,11 @@
 window.LISTE_ENTRAINEMENT = window.LISTE_ENTRAINEMENT || {};
 window.LISTE_ENTRAINEMENT.c1 = [
   { titre: {"fr": "Compréhension écrite", "en": "Reading", "zh": "阅读理解", "vi": "Đọc hiểu"},
-    gris: true, bientotTexte: "Bientôt disponible.", series: [] },
+    series: [{ id: "lecture-01", titre: "L'économie circulaire, bien plus qu'un geste de recyclage" },
+             { id: "lecture-02", titre: "Une vie culturelle ne se décrète pas" },
+             { id: "lecture-03", titre: "Densifier sans oublier ceux qui habitent" },
+             { id: "lecture-04", titre: "Dormir n'est pas une perte de temps" },
+             { id: "lecture-05", titre: "L'attention, nouvelle ressource rare" }] },
   { titre: {"fr": "Compréhension orale", "en": "Listening", "zh": "听力理解", "vi": "Nghe hiểu"},
     gris: true, bientotTexte: "Bientôt disponible.", series: [] },
   { titre: {"fr": "Écouter et lire", "en": "Listen and read", "zh": "边听边读", "vi": "Nghe và đọc"},
