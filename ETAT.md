@@ -1,9 +1,9 @@
-# État du projet — mis à jour le 20/12/2026
+# État du projet — mis à jour le 21/12/2026
 
 ## En ligne (branche main)
 ### Accueil
 - Deux rubriques : « Apprendre et s'entraîner » et « Préparer le DELF ».
-- Niveaux disponibles : A1, A2, B1, B2. C1 et C2 : « bientôt ».
+- Niveaux disponibles dans « Préparer le DELF » : A1, A2, B1, B2. C1 et C2 : « bientôt » (bouton C1 grisé). Dans « Apprendre et s'entraîner » : A1, A2, B1, B2 et C1 (C1 : Vocabulaire seulement).
 - Langues d'aide de l'accueil : français, anglais, chinois, vietnamien.
 
 ### Préparer le DELF (examens blancs)
@@ -32,24 +32,26 @@ Production écrite B2 : 3 examens blancs (b2/production-ecrite.html, sujets du P
 
 Production orale B2 : 5 examens blancs (b2/production-orale.html). Tirage de 2 sujets au hasard, le candidat en choisit 1. Minuteur de préparation de 30 minutes, puis minuteur du monologue de 7 minutes (étape 3, épreuve avec une IA). Note entière sur 25, enregistrée dans delf-b2 partie « orale ». Les modèles (problème, exposé, questions) s'affichent seulement après la note. Barème d'entraînement d'après la grille officielle B2 (non officiel) et prompt de correction par IA (bouton « Copier le prompt »).
 
-### Apprendre et s'entraîner (entrainement/index.html, #a1, #a2, #b1 ou #b2 ; A2 par défaut)
-| # | Rubrique | A1 | A2 | B1 | B2 |
-|---|---|---|---|---|---|
-| 1 | Compréhension écrite | 5 séries | 7 séries | 5 séries | 4 séries |
-| 2 | Compréhension orale | 5 séries + 3 objets cités (audios) | 2 séries (audios) | 7 dialogues (audios) | 6 séries (audios) |
-| 3 | Écouter et lire | 5 textes | 10 textes | 5 textes | 5 textes |
-| 4 | Vocabulaire | 5 séries | 1 série | 5 séries | 5 séries |
-| 5 | Grammaire | 5 séries | 1 série | 5 séries | 5 séries |
-| 6 | Conjugaison | 5 séries | 1 série | 7 séries | 6 séries |
-| 7 | Orthographe | 5 séries | 1 série | 5 séries | 5 séries |
-| 8 | Production écrite | 5 sujets (bouton IA) | 1 sujet (bouton IA) | 5 sujets (bouton IA) | 3 séries |
-| 9 | Production orale | lien vers les examens blancs A1 | bientôt | 5 sujets (minuteur) | 6 sujets (minuteur) |
+### Apprendre et s'entraîner (entrainement/index.html, #a1, #a2, #b1, #b2 ou #c1 ; A2 par défaut)
+| # | Rubrique | A1 | A2 | B1 | B2 | C1 |
+|---|---|---|---|---|---|---|
+| 1 | Compréhension écrite | 5 séries | 7 séries | 5 séries | 4 séries | bientôt |
+| 2 | Compréhension orale | 5 séries + 3 objets cités (audios) | 2 séries (audios) | 7 dialogues (audios) | 6 séries (audios) | bientôt |
+| 3 | Écouter et lire | 5 textes | 10 textes | 5 textes | 5 textes | bientôt |
+| 4 | Vocabulaire | 5 séries | 1 série | 5 séries | 5 séries | 5 séries |
+| 5 | Grammaire | 5 séries | 1 série | 5 séries | 5 séries | bientôt |
+| 6 | Conjugaison | 5 séries | 1 série | 7 séries | 6 séries | bientôt |
+| 7 | Orthographe | 5 séries | 1 série | 5 séries | 5 séries | bientôt |
+| 8 | Production écrite | 5 sujets (bouton IA) | 1 sujet (bouton IA) | 5 sujets (bouton IA) | 3 séries | bientôt |
+| 9 | Production orale | lien vers les examens blancs A1 | bientôt | 5 sujets (minuteur) | 6 sujets (minuteur) | bientôt |
 
 B1 : les 9 rubriques sont ouvertes (plus de carte grise). Scores dans delf-entrainement (« b1-ecoute-01 », « b1-vocabulaire-01 », « b1-lecture-01 »…) ; brouillons de production écrite aussi (« b1-ecrire-01 »…). La production orale n'enregistre rien.
 
 B1 Grammaire : négation, comparaison, pronoms compléments, pronoms relatifs, connecteurs logiques. B1 Conjugaison : 7 séries, dont grammaire-02 et grammaire-05 (déplacées de la grammaire ; noms de fichiers gardés pour garder les scores des élèves).
 
 B2 : les 9 rubriques sont ouvertes (plus de carte grise) : « Compréhension écrite » (4 séries : lecture-01 à lecture-04, scores dans delf-entrainement « b2-lecture-01 »…), « Compréhension orale » (6 séries : ecoute-01 à ecoute-06, audios audio/entrainement/b2_entr_oral_…, scores dans delf-entrainement « b2-ecoute-01 »…), « Vocabulaire » (5 séries : vocabulaire-01 à vocabulaire-05, scores dans delf-entrainement « b2-vocabulaire-01 »…), « Grammaire » (5 séries : grammaire-01 à grammaire-05, scores dans delf-entrainement « b2-grammaire-01 »…), « Conjugaison » (6 séries : conjugaison-01 à conjugaison-06, scores dans delf-entrainement « b2-conjugaison-01 »…), « Orthographe » (5 séries : orthographe-01 à orthographe-05, scores dans delf-entrainement « b2-orthographe-01 »…), « Écouter et lire » (5 textes « série a », audios audio/entrainement/b2a_lire_…, pas de score) et « Production écrite » (3 séries : ecrire-01 à ecrire-03, sujets du PDF 2 « Production_Ecrite », bouton IA avec un prompt B2, brouillons dans delf-entrainement « b2-ecrire-01 »…), « Production orale » (6 sujets : parler-01 à parler-06, textes des 2 PDF « Production_Orale » ; document, problématique, pistes ; minuteur de 7 minutes, durée conseillée non officielle ; pas de prompt ni de barème ; n'enregistre rien).
+
+C1 : le niveau est ouvert dans « Apprendre et s'entraîner » depuis le 21/12/2026, avec une seule rubrique, « Vocabulaire » (5 séries : vocabulaire-01 à vocabulaire-05, 30 QCM à 3 choix, scores dans delf-entrainement « c1-vocabulaire-01 »…). Textes du fichier du propriétaire « C1_lexique_FINAL.txt », recopiés par script (apostrophes mises en droites). Consigne « Trouvez le mot juste. », avec ses traductions anglais, chinois et vietnamien écrites par l'IA, à faire relire. Les 8 autres rubriques C1 restent en carte grise « Bientôt disponible ». « Préparer le DELF » C1 reste « bientôt ».
 
 A2 « Écouter et lire » : 10 textes (ajout de « Un nouveau travail à la boulangerie » et « Un magasin de meubles »).
 
@@ -94,6 +96,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Relire les 5 sujets, le barème et le prompt de la production orale B2 (examen blanc : data/b2/orale_01.js à orale_05.js, bareme_orale.js et prompt_orale.js), écrits par l'IA.
 - Faire relire par un professeur de français les 20 questions et les 5 textes de la compréhension de l'oral B2 (examen blanc, data/b2/comprehension_oral_01.js), écrits par l'IA. À noter : les 5 audios sont générés par l'IA.
 - Faire relire par un professeur de français les 5 sujets de la production écrite A1 (examen blanc, data/a1/ecrite_01.js à ecrite_05.js), écrits par l'IA.
+- Faire relire par un professeur de français les 30 questions de vocabulaire C1 (entraînement, data/entrainement/c1/vocabulaire-01.js à 05.js) et la consigne traduite (« Trouvez le mot juste. » en anglais, chinois et vietnamien), écrites par l'IA.
 - Relire la traduction anglaise des 2 textes A2 « Un nouveau travail à la boulangerie » et « Un magasin de meubles » (non affichée sur le site, gardée par le propriétaire).
 - Écouter et lire : ajouter des repères de temps si le texte est décalé
   (à confirmer après test à l'oreille).
@@ -109,6 +112,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Production orale B2 : 5 sujets d'examen blanc, en ligne depuis le 19/12/2026 (b2/production-orale.html).
 - Écouter et lire : B2 série a en ligne (5 textes). Autres textes B1 ou B2 éventuels à confirmer.
 - Entraînement B2 : compréhension écrite en ligne (4 séries, textes des 2 PDF « Comprehension_Ecrite ») ; compréhension orale en ligne (6 séries, 6 audios du propriétaire) ; production orale en ligne (6 sujets, textes des 2 PDF « Production_Orale »). Fichiers hors du site : PDF de production écrite, production orale et fiches mémo (2 séries de chaque) ; lexique, grammaire, conjugaison à retrouver ; QCM à corriger (bonne réponse toujours la 2e).
+- Entraînement C1 : conjugaison, grammaire, orthographe, compréhension écrite et compréhension orale. Pour la compréhension orale, les 5 audios sont à générer (3 à 2 voix).
 
 ## Prochaine étape
-Prochain choix : examens blancs manquants (C1 et C2). Plus tard : enlever le prénom du dépôt public, relire les traductions.
+Prochain choix : suite de l'entraînement C1 (orthographe, conjugaison, grammaire, compréhension écrite ; la compréhension orale attend ses audios), puis examens blancs C1 et C2. Plus tard : enlever le prénom du dépôt public, relire les traductions.
