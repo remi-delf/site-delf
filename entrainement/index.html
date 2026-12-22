@@ -8,13 +8,23 @@
 <link rel="stylesheet" href="../css/entrainement.css">
 </head>
 <body>
-<main>
+<header class="barre-site"><div>
+  <a class="marque" href="../index.html"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#2257d6"/><path d="M17 11.5c-2-1.5-4.7-2-8-2v13c3.3 0 6 .5 8 2 2-1.5 4.7-2 8-2v-13c-3.3 0-6 .5-8 2zm0 0v13" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>Entraînement au DELF / DALF</a>
+  <nav aria-label="Menu">
+    <a href="../index.html">Accueil</a>
+    <a href="index.html" aria-current="page">Apprendre et s'entraîner</a>
+    <a href="../index.html#preparer">Préparer le DELF</a>
+  </nav>
+</div></header>
+<main class="large">
   <a class="retour" href="../index.html">← Accueil</a>
-  <h1>Apprendre et s'entraîner</h1>
-  <p class="sub">Des exercices courts, corrigés tout de suite, pour progresser à votre rythme.</p>
+  <div class="bandeau">
+    <h1>Apprendre et s'entraîner</h1>
+    <p class="sub">Des exercices courts, corrigés tout de suite, pour progresser à votre rythme.</p>
+  </div>
 
   <!-- Niveau choisi dans l'adresse : index.html#a1, #a2, #b1, #b2 ou #c1 (A2 par défaut). -->
-  <div class="niveaux-entr" aria-label="Niveau"><a href="#a1" data-niveau="a1">A1</a><a href="#a2" data-niveau="a2">A2</a><a href="#b1" data-niveau="b1">B1</a><a href="#b2" data-niveau="b2">B2</a><a href="#c1" data-niveau="c1">C1</a></div>
+  <div class="niveaux-entr" aria-label="Niveau"><a href="#a1" data-couleur="a1" data-niveau="a1">A1</a><a href="#a2" data-couleur="a2" data-niveau="a2">A2</a><a href="#b1" data-couleur="b1" data-niveau="b1">B1</a><a href="#b2" data-couleur="b2" data-niveau="b2">B2</a><a href="#c1" data-couleur="c1" data-niveau="c1">C1</a><span data-couleur="c2">C2 <span class="bientot-niveau">Bientôt</span></span></div>
 
   <!-- Bouton « Reprendre » : la dernière série ouverte (partie « derniere » de delf-entrainement), sur tous les niveaux. -->
   <p class="reprendre-entr" id="reprendre" hidden></p>

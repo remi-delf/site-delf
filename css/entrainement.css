@@ -1,25 +1,29 @@
 /* « Apprendre et s'entraîner » : styles propres à cette rubrique.
    Chargé APRÈS css/style.css, dont il réutilise les couleurs (--blue, --ok…).
-   style.css n'est pas modifié. */
+   Les couleurs des 6 niveaux ([data-couleur]) sont dans style.css. */
 
 .tr { display: block; font-size: 14px; font-weight: normal; color: var(--muted); }
 button .tr, .bouton .tr { color: inherit; opacity: .85; font-size: 13px; }
 
 /* Accueil de la rubrique */
-.niveaux-entr { display: flex; gap: 8px; margin: 10px 0 4px; }
-.niveaux-entr span {
-  padding: 6px 14px; border: 1px solid var(--line); border-radius: 8px;
-  background: var(--card); color: var(--muted); font-weight: bold;
+.niveaux-entr { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin: 18px 0 4px; }
+@media (max-width: 720px) { .niveaux-entr { grid-template-columns: repeat(3, 1fr); gap: 10px; } }
+.niveaux-entr a, .niveaux-entr > span {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  min-height: 64px; padding: 6px; border: 2px solid var(--bord-niveau); border-radius: 14px;
+  font-size: 22px; font-weight: bold; line-height: 1.2; text-decoration: none;
 }
-.niveaux-entr .actif { background: var(--blue); border-color: var(--blue); color: var(--on-blue); }
+.niveaux-entr a:hover { border-color: var(--blue); }
+/* Niveau choisi : un cadre autour de la carte, qui garde son bleu */
+.niveaux-entr a.actif { outline: 3px solid var(--ink); outline-offset: 2px; }
 .rubriques-entr { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
 .rubriques-entr li {
-  padding: 14px 16px; border-radius: 10px; border-left: 5px solid var(--blue); background: var(--card);
+  padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card);
 }
 .rubriques-entr strong { color: var(--blue); font-size: 18px; }
 .rubriques-entr a.serie {
   display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
-  min-height: 44px; margin-top: 8px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px;
+  min-height: 44px; margin-top: 8px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px;
   color: var(--ink); text-decoration: none; font-size: 16px;
 }
 .rubriques-entr a.serie:hover { border-color: var(--blue); background: var(--blue-soft); }
@@ -35,7 +39,7 @@ button .tr, .bouton .tr { color: inherit; opacity: .85; font-size: 13px; }
 .progres { margin: 14px 0 6px; color: var(--muted); font-size: 15px; }
 .progres .barre { height: 6px; margin-top: 4px; border-radius: 3px; background: var(--line); overflow: hidden; }
 .progres .barre span { display: block; height: 100%; background: var(--blue); }
-.exercice { margin-top: 8px; padding: 16px 18px; border-radius: 10px; background: var(--card); }
+.exercice { margin-top: 8px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
 .exercice .question { margin: 0 0 6px; font-weight: bold; }
 .exercice .type-consigne { margin: 0 0 8px; color: var(--muted); font-size: 15px; }
 .retour-exercice { margin-top: 10px; }
@@ -64,8 +68,8 @@ button .tr, .bouton .tr { color: inherit; opacity: .85; font-size: 13px; }
 .ordre-phrase .mot { border-color: var(--blue); }
 
 /* Document de lecture et audio */
-.document-entr { margin-top: 12px; padding: 14px 16px; border-radius: 10px;
-  border-left: 5px solid var(--blue); background: var(--card); }
+.document-entr { margin-top: 12px; padding: 16px 18px; border-radius: 14px;
+  border: 1px solid var(--line); background: var(--card); }
 .document-entr h3 { margin: 0 0 8px; font-size: 18px; }
 .document-entr p { margin: 0 0 8px; }
 .script-audio { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--line); }
@@ -90,7 +94,7 @@ button .tr, .bouton .tr { color: inherit; opacity: .85; font-size: 13px; }
 .modes-lecture button { margin: 0; }
 .modes-lecture button[aria-pressed="true"] { background: var(--blue); color: var(--on-blue); border-color: var(--blue); }
 .modes-lecture button[aria-pressed="true"] .tr { color: var(--on-blue); }
-.texte-lecture { margin-top: 12px; padding: 14px 18px; border-radius: 10px; background: var(--card); font-size: 19px; line-height: 1.8; }
+.texte-lecture { margin-top: 12px; padding: 14px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); font-size: 19px; line-height: 1.8; }
 /* Phrase entendue : en gras ET soulignée (pas seulement une couleur) */
 .texte-lecture .phrase.en-cours { font-weight: bold; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; background: var(--blue-soft); border-radius: 4px; }
 
@@ -99,12 +103,6 @@ button .tr, .bouton .tr { color: inherit; opacity: .85; font-size: 13px; }
 .texte-lecture p { margin: 0 0 12px; }
 .texte-lecture p:last-child { margin-bottom: 0; }
 
-/* Choix du niveau (A1 / A2) : liens #a1 / #a2, même apparence que les étiquettes */
-.niveaux-entr a {
-  padding: 6px 14px; border: 1px solid var(--line); border-radius: 8px;
-  background: var(--card); color: var(--blue); font-weight: bold; text-decoration: none;
-}
-.niveaux-entr a.actif { background: var(--blue); border-color: var(--blue); color: var(--on-blue); }
 /* Rubrique pas encore prête : carte grise « Bientôt disponible », sans lien */
-.rubriques-entr li.gris { border-left-color: var(--line); opacity: .6; }
+.rubriques-entr li.gris { border-style: dashed; background: transparent; }
 .rubriques-entr li.gris strong { color: var(--muted); }

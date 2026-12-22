@@ -5,14 +5,15 @@
 
 :root {
   color-scheme: light dark;
-  --bg: #f4f6fb;
+  --bg: #f7faff;
   --card: #ffffff;
-  --ink: #1a1f2b;
-  --muted: #5a6375;
-  --line: #cfd6e4;
-  --blue: #2b5fd9;
+  --ink: #10244a;
+  --muted: #43506b;
+  --line: #d3dff3;
+  --blue: #2257d6;
   --on-blue: #ffffff;
-  --blue-soft: #e6edfc;
+  --blue-soft: #e6f0ff;
+  --bord-niveau: #b4c9ee;   /* contour des cartes de niveau */
   --ok: #1d7a35;
   --ko: #c0262d;
   --hl: #ffe27a;
@@ -23,11 +24,12 @@
     --bg: #14181f;
     --card: #1e2430;
     --ink: #e8ecf3;
-    --muted: #a3acbd;
+    --muted: #b7c0d1;
     --line: #3a4252;
     --blue: #7aa2ff;
     --on-blue: #0d1220;
     --blue-soft: #232d45;
+    --bord-niveau: #7aa2ff; /* contour clair : B2, C1 et C2 restent visibles sur fond sombre */
     --ok: #5fd17d;
     --ko: #ff7b7f;
     --hl: #6b5a12;
@@ -40,7 +42,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font: 17px/1.6 Arial, Helvetica, sans-serif;
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Arial, Helvetica, sans-serif;
 }
 
 main {
@@ -49,8 +51,8 @@ main {
   padding: 18px 16px 60px;
 }
 
-h1 { font-size: 28px; line-height: 1.15; margin: 8px 0 4px; }
-h2 { font-size: 21px; margin: 34px 0 10px; color: var(--blue); }
+h1 { font-size: 30px; line-height: 1.15; letter-spacing: -.02em; margin: 8px 0 6px; }
+h2 { font-size: 22px; line-height: 1.25; letter-spacing: -.01em; margin: 34px 0 12px; }
 .sub { margin: 0 0 10px; color: var(--muted); font-size: 15px; }
 
 a { color: var(--blue); }
@@ -68,54 +70,71 @@ a { color: var(--blue); }
 /* ---------- Page d'accueil : choix du niveau ---------- */
 .niveaux {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 10px;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
 }
-@media (max-width: 480px) {
-  .niveaux { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 720px) {
+  .niveaux { grid-template-columns: repeat(3, 1fr); gap: 10px; }
 }
 
 .niveau {
   margin: 0;
-  min-height: 72px;
-  padding: 10px;
-  border: 2px solid var(--line);
-  border-radius: 10px;
+  min-height: 84px;
+  padding: 10px 6px;
+  border: 2px solid var(--bord-niveau);
+  border-radius: 14px;
   background: var(--card);
   color: var(--ink);
   font: inherit;
-  font-size: 22px;
+  font-size: 24px;
+  line-height: 1.3;
   font-weight: bold;
   cursor: pointer;
 }
 .niveau small {
   display: block;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: normal;
-  color: var(--muted);
 }
 .niveau:hover:not(:disabled) { border-color: var(--blue); }
-.niveau[aria-pressed="true"] {
-  background: var(--blue);
-  border-color: var(--blue);
-  color: var(--on-blue);
+/* Niveau choisi : un cadre autour de la carte, qui garde son bleu */
+.niveau[aria-pressed="true"] { outline: 3px solid var(--ink); outline-offset: 2px; }
+/* Niveau vide : garde son bleu, avec « Bientôt » bien visible */
+.niveau:disabled { opacity: 1; cursor: default; }
+.bientot-niveau {
+  display: block;
+  width: fit-content;
+  margin: 4px auto 0;
+  padding: 2px 9px;
+  border-radius: 99px;
+  background: #ffffff;
+  color: #10244a;
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.4;
 }
-.niveau[aria-pressed="true"] small { color: var(--on-blue); }
-.niveau:disabled { opacity: .5; cursor: default; }
+
+/* Couleurs des 6 niveaux, de plus en plus foncées (les mêmes en mode clair et sombre) */
+[data-couleur="a1"] { background: #e6f0ff; color: #10244a; }
+[data-couleur="a2"] { background: #c3d8ff; color: #10244a; }
+[data-couleur="b1"] { background: #3b69c9; color: #ffffff; }
+[data-couleur="b2"] { background: #23468c; color: #ffffff; }
+[data-couleur="c1"] { background: #182f66; color: #ffffff; }
+[data-couleur="c2"] { background: #08112b; color: #ffffff; }
 
 /* ---------- Page d'accueil : choix de l'épreuve ---------- */
 .epreuves { display: grid; gap: 12px; }
 
 .epreuve {
   display: block;
-  padding: 16px 18px;
-  border-radius: 10px;
-  border-left: 5px solid var(--blue);
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
   background: var(--card);
   color: var(--ink);
   text-decoration: none;
 }
-.epreuve:hover { background: var(--blue-soft); }
+.epreuve:hover { border-color: var(--blue); background: var(--blue-soft); }
 .epreuve strong { display: block; font-size: 19px; color: var(--blue); }
 .epreuve span { color: var(--muted); font-size: 15px; }
 
@@ -125,7 +144,7 @@ a { color: var(--blue); }
 .encadre {
   margin: 18px 0;
   padding: 16px 18px;
-  border-radius: 10px;
+  border-radius: 14px;
   background: var(--blue-soft);
 }
 .encadre p { margin: 0; }
@@ -142,21 +161,20 @@ a { color: var(--blue); }
 .doc {
   margin-top: 16px;
   padding: 16px 18px;
-  border-radius: 10px;
-  border-left: 5px solid var(--blue);
+  border: 1px solid var(--line);
+  border-radius: 14px;
   background: var(--card);
 }
 .doc h3 { margin: 0 0 8px; font-size: 19px; }
 .doc p { margin: 0 0 10px; }
 .doc p:last-child, .doc ul:last-child, .doc ol:last-child { margin-bottom: 0; }
 .doc ol { margin: 0 0 10px; padding-left: 22px; }
-.intro { border-left-color: var(--muted); }
 .personnes { margin: 0; padding: 0; list-style: none; }
 .personnes li { margin: 4px 0; }
 
 .hl { background: var(--hl); border-radius: 3px; padding: 1px 2px; transition: background .3s; }
 
-.q { margin-top: 12px; padding: 14px 16px; border-radius: 10px; background: var(--card); }
+.q { margin-top: 12px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
 .q > b { display: flow-root; margin-bottom: 4px; }
 .pts { float: right; margin-left: 8px; font-size: 14px; font-weight: normal; color: var(--muted); }
 
@@ -185,11 +203,12 @@ button {
   margin-top: 6px;
   padding: 8px 20px;
   border: 0;
-  border-radius: 8px;
+  border-radius: 10px;
   background: var(--blue);
   color: var(--on-blue);
   font: inherit;
   font-size: 16px;
+  font-weight: 600;
   cursor: pointer;
 }
 button:disabled { opacity: .45; cursor: default; }
@@ -203,7 +222,8 @@ button:disabled { opacity: .45; cursor: default; }
 #total {
   margin-top: 36px;
   padding: 16px;
-  border-radius: 10px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
   background: var(--card);
   font-size: 20px;
   font-weight: bold;
@@ -223,14 +243,14 @@ button:disabled { opacity: .45; cursor: default; }
   min-height: 52px;
   padding: 10px 16px;
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 14px;
   background: var(--card);
   color: var(--ink);
   text-decoration: none;
 }
 .liste-sujets .sujet:hover { border-color: var(--blue); }
 .liste-sujets .nom { font-weight: bold; }
-.liste-sujets .etat { color: var(--muted); font-size: 15px; }
+.liste-sujets .etat { flex: none; white-space: nowrap; color: var(--muted); font-size: 15px; }
 .liste-sujets .fait { border-left: 5px solid var(--ok); }
 .liste-sujets .fait .etat { color: var(--ok); font-weight: bold; font-size: 16px; }
 .liste-sujets .vide { color: var(--muted); }
@@ -242,10 +262,11 @@ button:disabled { opacity: .45; cursor: default; }
   align-items: center;
   min-height: 44px;
   padding: 8px 20px;
-  border-radius: 8px;
+  border-radius: 10px;
   background: var(--blue);
   color: var(--on-blue);
   font-size: 16px;
+  font-weight: 600;
   text-decoration: none;
 }
 .bouton[hidden] { display: none; }
@@ -260,12 +281,12 @@ button.secondaire {
 .ecoute {
   margin-top: 16px;
   padding: 16px 18px;
-  border-radius: 10px;
-  border-left: 5px solid var(--blue);
+  border: 1px solid var(--line);
+  border-radius: 14px;
   background: var(--card);
 }
 .ecoute h3 { margin: 0 0 8px; font-size: 19px; }
-.ecoute .q { padding: 8px 0 0; background: none; }
+.ecoute .q { padding: 8px 0 0; border: 0; border-radius: 0; background: none; }
 .lecteur {
   margin-bottom: 8px;
   padding: 12px 14px;
@@ -282,7 +303,7 @@ button.secondaire {
 .transcription p { margin: 0 0 8px; }
 
 /* ---------- Production orale / écrite ---------- */
-.carte { margin-top: 12px; padding: 16px 18px; border-radius: 10px; background: var(--card); }
+.carte { margin-top: 12px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
 .carte h3 { margin: 0 0 6px; font-size: 18px; }
 .carte p { margin: 0 0 10px; }
 .carte p:last-child { margin-bottom: 0; }
@@ -300,7 +321,7 @@ textarea {
   border-radius: 8px;
   background: var(--bg);
   color: var(--ink);
-  font: 15px/1.5 Arial, Helvetica, sans-serif;
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, Arial, Helvetica, sans-serif;
 }
 .ligne-note { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .ligne-note input {
@@ -361,3 +382,70 @@ footer.avertissement p { margin: 0 0 4px; }
 .taches { margin: 0 0 10px; padding-left: 22px; }
 .taches li { margin: 3px 0; }
 .minimum { color: var(--muted); font-size: 15px; font-weight: bold; }
+
+/* ---------- Barre du haut (accueil et page de l'entraînement) ---------- */
+.barre-site { border-bottom: 1px solid var(--line); background: var(--card); }
+.barre-site > div {
+  display: flex;
+  align-items: center;
+  gap: 8px 20px;
+  max-width: 960px;
+  min-height: 60px;
+  margin: 0 auto;
+  padding: 8px 16px;
+}
+.marque {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  color: var(--ink);
+  font-size: 19px;
+  font-weight: bold;
+  letter-spacing: -.01em;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.marque svg { flex: none; width: 34px; height: 34px; }
+.barre-site nav { display: flex; gap: 4px; margin-left: auto; }
+.barre-site nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  color: var(--ink);
+  font-size: 15px;
+  text-decoration: none;
+}
+.barre-site nav a:hover { background: var(--blue-soft); }
+.barre-site nav a[aria-current] { background: var(--blue-soft); color: var(--blue); font-weight: 600; }
+/* Sur téléphone, les liens de la barre sont cachés : les deux rubriques sont déjà sur l'accueil. */
+@media (max-width: 800px) { .barre-site nav { display: none; } }
+@media (max-width: 380px) { .marque { gap: 8px; font-size: clamp(15px, 5vw, 19px); } }
+
+/* Pages larges : accueil et page de l'entraînement */
+main.large { max-width: 960px; }
+.large ~ footer.avertissement { max-width: 960px; }
+
+/* Bandeau bleu clair en haut de page */
+.bandeau { padding: 22px 24px; border-radius: 20px; background: var(--blue-soft); }
+.bandeau h1 { margin-top: 0; }
+.bandeau .sub { margin: 0; }
+
+/* Chronomètre des examens : le temps n'est jamais caché par les boutons */
+.temps { min-width: min-content; }
+
+/* ---------- Téléphone : textes gris plus grands ---------- */
+@media (max-width: 720px) {
+  body .temps ~ button { padding: 6px 10px; font-size: 15px; }
+  .bandeau { padding: 18px; }
+  .sub, .note, .aide, .minimum, .compteur, .epreuve span,
+  body .liste-sujets .themes, .liste-sujets .etat,
+  body .pts, body .pts-ex, h2 .pts-partie,
+  body .tr, body .progres, .exercice .type-consigne, body .compteur-entr,
+  .rubriques-entr .groupe-entr { font-size: 16px; }
+  button .tr, .bouton .tr { font-size: 15px; }
+  footer.avertissement { font-size: 15px; }
+}
