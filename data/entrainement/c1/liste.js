@@ -46,5 +46,10 @@ window.LISTE_ENTRAINEMENT.c1 = [
   { titre: {"fr": "Production écrite", "en": "Writing", "zh": "书面表达", "vi": "Viết"},
     gris: true, bientotTexte: "Bientôt disponible.", series: [] },
   { titre: {"fr": "Production orale", "en": "Speaking", "zh": "口语表达", "vi": "Nói"},
-    gris: true, bientotTexte: "Bientôt disponible.", series: [] }
+    series: [{ id: "parler-01", titre: "La gratuité des transports en commun", libre: true },
+             { id: "parler-02", titre: "L'intelligence artificielle et la création artistique", libre: true },
+             { id: "parler-03", titre: "Les langues régionales à l'école", libre: true },
+             { id: "parler-04", titre: "Le revenu universel", libre: true },
+             { id: "parler-05", titre: "La rénovation énergétique obligatoire des logements", libre: true },
+             { id: "parler-06", titre: "L'âge minimum pour utiliser les réseaux sociaux", libre: true }] }
 ];
