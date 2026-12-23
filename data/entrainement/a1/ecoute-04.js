@@ -68,6 +68,7 @@ window.SERIE = {
     "Faux"
    ],
    "r": 0,
+   "phrase": "Allez tout droit, puis tournez à gauche après la pharmacie.",
    "e": "La dame donne ces directions."
   }
  ]

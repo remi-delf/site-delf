@@ -56,6 +56,8 @@ window.Entr = (function () {
     texteAudio: { fr: "Voir le texte de l'audio", en: "Show the audio text", zh: "显示录音文字", vi: "Xem lời của đoạn nghe" },
     audioBientot: { fr: "Audio bientôt disponible : lisez le texte.", en: "Audio coming soon: read the text.", zh: "音频即将上线：请先阅读文字。", vi: "Sắp có âm thanh: hãy đọc lời." },
     reprendre: { fr: "Reprendre", en: "Resume", zh: "继续", vi: "Tiếp tục" },
+    // Correction : bouton qui monte à la phrase surlignée (traductions par l'IA, à faire relire)
+    voirPhrase: { fr: "Voir la phrase dans le texte", en: "See the sentence in the text", zh: "在文中查看这句话", vi: "Xem câu này trong bài" },
     effacer: { fr: "Effacer", en: "Clear", zh: "清除", vi: "Xóa" },
     sauver: { fr: "Sauvegarder le brouillon", en: "Save the draft", zh: "保存草稿", vi: "Lưu bản nháp" },
     sauve: { fr: "Brouillon sauvegardé sur cet appareil.", en: "Draft saved on this device.", zh: "草稿已保存在本设备上。", vi: "Đã lưu bản nháp trên thiết bị này." },

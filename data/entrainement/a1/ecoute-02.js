@@ -71,6 +71,7 @@ window.SERIE = {
     "Faux"
    ],
    "r": 1,
+   "phrase": "Je voudrais deux croissants et un pain, s’il vous plaît.",
    "e": "Le client demande seulement des croissants et du pain."
   }
  ]

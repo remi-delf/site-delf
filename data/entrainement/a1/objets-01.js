@@ -42,6 +42,7 @@ window.SERIE = {
     "Non"
    ],
    "r": 1,
+   "phrase": "N'apportez pas de chaussures, on reste pieds nus.",
    "e": "Le message dit de ne pas apporter de chaussures."
   },
   {
@@ -52,6 +53,7 @@ window.SERIE = {
     "Non"
    ],
    "r": 1,
+   "phrase": "Il y a de l'eau dans la salle.",
    "e": "Il y a de l'eau dans la salle : il n'est pas nécessaire d'en apporter."
   },
   {

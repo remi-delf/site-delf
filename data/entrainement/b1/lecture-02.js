@@ -15,6 +15,7 @@ window.SERIE = {
     { type: "qcm", question: "Que demande Sophie à Thomas ?", choix: ["De vérifier le planning et prévenir l’équipe", "De téléphoner au client pour s’excuser du retard", "De réserver un restaurant pour toute l’équipe"], r: 0,
       e: "Le courriel précise : « Merci de vérifier le planning et de prévenir les membres de l’équipe »." },
     { type: "qcm", question: "La réunion aura lieu jeudi à dix heures. Vrai ou Faux ?", choix: ["Vrai", "Faux"], r: 1,
+      phrase: "Je dois reporter la réunion prévue jeudi à dix heures, car notre client a demandé un échange supplémentaire.",
       e: "Sophie reporte la réunion prévue jeudi à dix heures." }
   ]
 };

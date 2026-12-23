@@ -65,6 +65,7 @@ window.SERIE = {
     "Faux"
    ],
    "r": 1,
+   "phrase": "Lucas a oublié son cahier de mathématiques à la maison.",
    "e": "Lucas a oublié son cahier de mathématiques."
   }
  ]

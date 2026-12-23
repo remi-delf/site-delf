@@ -32,6 +32,7 @@ window.SERIE = {
     "Non"
    ],
    "r": 1,
+   "phrase": "Il y a des lits, donc pas besoin de sac de couchage.",
    "e": "Il y a des lits : pas besoin de sac de couchage."
   },
   {

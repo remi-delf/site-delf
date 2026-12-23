@@ -32,6 +32,7 @@ window.SERIE = {
     "Non"
    ],
    "r": 1,
+   "phrase": "Les assiettes sont chez moi, mais apportez une chaise, car nous sommes douze.",
    "e": "Les assiettes sont chez Zoé."
   },
   {
@@ -52,6 +53,7 @@ window.SERIE = {
     "Non"
    ],
    "r": 1,
+   "phrase": "Tom apporte la confiture.",
    "e": "C'est Tom qui apporte la confiture."
   },
   {

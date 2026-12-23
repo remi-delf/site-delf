@@ -93,6 +93,7 @@
     afficherItem();
 
     function afficherItem() {
+      surligner(S, null);
       var zone = document.getElementById("zone");
       if (n >= items.length) return fin();
       var it = items[n], type = E.types[it.type];
@@ -118,7 +119,14 @@
           (res.juste ? '<p class="ok">✔ ' + E.bilingue("bonne") + "</p>"
                      : '<p class="ko">✘ ' + E.bilingue("fausse") + "</p><p>" + esc(E.TEXTES.laBonne.fr) + " <b>" + esc(res.bonne) + "</b></p>") +
           (expl ? "<p>" + esc(expl) + "</p>" : "") +
-          (trExpl ? '<p class="tr" lang="' + E.langue() + '">' + esc(trExpl) + "</p>" : "");
+          (trExpl ? '<p class="tr" lang="' + E.langue() + '">' + esc(trExpl) + "</p>" : "") +
+          (surligner(S, it) ? '<p><button type="button" class="secondaire" id="voir-phrase">' + E.bilingue("voirPhrase") + "</button></p>" : "");
+        var voirPhrase = document.getElementById("voir-phrase");
+        if (voirPhrase) voirPhrase.addEventListener("click", function () {
+          var texteCache = document.querySelector(".script-audio");
+          if (texteCache) texteCache.hidden = false;
+          document.querySelector(".document-entr mark").scrollIntoView({ behavior: "smooth", block: "center" });
+        });
         this.parentNode.innerHTML = '<button type="button" id="suivant">' + E.bilingue("suivant") + "</button>";
         var texteAudio = document.getElementById("voir-script");
         if (texteAudio) texteAudio.disabled = false;
@@ -136,6 +144,53 @@
       var s = document.querySelector(".script-audio");
       if (s) s.hidden = false;
     }
+  }
+
+  // ---------- Correction : surligner la phrase qui donne la réponse ----------
+  // La phrase est cherchée avec « phrase » (indiquée dans l'exercice), sinon avec les citations
+  // « … » de l'explication. On surligne la phrase entière. item = null : on enlève le surlignage.
+  // Renvoie true si au moins une phrase est surlignée.
+  function surligner(S, item) {
+    var lignes = S.document ? S.document.texte.split("\n") : (S.audio && S.audio.script) || [];
+    var zones = document.querySelectorAll(S.document ? ".document-entr > p" : ".script-audio > p");
+    // Mêmes longueurs avant et après : les positions restent justes.
+    function simple(t) { return t.replace(/[’‘]/g, "'").replace(/\s/g, " ").toLowerCase(); }
+    var cherches = !item ? [] : item.phrase ? [item.phrase] :
+      (E.fr(item.e).match(/«[^»]+»/g) || []).map(function (c) { return c.slice(1, -1); });
+    cherches = cherches.map(function (c) { return simple(c).trim().replace(/[.!?…]+$/, "").trim(); }).filter(Boolean);
+    var trouve = false;
+    lignes.forEach(function (ligne, i) {
+      if (!zones[i]) return;
+      var phrases = decouper(ligne, !S.document), t = simple(ligne);
+      cherches.forEach(function (c) {
+        var debut = t.indexOf(c);
+        if (debut < 0) return;
+        phrases.forEach(function (p) { if (p.debut < debut + c.length && p.fin > debut) p.oui = trouve = true; });
+      });
+      var html = "", ici = 0;
+      phrases.forEach(function (p) {
+        if (!p.oui) return;
+        html += esc(ligne.slice(ici, p.debut)) + '<mark class="hl">' + esc(ligne.slice(p.debut, p.fin)) + "</mark>";
+        ici = p.fin;
+      });
+      zones[i].innerHTML = html + esc(ligne.slice(ici));
+    });
+    return trouve;
+  }
+  // Découpe une ligne en phrases : positions de début et de fin.
+  // Dans un dialogue, le nom au début (« Femme : ») n'est pas dans la phrase.
+  function decouper(ligne, dialogue) {
+    var nom = dialogue && ligne.match(/^[^.!?:]{1,40}\s:\s+/), debut = nom ? nom[0].length : 0;
+    var phrases = [], fins = /[.!?…]+(?:\s*»)?(?=\s+[A-ZÀ-ÖØ-ÞŒ0-9«–—])/g, m;
+    fins.lastIndex = debut;
+    while ((m = fins.exec(ligne))) {
+      var fin = m.index + m[0].length;
+      if (/(?:^|\s)(?:M|MM|Mme|Mlle|Dr)\.$/.test(ligne.slice(0, fin))) continue;
+      phrases.push({ debut: debut, fin: fin });
+      debut = fin + ligne.slice(fin).match(/^\s*/)[0].length;
+    }
+    phrases.push({ debut: debut, fin: ligne.length });
+    return phrases;
   }
 
   // ---------- Document de lecture, ou audio ----------

@@ -136,3 +136,6 @@ a.carte-rubrique:hover { border-color: var(--blue); background: var(--blue-soft)
 .rubriques-entr .groupe-entr { display: block; margin: 12px 0 2px; color: var(--muted); font-size: 14px; font-weight: bold; text-transform: uppercase; letter-spacing: .04em; }
 .texte-lecture p { margin: 0 0 12px; }
 .texte-lecture p:last-child { margin-bottom: 0; }
+
+/* Correction : phrase qui donne la réponse (jaune --hl de style.css, comme dans les examens blancs) */
+.document-entr mark.hl { color: inherit; -webkit-box-decoration-break: clone; box-decoration-break: clone; }

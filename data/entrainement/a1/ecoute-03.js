@@ -65,6 +65,7 @@ window.SERIE = {
     "Faux"
    ],
    "r": 1,
+   "phrase": "Merci de garder votre billet jusqu’à la fin du voyage.",
    "e": "L’annonce demande de garder le billet jusqu’à la fin du voyage."
   }
  ]

@@ -18,12 +18,16 @@ window.SERIE = {
     ] },
   items: [
     { type: "qcm", question: "Avec qui la personne va-t-elle au cinéma ?", choix: ["Avec son frère.", "Avec une amie.", "Avec sa sœur."], r: 2,
+      phrase: "Oui, je vais au cinéma avec ma sœur.",
       e: "Elle dit qu’elle va au cinéma avec sa sœur." },
     { type: "qcm", question: "Quel type de film vont-ils voir ?", choix: ["Une comédie française.", "Un film d’action.", "Un documentaire."], r: 0,
+      phrase: "Une comédie française.",
       e: "Ils vont voir une comédie française." },
     { type: "qcm", question: "À quelle heure commence la séance ?", choix: ["À dix-sept heures.", "À dix-huit heures.", "À dix-neuf heures."], r: 1,
+      phrase: "La séance commence à dix-huit heures.",
       e: "La séance commence à dix-huit heures." },
     { type: "qcm", question: "Que vont-ils manger ?", choix: ["Une pizza.", "Un gâteau.", "Un sandwich."], r: 2,
+      phrase: "Oui, nous allons prendre un sandwich près du cinéma.",
       e: "Ils vont prendre un sandwich près du cinéma." }
   ]
 };

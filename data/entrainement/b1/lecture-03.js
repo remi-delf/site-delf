@@ -15,6 +15,7 @@ window.SERIE = {
     { type: "qcm", question: "Qu’apprécie particulièrement la personne à Lyon ?", choix: ["Les transports rapides et les parcs", "Les restaurants et les cinémas", "Les cafés, les marchés, la culture"], r: 2,
       e: "Le texte mentionne : « les nombreux cafés, les marchés et les activités culturelles »." },
     { type: "qcm", question: "La personne regrette d’avoir déménagé à Lyon. Vrai ou Faux ?", choix: ["Vrai", "Faux"], r: 1,
+      phrase: "Déménager n’a pas été facile, mais cette expérience m’a permis de découvrir une nouvelle façon de vivre.",
       e: "Elle explique que déménager n’a pas été facile, mais qu’elle a découvert une nouvelle façon de vivre : elle ne le regrette pas." }
   ]
 };

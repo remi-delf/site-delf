@@ -19,12 +19,16 @@ window.SERIE = {
     ] },
   items: [
     { type: "qcm", question: "Que cherche le voisin ?", choix: ["Quelqu’un pour promener son chien.", "Quelqu’un pour arroser ses plantes.", "Quelqu’un pour nettoyer son appartement."], r: 1,
+      phrase: "Il aimerait que tu ailles chez lui pour arroser ses plantes la semaine prochaine.",
       e: "Le voisin cherche quelqu’un pour arroser ses plantes." },
     { type: "qcm", question: "Quand Sami doit-il passer chez le voisin ?", choix: ["Vers sept heures.", "Vers huit heures.", "Vers neuf heures."], r: 0,
+      phrase: "Il part lundi à huit heures et il aimerait que tu passes vers sept heures.",
       e: "Le voisin souhaite que Sami passe vers sept heures." },
     { type: "qcm", question: "Que propose aussi Sami ?", choix: ["Acheter des plantes.", "Garder son chat.", "Relever son courrier."], r: 2,
+      phrase: "Je peux aussi relever son courrier.",
       e: "Sami propose également de relever le courrier." },
     { type: "qcm", question: "Quand le voisin rentre-t-il ?", choix: ["Samedi soir.", "Dimanche soir.", "Lundi matin."], r: 1,
+      phrase: "Il rentre dimanche soir.",
       e: "Le voisin rentre dimanche soir." }
   ]
 };
