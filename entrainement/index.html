@@ -17,7 +17,10 @@
   </nav>
 </div></header>
 <main class="large">
-  <a class="retour" href="../index.html">← Accueil</a>
+  <a class="retour" id="retour" href="../index.html">← Accueil</a>
+
+  <!-- Vue 1 : les rubriques du niveau (adresse index.html#b1) -->
+  <section id="vue-niveau">
   <div class="bandeau">
     <h1>Apprendre et s'entraîner</h1>
     <p class="sub">Des exercices courts, corrigés tout de suite, pour progresser à votre rythme.</p>
@@ -31,6 +34,10 @@
 
   <h2>Choisissez une rubrique</h2>
   <ul class="rubriques-entr" id="rubriques"></ul>
+  </section>
+
+  <!-- Vue 2 : les exercices d'une rubrique (adresse index.html#b1/grammaire) -->
+  <section id="vue-rubrique" hidden></section>
 </main>
 <script src="../js/langues.js"></script>
 <script src="../js/entrainement/moteur.js"></script>
@@ -44,28 +51,80 @@
 <!-- La liste C1 est chargée après les listes A2, A1, B1 et B2 : elle s'ajoute sans les effacer. -->
 <script src="../data/entrainement/c1/liste.js"></script>
 <script>
-// Liste des rubriques du niveau choisi (A1, A2, B1, B2 ou C1), avec le score de la dernière série faite.
-// Le niveau est dans l'adresse : #a1, #a2, #b1, #b2 ou #c1 (A2 par défaut).
+// Deux vues dans la même page, choisies par l'adresse :
+//   #b1            → les 9 rubriques du niveau B1, en cartes, sans aucun exercice (A2 par défaut) ;
+//   #b1/grammaire  → les exercices de cette rubrique, avec le score de la dernière fois.
+// Le nom dans l'adresse vient du titre français de la rubrique (fonction nomAdresse, la même dans js/entrainement/serie.js).
 (function () {
   var E = Entr, esc = E.esc, l = E.langue();
   var codes = { en: "en", zh: "zh-Hans", vi: "vi" };
   var NIVEAUX = ["a1", "a2", "b1", "b2", "c1"];
-  function afficher() {
-  var h = location.hash.slice(1), niveau = NIVEAUX.indexOf(h) >= 0 ? h : "a2";
-  var boutons = document.querySelectorAll(".niveaux-entr a");
-  for (var b = 0; b < boutons.length; b++) {
-    var actif = boutons[b].getAttribute("data-niveau") === niveau;
-    boutons[b].className = actif ? "actif" : "";
-    if (actif) boutons[b].setAttribute("aria-current", "page"); else boutons[b].removeAttribute("aria-current");
+
+  // Courte phrase et icône (trait gris) de chaque rubrique.
+  // Traductions des phrases faites par l'IA : à faire relire par un locuteur de chaque langue.
+  var RUBRIQUES = {
+    "comprehension-ecrite": {
+      phrase: { fr: "Lire un texte et répondre aux questions.", en: "Read a text and answer the questions.", zh: "阅读短文并回答问题。", vi: "Đọc văn bản và trả lời câu hỏi." },
+      icone: '<path d="M12 6.5C10 5 7 4.5 3 4.5v13c4 0 7 .5 9 2 2-1.5 5-2 9-2v-13c-4 0-7 .5-9 2zM12 6.5v13"/>' },
+    "comprehension-orale": {
+      phrase: { fr: "Écouter un document et répondre aux questions.", en: "Listen to a recording and answer the questions.", zh: "听录音并回答问题。", vi: "Nghe đoạn ghi âm và trả lời câu hỏi." },
+      icone: '<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/>' },
+    "ecouter-et-lire": {
+      phrase: { fr: "Suivre le texte pendant l'écoute.", en: "Follow the text while you listen.", zh: "边听边看文字。", vi: "Theo dõi lời trong khi nghe." },
+      icone: '<path d="M3 10v4h3l5 4V6L6 10zM15 8h6M15 12h6M15 16h4"/>' },
+    "vocabulaire": {
+      phrase: { fr: "Trouver le mot juste.", en: "Find the right word.", zh: "找出恰当的词。", vi: "Tìm từ đúng." },
+      icone: '<path d="M3 18 8 6l5 12M4.7 14h6.6"/><circle cx="17.5" cy="15" r="3"/><path d="M20.5 11.5V18"/>' },
+    "grammaire": {
+      phrase: { fr: "Choisir la bonne forme.", en: "Choose the correct form.", zh: "选择正确的形式。", vi: "Chọn dạng đúng." },
+      icone: '<path d="m3 6 1.5 1.5L7 5M3 12l1.5 1.5L7 11M3 18l1.5 1.5L7 17M11 6.5h10M11 12.5h10M11 18.5h10"/>' },
+    "conjugaison": {
+      phrase: { fr: "Conjuguer les verbes au bon temps.", en: "Put the verbs in the correct tense.", zh: "用正确的时态变位动词。", vi: "Chia động từ ở đúng thì." },
+      icone: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>' },
+    "orthographe": {
+      phrase: { fr: "Choisir la bonne orthographe.", en: "Choose the correct spelling.", zh: "选择正确的拼写。", vi: "Chọn cách viết đúng chính tả." },
+      icone: '<path d="M3 14 6.5 5 10 14M4.2 11h4.6M13 5v9h2.7a2.5 2.5 0 0 0 0-5H13h2.2a2 2 0 0 0 0-4zM9 18l2.5 2.5L17 16"/>' },
+    "production-ecrite": {
+      phrase: { fr: "Écrire un texte et le faire corriger par une IA.", en: "Write a text and have it corrected by an AI.", zh: "写一篇短文，并让人工智能批改。", vi: "Viết một bài và nhờ AI sửa." },
+      icone: '<path d="m4 20 1-4.5L16 4.5l3.5 3.5L8.5 19zM13.5 7l3.5 3.5"/>' },
+    "production-orale": {
+      phrase: { fr: "S'entraîner à parler en français.", en: "Practise speaking in French.", zh: "练习用法语表达。", vi: "Luyện nói tiếng Pháp." },
+      icone: '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/>' }
+  };
+  function nomAdresse(titre) {
+    return String(titre).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-");
   }
-  var R = (window.LISTE_ENTRAINEMENT && window.LISTE_ENTRAINEMENT[niveau]) || [];
-  document.getElementById("rubriques").innerHTML = R.map(function (r, i) {
-    var tr = E.traduction(r.titre);
-    return "<li" + (r.gris ? ' class="gris"' : "") + "><strong>" + (i + 1) + ". " + esc(E.fr(r.titre)) + "</strong>" +
-      (tr ? '<span class="tr" lang="' + codes[l] + '">' + esc(tr) + "</span>" : "") +
-      (r.bientotTexte ? '<p class="aide"><b>' + esc(r.bientotTexte) + "</b></p>" : "") +
-      (r.bientot ? '<p class="aide"><b>Bientôt disponible.</b> En attendant, entraînez-vous à l\'oral avec les examens blancs de <a href="../index.html#preparer">« Préparer le DELF »</a>.</p>' : "") +
-      (r.renvoi ? '<p class="aide">' + esc(r.renvoi.texte) + '</p><a class="serie" href="' + esc(r.renvoi.lien) + '">' + esc(r.renvoi.libelle) + "</a>" : "") +
+  function icone(nom) {
+    return RUBRIQUES[nom] ? '<svg class="icone-entr" viewBox="0 0 24 24" aria-hidden="true">' + RUBRIQUES[nom].icone + "</svg>" : "";
+  }
+  // Traduction sous le texte français, si une langue d'aide est choisie.
+  function tr(obj) {
+    var t = E.traduction(obj);
+    return t ? '<span class="tr" lang="' + codes[l] + '">' + esc(t) + "</span>" : "";
+  }
+  function phrase(nom) {
+    var p = RUBRIQUES[nom] && RUBRIQUES[nom].phrase;
+    return p ? '<span class="phrase-rubrique">' + esc(p.fr) + tr(p) + "</span>" : "";
+  }
+  // Rubrique sans exercice (ni lien vers les examens blancs) : carte grise « Bientôt ».
+  function vide(r) { return !r.series.length && !r.renvoi; }
+
+  // Vue 1 : une carte par rubrique.
+  function carte(r, i, niveau) {
+    var nom = nomAdresse(E.fr(r.titre));
+    var contenu = icone(nom) + '<span class="texte-carte"><strong>' + (i + 1) + ". " + esc(E.fr(r.titre)) + "</strong>" + tr(r.titre) + phrase(nom) + "</span>";
+    if (vide(r)) return '<li><div class="carte-rubrique gris">' + contenu + '<span class="bientot-rubrique">Bientôt</span>' +
+      (r.bientot ? '<p class="aide">En attendant, entraînez-vous à l\'oral avec les examens blancs de <a href="../index.html#preparer">« Préparer le DELF »</a>.</p>' : "") + "</div></li>";
+    return '<li><a class="carte-rubrique" href="#' + niveau + "/" + nom + '">' + contenu + '<span class="fleche" aria-hidden="true">›</span></a></li>';
+  }
+
+  // Vue 2 : les exercices d'une rubrique.
+  function pageRubrique(r, nom, niveau) {
+    return '<div class="bandeau bandeau-rubrique">' + icone(nom) + '<div><h1>' + esc(E.fr(r.titre)) + tr(r.titre) + "</h1>" +
+      '<p class="sub">' + phrase(nom) + '</p></div><span class="niveau-rubrique" data-couleur="' + niveau + '">' + niveau.toUpperCase() + "</span></div>" +
+      "<h2>Choisissez un exercice</h2>" +
+      (r.renvoi ? '<p class="aide">' + esc(r.renvoi.texte) + "</p>" : "") + '<div class="rubriques-entr">' +
+      (r.renvoi ? '<a class="serie" href="' + esc(r.renvoi.lien) + '">' + icone(nom) + '<span class="titre-serie">' + esc(r.renvoi.libelle) + "</span></a>" : "") +
       r.series.map(function (s, k) {
         // Niveau de la série : celui de la page, sauf si la série indique le sien (« niveau »).
         var niv = s.niveau === "a1" || s.niveau === "a2" ? s.niveau : niveau;
@@ -73,10 +132,43 @@
         var etat = s.libre ? "" : sc ? ' <span class="fait">✔ ' + sc.score + " / " + sc.max + "</span>" : "";
         // Petit titre quand un nouveau groupe commence (ex. « Niveau A1 », « Niveau A2 »).
         var groupe = s.groupe && (k === 0 || r.series[k - 1].groupe !== s.groupe) ? '<span class="groupe-entr">' + esc(s.groupe) + "</span>" : "";
-        return groupe + '<a class="serie" href="serie.html?niveau=' + niv + "&amp;id=" + encodeURIComponent(s.id) + '">' + esc(s.titre) + etat + "</a>";
-      }).join("") + "</li>";
-  }).join("");
+        return groupe + '<a class="serie" href="serie.html?niveau=' + niv + "&amp;id=" + encodeURIComponent(s.id) + '">' + icone(nom) + '<span class="titre-serie">' + esc(s.titre) + "</span>" + etat + "</a>";
+      }).join("") + "</div>";
   }
+
+  var vueNiveau = document.getElementById("vue-niveau"), vueRubrique = document.getElementById("vue-rubrique");
+  var retour = document.getElementById("retour");
+  var hauteur = {}; // endroit de la page où l'élève était, pour chaque niveau (rien n'est enregistré)
+
+  function afficher(ev) {
+    var h = location.hash.slice(1).split("/"), niveau = NIVEAUX.indexOf(h[0]) >= 0 ? h[0] : "a2";
+    var R = (window.LISTE_ENTRAINEMENT && window.LISTE_ENTRAINEMENT[niveau]) || [];
+    // Adresse inconnue ou rubrique vide : on montre les rubriques du niveau.
+    var ouverte = R.filter(function (r) { return h[1] && nomAdresse(E.fr(r.titre)) === h[1] && !vide(r); })[0];
+    var venaitRubrique = !vueRubrique.hidden;
+    vueNiveau.hidden = !!ouverte;
+    vueRubrique.hidden = !ouverte;
+    retour.textContent = ouverte ? "← Rubriques" : "← Accueil";
+    retour.href = ouverte ? "#" + niveau : "../index.html";
+    document.title = (ouverte ? E.fr(ouverte.titre) + " " + niveau.toUpperCase() + " – " : "") + "Apprendre et s'entraîner";
+    if (ouverte) {
+      vueRubrique.innerHTML = pageRubrique(ouverte, h[1], niveau);
+      if (ev) window.scrollTo(0, 0);
+      return;
+    }
+    var boutons = document.querySelectorAll(".niveaux-entr a");
+    for (var b = 0; b < boutons.length; b++) {
+      var actif = boutons[b].getAttribute("data-niveau") === niveau;
+      boutons[b].className = actif ? "actif" : "";
+      if (actif) boutons[b].setAttribute("aria-current", "page"); else boutons[b].removeAttribute("aria-current");
+    }
+    document.getElementById("rubriques").innerHTML = R.map(function (r, i) { return carte(r, i, niveau); }).join("");
+    if (ev && venaitRubrique) window.scrollTo(0, hauteur[niveau] || 0);
+  }
+  document.getElementById("rubriques").addEventListener("click", function (ev) {
+    var a = ev.target.closest("a.carte-rubrique");
+    if (a) hauteur[a.getAttribute("href").slice(1, 3)] = window.pageYOffset;
+  });
   window.addEventListener("hashchange", afficher);
   afficher();
 

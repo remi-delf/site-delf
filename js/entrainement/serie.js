@@ -20,10 +20,24 @@
 
   function erreur() { app.innerHTML = '<div class="encadre"><p>Cette série n\'existe pas encore.</p></div>'; }
   var cleScore = niveau + "-" + id;
-  // Retour vers la page des rubriques du bon niveau (index.html#a1, #a2 ou #b1).
+  // Retour : d'abord vers les rubriques du bon niveau (index.html#b1), puis, dès que la série est chargée,
+  // vers la liste de sa rubrique (index.html#b1/grammaire, voir retourRubrique).
   var rubriques = "index.html#" + niveau;
   var lienRetour = document.querySelector("a.retour");
   if (lienRetour) lienRetour.href = rubriques;
+  // Même nom d'adresse que dans entrainement/index.html : le titre français, sans accents ni espaces.
+  function nomAdresse(titre) {
+    return String(titre).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-");
+  }
+  function retourRubrique(S) {
+    rubriques = "index.html#" + niveau + "/" + nomAdresse(E.fr(S.rubrique));
+    if (lienRetour) { lienRetour.href = rubriques; lienRetour.textContent = "← " + E.fr(S.rubrique); }
+  }
+  // Bouton de fin de page : le nom de la rubrique, avec sa traduction.
+  function boutonRetour(S) {
+    var t = E.traduction(S.rubrique);
+    return '<a class="bouton" href="' + rubriques + '">← ' + esc(E.fr(S.rubrique)) + (t ? '<span class="tr" lang="' + E.langue() + '">' + esc(t) + "</span>" : "") + "</a>";
+  }
   var NOMS_LANGUES = { en: "anglais", zh: "chinois (simplifié)", vi: "vietnamien" };
 
   // ---------- En-tête commun ----------
@@ -53,6 +67,7 @@
 
   // ---------- Démarrage ----------
   function demarrer(S) {
+    retourRubrique(S);
     // La série s'est bien ouverte : on la retient pour le bouton « Reprendre » (entrainement/index.html).
     E.garderDerniere(niveau, id);
     if (S.redaction) return redaction(S);
@@ -116,7 +131,7 @@
       document.getElementById("zone").innerHTML =
         '<div class="encadre fin-serie"><p>' + E.bilingue("fin") + '</p><p class="score-final">' + score + " / " + max + "</p>" +
         '<div class="actions" style="justify-content:center"><button type="button" id="encore">' + E.bilingue("recommencer") + "</button>" +
-        '<a class="bouton" href="' + rubriques + '">' + E.bilingue("retour") + "</a></div></div>";
+        boutonRetour(S) + "</div></div>";
       document.getElementById("encore").addEventListener("click", function () { n = 0; score = 0; afficherItem(); });
       var s = document.querySelector(".script-audio");
       if (s) s.hidden = false;
@@ -196,7 +211,7 @@
       '<p><button type="button" id="copier">' + E.bilingue("corrigerIA") + '</button></p><p id="copie" aria-live="polite"></p>' +
       '<details class="voir-prompt"><summary>Voir le texte copié</summary><textarea id="texte-prompt" readonly rows="14"></textarea></details></div>' +
       points(R.points) +
-      '<p class="actions"><a class="bouton" href="' + rubriques + '">' + E.bilingue("retour") + "</a></p>";
+      '<p class="actions">' + boutonRetour(S) + "</p>";
     brancherTraduction();
     var zone = document.getElementById("texte"), compteur = document.getElementById("compteur");
     zone.value = E.lireBrouillon(cleScore);
@@ -276,7 +291,7 @@
       '<div class="texte-lecture" id="texte-lecture" hidden><p>' +
       // « paragraphe: true » : la phrase commence un nouveau paragraphe.
       ph.map(function (p, i) { return (p.paragraphe && i > 0 ? "</p><p>" : "") + '<span class="phrase" data-i="' + i + '">' + esc(p.t) + "</span> "; }).join("") + "</p></div>" +
-      '<p class="actions"><a class="bouton" href="' + rubriques + '">' + E.bilingue("retour") + "</a></p>";
+      '<p class="actions">' + boutonRetour(S) + "</p>";
     brancherTraduction();
 
     var audio = document.getElementById("lecteur"), zone = document.getElementById("texte-lecture");
@@ -356,7 +371,7 @@
       '<p class="minuteur" id="chrono"></p>' +
       '<div class="actions" style="justify-content:center"><button type="button" id="chrono-bouton">' + esc(E.TEXTES.demarrer.fr) + "</button></div></div>" +
       points(P.points) +
-      '<p class="actions"><a class="bouton" href="' + rubriques + '">' + E.bilingue("retour") + "</a></p>";
+      '<p class="actions">' + boutonRetour(S) + "</p>";
     brancherTraduction();
     var reste = duree, minuterie = null, aff = document.getElementById("chrono"), bouton = document.getElementById("chrono-bouton");
     function maj() { aff.textContent = Math.floor(reste / 60) + ":" + ("0" + reste % 60).slice(-2); }

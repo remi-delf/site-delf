@@ -16,17 +16,51 @@ button .tr, .bouton .tr { color: inherit; opacity: .85; font-size: 13px; }
 .niveaux-entr a:hover { border-color: var(--blue); }
 /* Niveau choisi : un cadre autour de la carte, qui garde son bleu */
 .niveaux-entr a.actif { outline: 3px solid var(--ink); outline-offset: 2px; }
-.rubriques-entr { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
-.rubriques-entr li {
-  padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card);
+/* Icônes : le même gris partout (plus clair en mode sombre, pour rester visible) */
+:root { --gris-icone: #6b7890; }
+@media (prefers-color-scheme: dark) { :root { --gris-icone: #9aa5b8; } }
+.icone-entr {
+  flex: none; width: 28px; height: 28px; fill: none; stroke: var(--gris-icone);
+  stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
 }
-.rubriques-entr strong { color: var(--blue); font-size: 18px; }
+
+/* Les rubriques d'un niveau : une carte par ligne */
+.rubriques-entr { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.carte-rubrique {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 6px 16px;
+  padding: 14px 18px; border: 1px solid var(--line); border-radius: 14px;
+  background: var(--card); color: var(--ink); text-decoration: none;
+}
+a.carte-rubrique:hover { border-color: var(--blue); background: var(--blue-soft); }
+.carte-rubrique strong { display: block; color: var(--blue); font-size: 18px; line-height: 1.35; }
+.texte-carte { flex: 1; }
+.phrase-rubrique { display: block; color: var(--muted); font-size: 16px; line-height: 1.45; }
+.fleche { color: var(--gris-icone); font-size: 28px; line-height: 1; }
+/* Rubrique sans exercice : carte grise « Bientôt », sans lien vers une liste */
+.carte-rubrique.gris { border-style: dashed; background: var(--fond-gris); }
+.carte-rubrique.gris strong { color: var(--muted); }
+.carte-rubrique .aide { flex-basis: 100%; margin: 4px 0 0; }
+.bientot-rubrique {
+  padding: 3px 11px; border: 1px solid var(--gris-icone); border-radius: 99px;
+  color: var(--ink); font-size: 15px; font-weight: bold;
+}
+:root { --fond-gris: #eceff4; }
+@media (prefers-color-scheme: dark) { :root { --fond-gris: #1a1f28; } }
+
+/* Les exercices d'une rubrique */
+.bandeau-rubrique { display: flex; align-items: center; gap: 16px; }
+.bandeau-rubrique > div { flex: 1; }
+.bandeau-rubrique .icone-entr { width: 36px; height: 36px; }
+.niveau-rubrique { flex: none; padding: 6px 12px; border: 2px solid var(--bord-niveau); border-radius: 12px; font-size: 20px; font-weight: bold; }
 .rubriques-entr a.serie {
-  display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
-  min-height: 44px; margin-top: 8px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px;
-  color: var(--ink); text-decoration: none; font-size: 16px;
+  display: flex; align-items: center; gap: 12px;
+  min-height: 52px; padding: 10px 16px; border: 1px solid var(--line); border-radius: 14px;
+  background: var(--card); color: var(--ink); text-decoration: none; font-size: 17px;
 }
 .rubriques-entr a.serie:hover { border-color: var(--blue); background: var(--blue-soft); }
+.rubriques-entr a.serie .icone-entr { width: 24px; height: 24px; }
+.titre-serie { flex: 1; }
+.rubriques-entr .fait { flex: none; color: var(--ok); font-weight: bold; white-space: nowrap; }
 .lecteur-audio { width: 100%; margin: 4px 0 8px; }
 .rubriques-entr .fait { color: var(--ok); font-weight: bold; }
 
@@ -102,7 +136,3 @@ button .tr, .bouton .tr { color: inherit; opacity: .85; font-size: 13px; }
 .rubriques-entr .groupe-entr { display: block; margin: 12px 0 2px; color: var(--muted); font-size: 14px; font-weight: bold; text-transform: uppercase; letter-spacing: .04em; }
 .texte-lecture p { margin: 0 0 12px; }
 .texte-lecture p:last-child { margin-bottom: 0; }
-
-/* Rubrique pas encore prête : carte grise « Bientôt disponible », sans lien */
-.rubriques-entr li.gris { border-style: dashed; background: transparent; }
-.rubriques-entr li.gris strong { color: var(--muted); }
