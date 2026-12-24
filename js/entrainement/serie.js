@@ -427,8 +427,10 @@
 
   // ---------- Débattre avec l'IA (production orale) ----------
   // Affiché seulement si le niveau a un prompt : data/entrainement/<niveau>/prompt_debat.js,
-  // chargé par entrainement/serie.html (B2 = window.PROMPT_DEBAT_ENTR_B2). Sinon, rien ne change sur la page.
+  // chargé par entrainement/serie.html (B2 = window.PROMPT_DEBAT_ENTR_B2, C1 = window.PROMPT_DEBAT_ENTR_C1). Sinon, rien ne change sur la page.
   // On copie une consigne, comme pour la production écrite. Aucun score, rien n'est enregistré.
+  // Nombre d'objections annoncé sur la page : le même que dans le prompt du niveau.
+  var OBJECTIONS_DEBAT = { b2: 8, c1: 12 };
   function promptDebat() {
     var t = window["PROMPT_DEBAT_ENTR_" + niveau.toUpperCase()];
     return typeof t === "string" ? t : "";
@@ -439,7 +441,7 @@
     return '<h2 id="debat">' + E.bilingue("debattre") + '</h2><div class="carte"><p>' + E.bilingue("aideDebat") + '</p><ol class="etapes">' +
       "<li>" + esc("Entraînez-vous d'abord seul(e) avec le minuteur. Il peut s'arrêter si vous quittez cette page.") + "</li>" +
       "<li>" + esc("Appuyez sur « Copier le prompt », puis ouvrez l'IA de votre choix, collez le texte et envoyez-le. Si possible, passez en mode vocal.") + "</li>" +
-      "<li>" + esc("Présentez votre point de vue, puis dites « J'ai terminé ». L'IA vous fait environ 8 objections, une par une.") + "</li>" +
+      "<li>" + esc("Présentez votre point de vue, puis dites « J'ai terminé ». L'IA vous fait environ " + OBJECTIONS_DEBAT[niveau] + " objections, une par une.") + "</li>" +
       "<li>" + esc("À la fin, l'IA vous donne un bilan sans note. Pour arrêter plus tôt, dites « fin ».") + "</li></ol>" +
       '<p class="aide">' + (nom ? "L'IA donnera aussi les explications du bilan en <b>" + nom + "</b>. " : "") +
       esc("Bilan fait par une IA, non officiel. Ne donnez pas d'informations personnelles à l'IA.") + "</p>" +
