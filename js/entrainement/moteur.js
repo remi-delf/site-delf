@@ -75,7 +75,7 @@ window.Entr = (function () {
     avecTexte: { fr: "2. Écouter avec le texte", en: "2. Listen with the text", zh: "2. 看着文字听", vi: "2. Nghe và xem lời" },
     ralentir: { fr: "🐢 Ralentir (0,75)", en: "Slow down (0.75)", zh: "放慢（0.75）", vi: "Chậm lại (0,75)" },
     // Traductions de « reecouterPhrase » par l'IA, à faire relire.
-    reecouterPhrase: { fr: "Appuyez sur une phrase pour la réécouter.", en: "Tap a sentence to hear it again.", zh: "点击一个句子，可以再听一遍。", vi: "Chạm vào một câu để nghe lại." },
+    reecouterPhrase: { fr: "Pour réécouter une phrase, appuyez dessus.", en: "To hear a sentence again, tap it.", zh: "想再听一遍某个句子，请点击它。", vi: "Để nghe lại một câu, hãy chạm vào câu đó." },
     texteCache: { fr: "Le texte est caché. Écoutez une première fois, puis touchez « 2. Écouter avec le texte ».", en: "The text is hidden. Listen once, then tap “2. Listen with the text”.", zh: "文字已隐藏。先听一遍，然后点击“2. 看着文字听”。", vi: "Lời đang bị ẩn. Hãy nghe một lần, rồi chạm vào “2. Nghe và xem lời”." }
   };
   var CODES = { en: "en", zh: "zh-Hans", vi: "vi" };

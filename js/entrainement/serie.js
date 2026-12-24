@@ -344,7 +344,9 @@
       '<button type="button" class="secondaire" id="mode-avec" aria-pressed="false">' + E.bilingue("avecTexte") + "</button>" +
       '<button type="button" class="secondaire" id="ralentir" aria-pressed="false">' + E.bilingue("ralentir") + "</button></div></div>" +
       '<p class="aide" id="texte-cache">' + E.bilingue("texteCache") + "</p>" +
-      '<div class="texte-lecture" id="texte-lecture" hidden><p class="aide" id="aide-phrases">' + E.bilingue("reecouterPhrase") + "</p><p>" +
+      '<div class="texte-lecture" id="texte-lecture" hidden><div class="aide-phrases" id="aide-phrases">' +
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.6-5.9M4 4v5h5"/><path d="M10 9l5 3-5 3z" class="plein"/></svg>' +
+      "<span>" + E.bilingue("reecouterPhrase") + "</span></div><p>" +
       // « paragraphe: true » : la phrase commence un nouveau paragraphe.
       ph.map(function (p, i) { return (p.paragraphe && i > 0 ? "</p><p>" : "") + '<span class="phrase" role="button" tabindex="0" data-i="' + i + '">' + esc(p.t) + "</span> "; }).join("") + "</p></div>" +
       '<p class="actions">' + boutonRetour(S) + "</p>";

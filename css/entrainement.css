@@ -135,6 +135,11 @@ a.carte-rubrique:hover { border-color: var(--blue); background: var(--blue-soft)
 
 /* « Écouter et lire » : groupes par niveau et paragraphes */
 .rubriques-entr .groupe-entr { display: block; margin: 12px 0 2px; color: var(--muted); font-size: 14px; font-weight: bold; text-transform: uppercase; letter-spacing: .04em; }
+.aide-phrases { display: flex; align-items: center; gap: 12px; margin: 0 0 14px; padding: 10px 14px; border: 1px solid var(--blue); border-radius: 12px; background: var(--blue-soft); color: var(--ink); font-size: 17px; line-height: 1.4; }
+.aide-phrases[hidden] { display: none; }
+.aide-phrases svg { flex: none; width: 30px; height: 30px; fill: none; stroke: var(--blue); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.aide-phrases .plein { fill: var(--blue); stroke: none; }
+.aide-phrases .tr { color: var(--ink); }
 .texte-lecture .phrase { cursor: pointer; }
 @media (hover: hover) { .texte-lecture .phrase:hover { background: var(--blue-soft); border-radius: 4px; } }
 .texte-lecture p { margin: 0 0 12px; }
