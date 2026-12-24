@@ -425,6 +425,61 @@
     });
   }
 
+  // ---------- Débattre avec l'IA (production orale) ----------
+  // Affiché seulement si le niveau a un prompt : data/entrainement/<niveau>/prompt_debat.js,
+  // chargé par entrainement/serie.html (B2 = window.PROMPT_DEBAT_ENTR_B2). Sinon, rien ne change sur la page.
+  // On copie une consigne, comme pour la production écrite. Aucun score, rien n'est enregistré.
+  function promptDebat() {
+    var t = window["PROMPT_DEBAT_ENTR_" + niveau.toUpperCase()];
+    return typeof t === "string" ? t : "";
+  }
+  function debatHtml() {
+    if (!promptDebat()) return "";
+    var nom = NOMS_LANGUES[E.langue()];
+    return '<h2 id="debat">' + E.bilingue("debattre") + '</h2><div class="carte"><p>' + E.bilingue("aideDebat") + '</p><ol class="etapes">' +
+      "<li>" + esc("Entraînez-vous d'abord seul(e) avec le minuteur. Il peut s'arrêter si vous quittez cette page.") + "</li>" +
+      "<li>" + esc("Appuyez sur « Copier le prompt », puis ouvrez l'IA de votre choix, collez le texte et envoyez-le. Si possible, passez en mode vocal.") + "</li>" +
+      "<li>" + esc("Présentez votre point de vue, puis dites « J'ai terminé ». L'IA vous fait environ 8 objections, une par une.") + "</li>" +
+      "<li>" + esc("À la fin, l'IA vous donne un bilan sans note. Pour arrêter plus tôt, dites « fin ».") + "</li></ol>" +
+      '<p class="aide">' + (nom ? "L'IA donnera aussi les explications du bilan en <b>" + nom + "</b>. " : "") +
+      esc("Bilan fait par une IA, non officiel. Ne donnez pas d'informations personnelles à l'IA.") + "</p>" +
+      '<p><button type="button" id="copier-debat">' + E.bilingue("copierPrompt") + '</button></p><p id="copie-debat" aria-live="polite"></p>' +
+      '<details class="voir-prompt" id="voir-debat"><summary>Voir le texte copié</summary><textarea id="texte-debat" readonly rows="14" aria-label="Texte copié"></textarea></details></div>';
+  }
+  function brancherDebat(S) {
+    var bouton = document.getElementById("copier-debat");
+    if (!bouton) return;
+    var P = S.parole, copie = document.getElementById("copie-debat"), voir = document.getElementById("texte-debat");
+    // Jamais les pistes, les phrases utiles ni un modèle de réponse dans le prompt.
+    function prompt() {
+      var nom = NOMS_LANGUES[E.langue()], resultat = promptDebat();
+      var valeurs = {
+        "{{TITRE}}": S.titre, "{{SITUATION}}": E.fr(P.situation),
+        "{{DOCUMENT}}": P.document || "", "{{PROBLEMATIQUE}}": P.problematique || "",
+        "{{LANGUE}}": nom ? " Pour chaque explication et chaque conseil du bilan, écris d'abord en français, puis donne la même explication en " + nom + ", pour que je comprenne bien." : ""
+      };
+      // split/join : les textes sont recopiés tels quels, même avec des caractères comme « $ ».
+      Object.keys(valeurs).forEach(function (cle) { resultat = resultat.split(cle).join(valeurs[cle]); });
+      return resultat;
+    }
+    bouton.addEventListener("click", function () {
+      var texte = prompt();
+      voir.value = texte;
+      function ok() { copie.innerHTML = '<span class="ok">✔ Prompt copié !</span> Collez-le maintenant dans l\'IA de votre choix.'; }
+      function secours() {
+        document.getElementById("voir-debat").open = true;
+        voir.focus(); voir.select();
+        var reussi = false;
+        try { reussi = document.execCommand("copy"); } catch (e) {}
+        if (reussi) ok();
+        else copie.innerHTML = '<span class="ko">La copie automatique ne marche pas ici.</span> Le texte est sélectionné ci-dessous : copiez-le à la main.';
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(texte).then(ok, secours);
+      else secours();
+    });
+    document.getElementById("voir-debat").addEventListener("toggle", function () { if (!voir.value) voir.value = prompt(); });
+  }
+
   // ---------- Production orale ----------
   // Champs facultatifs (B2), affichés seulement s'ils existent, en français seulement :
   // document (texte déclencheur), problematique, pistes (liste, dans un bloc fermé), conseil (phrase au-dessus du minuteur).
@@ -444,9 +499,11 @@
       '<h2>' + E.bilingue("minuteur") + '</h2><div class="carte">' + (P.conseil ? "<p>" + esc(P.conseil) + "</p>" : "") +
       '<p class="minuteur" id="chrono"></p>' +
       '<div class="actions" style="justify-content:center"><button type="button" id="chrono-bouton">' + esc(E.TEXTES.demarrer.fr) + "</button></div></div>" +
+      debatHtml() +
       points(P.points) +
       '<p class="actions">' + boutonRetour(S) + "</p>";
     brancherTraduction();
+    brancherDebat(S);
     var reste = duree, minuterie = null, aff = document.getElementById("chrono"), bouton = document.getElementById("chrono-bouton");
     function maj() { aff.textContent = Math.floor(reste / 60) + ":" + ("0" + reste % 60).slice(-2); }
     bouton.addEventListener("click", function () {

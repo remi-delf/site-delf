@@ -70,6 +70,10 @@ window.Entr = (function () {
     minuteur: { fr: "Minuteur (facultatif)", en: "Timer (optional)", zh: "计时器（可选）", vi: "Đồng hồ (không bắt buộc)" },
     demarrer: { fr: "▶ Démarrer", en: "Start", zh: "开始", vi: "Bắt đầu" },
     arreter: { fr: "■ Arrêter", en: "Stop", zh: "停止", vi: "Dừng" },
+    // Production orale, « Débattre avec l'IA » (traductions par l'IA, à faire relire)
+    debattre: { fr: "Débattre avec l'IA", en: "Debate with the AI", zh: "与人工智能辩论", vi: "Tranh luận với AI" },
+    copierPrompt: { fr: "📋 Copier le prompt", en: "Copy the prompt", zh: "复制提示词", vi: "Sao chép câu lệnh" },
+    aideDebat: { fr: "Copiez le prompt, collez-le dans une IA (Claude, ChatGPT…), puis parlez : elle vous contredit poliment.", en: "Copy the prompt, paste it into an AI (Claude, ChatGPT…), then speak: it will politely disagree with you.", zh: "复制提示词，粘贴到人工智能工具（Claude、ChatGPT 等）中，然后开始说：它会礼貌地反驳你。", vi: "Sao chép câu lệnh, dán vào một AI (Claude, ChatGPT…), rồi nói: AI sẽ phản biện bạn một cách lịch sự." },
     // « Écouter et lire » (traductions par l'IA, à faire relire)
     sansTexte: { fr: "1. Écouter d'abord sans le texte", en: "1. Listen first without the text", zh: "1. 先不看文字听", vi: "1. Nghe trước, không xem lời" },
     avecTexte: { fr: "2. Écouter avec le texte", en: "2. Listen with the text", zh: "2. 看着文字听", vi: "2. Nghe và xem lời" },
