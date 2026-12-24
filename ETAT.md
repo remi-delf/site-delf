@@ -1,4 +1,4 @@
-# État du projet — mis à jour le 23/12/2026
+# État du projet — mis à jour le 24/12/2026
 
 ## En ligne (branche main)
 ### Accueil
@@ -39,6 +39,8 @@ Production orale B2 : 5 examens blancs (b2/production-orale.html). Tirage de 2 s
 Navigation depuis le 23/12/2026 : la page d'un niveau (#b1) montre seulement les 9 rubriques en cartes (icône grise, titre bleu, courte phrase). Un clic ouvre la liste des exercices de la rubrique (adresse #b1/grammaire, faite avec le titre français de la rubrique). La page d'un exercice garde son adresse ; son lien de retour mène à la liste de sa rubrique. Rubrique sans exercice : carte grise « Bientôt » (production orale A2, avec un lien vers « Préparer le DELF » ; écouter et lire C1 ; production écrite C1). Production orale A1 : carte active, avec le lien vers les examens blancs A1. Les 9 phrases et les icônes sont dans entrainement/index.html.
 
 Correction depuis le 23/12/2026 : dans la compréhension écrite et orale, la phrase qui donne la réponse est surlignée en jaune après « Vérifier », et le bouton « Voir la phrase dans le texte » y mène (en oral, il ouvre aussi le texte de l'audio). Le surlignage s'efface à la question suivante. La phrase est trouvée grâce aux citations « … » de l'explication : il faut donc citer le texte exact dans les nouvelles explications. Sinon, indiquer la phrase dans l'exercice avec le champ « phrase » (27 questions, phrases validées par le propriétaire). Une question sans surlignage : le parapluie (A1, objets-02, question 4), car il n'est pas cité dans l'audio. Code dans js/entrainement/serie.js.
+
+« Écouter et lire » depuis le 24/12/2026 : avec le texte affiché, un appui sur une phrase fait repartir l'audio au début de cette phrase (aussi au clavier). La barre de lecture reste visible en haut de l'écran. Une phrase d'aide est affichée dans un encadré bleu clair. Le début de chaque phrase est noté en secondes dans les 25 textes (champ « debut »), trouvé par script (silences de l'audio et voix de synthèse), pas vérifié à l'oreille pour toutes les phrases. Pour un nouveau texte : ajouter « debut » à chaque phrase ; sinon le site le calcule selon la longueur, moins précis. Code dans js/entrainement/serie.js.
 
 | # | Rubrique | A1 | A2 | B1 | B2 | C1 |
 |---|---|---|---|---|---|---|
@@ -85,6 +87,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Espaces insécables : la phrase « Faire corriger par une IA » (js/entrainement/serie.js) reste à corriger, avec l'accueil et les examens blancs.
 - Examens blancs manquants : C1 et C2.
 - Bouton « Reprendre » sur l'accueil : à décider plus tard (la page de l'entraînement l'a déjà).
+- Traductions de la phrase d'aide à relire : « Pour réécouter une phrase, appuyez dessus. » en anglais, chinois et vietnamien (js/entrainement/moteur.js), écrites par l'IA.
 - 3 traductions du bouton à relire : « Voir la phrase dans le texte » en anglais, chinois et vietnamien (js/entrainement/moteur.js), écrites par l'IA.
 - Traductions des 9 phrases à relire : anglais, chinois et vietnamien des courtes phrases des rubriques (entrainement/index.html), écrites par l'IA.
 - Relecture des traductions anglais, chinois, vietnamien par des locuteurs ; traductions de « Reprendre » (en, zh, vi) à faire relire.
@@ -130,6 +133,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Entraînement B2 : compréhension écrite en ligne (4 séries, textes des 2 PDF « Comprehension_Ecrite ») ; compréhension orale en ligne (6 séries, 6 audios du propriétaire) ; production orale en ligne (6 sujets, textes des 2 PDF « Production_Orale »). Fichiers hors du site : PDF de production écrite, production orale et fiches mémo (2 séries de chaque) ; lexique, grammaire, conjugaison à retrouver ; QCM à corriger (bonne réponse toujours la 2e).
 
 ## Prochaine étape
+Étape 2, plus tard : réécouter une phrase en appuyant dessus dans la compréhension orale de l'entraînement, en B1, B2 et C1 (18 audios). Il faudra noter le début de chaque phrase. Pas commencée, à faire seulement avec l'accord écrit du propriétaire. A1 et A2 non prévus (audios de moins de 20 secondes).
 Les 3 étapes de la nouvelle apparence sont en ligne. À décider plus tard : surligner aussi la phrase dans les examens blancs de compréhension des écrits A1 et B2 (les autres examens de compréhension l'ont déjà ; le corrigé A1 n'a pas d'explications).
 Plus tard : informations légales.
 Prochain choix : examens blancs C1 et C2, les 2 rubriques C1 restantes de l'entraînement (Écouter et lire, Production écrite), et le chantier « Débattre avec l'IA ». Plus tard : enlever le prénom du dépôt public, relire les traductions.
