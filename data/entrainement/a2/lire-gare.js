@@ -12,13 +12,13 @@ window.SERIE = {
     vi: "Trước tiên, hãy nghe mà không xem lời. Sau đó, nghe và xem lời: câu bạn đang nghe được in đậm." },
   lecture: { fichier: "a2_lire_gare.mp3",
     phrases: [
-      { t: "Mesdames et messieurs, bonjour." },
-      { t: "Le train pour Lyon, prévu à quatorze heures trente, a vingt minutes de retard." },
-      { t: "Il partira à quatorze heures cinquante, de la voie numéro quatre." },
-      { t: "Attention : la voie a changé." },
-      { t: "Les voyageurs doivent aller au bout du quai, puis descendre l'escalier." },
-      { t: "Pour acheter un billet, le guichet est ouvert jusqu'à quinze heures." },
-      { t: "Vous pouvez aussi utiliser les machines près de l'entrée." },
-      { t: "Nous vous remercions de votre patience et nous vous souhaitons un bon voyage." }
+      { t: "Mesdames et messieurs, bonjour.", debut: 0 },
+      { t: "Le train pour Lyon, prévu à quatorze heures trente, a vingt minutes de retard.", debut: 2.02 },
+      { t: "Il partira à quatorze heures cinquante, de la voie numéro quatre.", debut: 6.5 },
+      { t: "Attention : la voie a changé.", debut: 10.28 },
+      { t: "Les voyageurs doivent aller au bout du quai, puis descendre l'escalier.", debut: 12.72 },
+      { t: "Pour acheter un billet, le guichet est ouvert jusqu'à quinze heures.", debut: 16.37 },
+      { t: "Vous pouvez aussi utiliser les machines près de l'entrée.", debut: 19.8 },
+      { t: "Nous vous remercions de votre patience et nous vous souhaitons un bon voyage.", debut: 22.89 }
     ] }
 };

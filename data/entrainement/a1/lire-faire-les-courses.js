@@ -13,18 +13,18 @@ window.SERIE = {
     vi: "Trước tiên, hãy nghe mà không xem lời. Sau đó, nghe và xem lời: câu bạn đang nghe được in đậm." },
   lecture: { fichier: "a1_lire_faire_les_courses.mp3",
     phrases: [
-      { t: "Samedi matin, Julie va au supermarché avec son frère." },
-      { t: "Ils ont besoin de nourriture pour la semaine." },
-      { t: "Julie prend un panier et regarde sa liste." },
-      { t: "Elle achète du lait, du pain, six pommes et un kilo de pommes de terre.", paragraphe: true },
-      { t: "Son frère choisit du poulet et du riz." },
-      { t: "Ils prennent aussi du jus d'orange pour le petit-déjeuner." },
-      { t: "À la caisse, Julie paie avec sa carte bancaire.", paragraphe: true },
-      { t: "Les courses coûtent quarante-deux euros." },
-      { t: "Son frère porte les sacs jusqu'à la voiture." },
-      { t: "Sur le chemin du retour, ils passent à la boulangerie.", paragraphe: true },
-      { t: "Julie achète deux croissants pour le dimanche matin." },
-      { t: "À la maison, ils rangent les courses dans la cuisine.", paragraphe: true },
-      { t: "Ensuite, ils préparent le déjeuner ensemble." }
+      { t: "Samedi matin, Julie va au supermarché avec son frère.", debut: 0 },
+      { t: "Ils ont besoin de nourriture pour la semaine.", debut: 3.59 },
+      { t: "Julie prend un panier et regarde sa liste.", debut: 5.91 },
+      { t: "Elle achète du lait, du pain, six pommes et un kilo de pommes de terre.", debut: 9.04, paragraphe: true },
+      { t: "Son frère choisit du poulet et du riz.", debut: 13.47 },
+      { t: "Ils prennent aussi du jus d'orange pour le petit-déjeuner.", debut: 15.99 },
+      { t: "À la caisse, Julie paie avec sa carte bancaire.", debut: 18.6, paragraphe: true },
+      { t: "Les courses coûtent quarante-deux euros.", debut: 21.6 },
+      { t: "Son frère porte les sacs jusqu'à la voiture.", debut: 23.8 },
+      { t: "Sur le chemin du retour, ils passent à la boulangerie.", debut: 26.85, paragraphe: true },
+      { t: "Julie achète deux croissants pour le dimanche matin.", debut: 29.56 },
+      { t: "À la maison, ils rangent les courses dans la cuisine.", debut: 32.88, paragraphe: true },
+      { t: "Ensuite, ils préparent le déjeuner ensemble.", debut: 35.6 }
     ] }
 };

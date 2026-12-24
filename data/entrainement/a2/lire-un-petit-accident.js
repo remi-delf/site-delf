@@ -13,17 +13,17 @@ window.SERIE = {
     vi: "Trước tiên, hãy nghe mà không xem lời. Sau đó, nghe và xem lời: câu bạn đang nghe được in đậm." },
   lecture: { fichier: "a2_lire_un_petit_accident.mp3",
     phrases: [
-      { t: "Hier matin, Lucas est parti au travail à vélo." },
-      { t: "Il faisait beau et les rues étaient encore calmes." },
-      { t: "Il roulait tranquillement quand une voiture est sortie d'un parking." },
-      { t: "Lucas a freiné rapidement, mais il est tombé sur la route." },
-      { t: "Un homme s'est approché pour l'aider.", paragraphe: true },
-      { t: "Heureusement, Lucas n'était pas gravement blessé." },
-      { t: "Il avait seulement mal au genou et son vélo était un peu cassé." },
-      { t: "L'homme lui a proposé d'appeler une ambulance, mais Lucas a préféré rentrer chez lui." },
-      { t: "Aujourd'hui, il va mieux.", paragraphe: true },
-      { t: "Il a réparé son vélo et il peut marcher normalement." },
-      { t: "Demain, il va prendre le bus pour aller travailler." },
-      { t: "Il va faire plus attention la prochaine fois." }
+      { t: "Hier matin, Lucas est parti au travail à vélo.", debut: 0 },
+      { t: "Il faisait beau et les rues étaient encore calmes.", debut: 4.14 },
+      { t: "Il roulait tranquillement quand une voiture est sortie d'un parking.", debut: 7.69 },
+      { t: "Lucas a freiné rapidement, mais il est tombé sur la route.", debut: 11.75 },
+      { t: "Un homme s'est approché pour l'aider.", debut: 15.9, paragraphe: true },
+      { t: "Heureusement, Lucas n'était pas gravement blessé.", debut: 18.15 },
+      { t: "Il avait seulement mal au genou et son vélo était un peu cassé.", debut: 21.46 },
+      { t: "L'homme lui a proposé d'appeler une ambulance, mais Lucas a préféré rentrer chez lui.", debut: 25.33 },
+      { t: "Aujourd'hui, il va mieux.", debut: 30.33, paragraphe: true },
+      { t: "Il a réparé son vélo et il peut marcher normalement.", debut: 32.61 },
+      { t: "Demain, il va prendre le bus pour aller travailler.", debut: 36.13 },
+      { t: "Il va faire plus attention la prochaine fois.", debut: 39.39 }
     ] }
 };

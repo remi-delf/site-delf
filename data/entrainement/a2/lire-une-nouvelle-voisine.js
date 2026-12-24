@@ -13,14 +13,14 @@ window.SERIE = {
     vi: "Trước tiên, hãy nghe mà không xem lời. Sau đó, nghe và xem lời: câu bạn đang nghe được in đậm." },
   lecture: { fichier: "a2_lire_une_nouvelle_voisine.mp3",
     phrases: [
-      { t: "Depuis deux semaines, une nouvelle famille habite dans l'appartement à côté de chez Emma." },
-      { t: "Ils sont arrivés un samedi matin avec plusieurs cartons et des meubles." },
-      { t: "Emma les a vus dans l'escalier, mais elle ne leur a pas parlé." },
-      { t: "Quelques jours plus tard, elle a rencontré leur fille devant l'immeuble.", paragraphe: true },
-      { t: "La jeune fille s'appelle Inès et elle a le même âge qu'Emma." },
-      { t: "Elles ont commencé à discuter et elles ont découvert qu'elles aiment toutes les deux la musique et le cinéma." },
-      { t: "Hier, Inès est venue prendre un goûter chez Emma.", paragraphe: true },
-      { t: "Elles ont beaucoup parlé et ont décidé de se revoir samedi prochain." },
-      { t: "Elles vont peut-être aller au cinéma ensemble." }
+      { t: "Depuis deux semaines, une nouvelle famille habite dans l'appartement à côté de chez Emma.", debut: 0 },
+      { t: "Ils sont arrivés un samedi matin avec plusieurs cartons et des meubles.", debut: 3.93 },
+      { t: "Emma les a vus dans l'escalier, mais elle ne leur a pas parlé.", debut: 7.89 },
+      { t: "Quelques jours plus tard, elle a rencontré leur fille devant l'immeuble.", debut: 11.21, paragraphe: true },
+      { t: "La jeune fille s'appelle Inès et elle a le même âge qu'Emma.", debut: 14.76 },
+      { t: "Elles ont commencé à discuter et elles ont découvert qu'elles aiment toutes les deux la musique et le cinéma.", debut: 18.13 },
+      { t: "Hier, Inès est venue prendre un goûter chez Emma.", debut: 23.15, paragraphe: true },
+      { t: "Elles ont beaucoup parlé et ont décidé de se revoir samedi prochain.", debut: 26.11 },
+      { t: "Elles vont peut-être aller au cinéma ensemble.", debut: 29.55 }
     ] }
 };

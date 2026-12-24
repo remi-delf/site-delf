@@ -13,19 +13,19 @@ window.SERIE = {
     vi: "Trước tiên, hãy nghe mà không xem lời. Sau đó, nghe và xem lời: câu bạn đang nghe được in đậm." },
   lecture: { fichier: "a1_lire_preparer_le_diner.mp3",
     phrases: [
-      { t: "Ce soir, Paul prépare le dîner pour sa famille." },
-      { t: "Il est dix-huit heures." },
-      { t: "Il ouvre le réfrigérateur et regarde les aliments." },
-      { t: "Il y a des tomates, des œufs, du fromage et du pain." },
-      { t: "Paul décide de faire une omelette avec des tomates.", paragraphe: true },
-      { t: "Il lave les légumes et coupe les tomates." },
-      { t: "Ensuite, il prépare les œufs dans un grand bol." },
-      { t: "Il ajoute un peu de sel et de fromage." },
-      { t: "Sa femme arrive dans la cuisine.", paragraphe: true },
-      { t: "Elle prépare une salade verte." },
-      { t: "Leur fils met les assiettes sur la table et apporte les verres." },
-      { t: "À dix-neuf heures, toute la famille mange ensemble.", paragraphe: true },
-      { t: "Tout le monde aime le repas." },
-      { t: "Après le dîner, Paul et son fils font la vaisselle." }
+      { t: "Ce soir, Paul prépare le dîner pour sa famille.", debut: 0 },
+      { t: "Il est dix-huit heures.", debut: 3.2 },
+      { t: "Il ouvre le réfrigérateur et regarde les aliments.", debut: 4.75 },
+      { t: "Il y a des tomates, des œufs, du fromage et du pain.", debut: 7.95 },
+      { t: "Paul décide de faire une omelette avec des tomates.", debut: 12.49, paragraphe: true },
+      { t: "Il lave les légumes et coupe les tomates.", debut: 15.26 },
+      { t: "Ensuite, il prépare les œufs dans un grand bol.", debut: 17.76 },
+      { t: "Il ajoute un peu de sel et de fromage.", debut: 20.66 },
+      { t: "Sa femme arrive dans la cuisine.", debut: 23.82, paragraphe: true },
+      { t: "Elle prépare une salade verte.", debut: 25.82 },
+      { t: "Leur fils met les assiettes sur la table et apporte les verres.", debut: 28.14 },
+      { t: "À dix-neuf heures, toute la famille mange ensemble.", debut: 31.73, paragraphe: true },
+      { t: "Tout le monde aime le repas.", debut: 34.6 },
+      { t: "Après le dîner, Paul et son fils font la vaisselle.", debut: 36.8 }
     ] }
 };

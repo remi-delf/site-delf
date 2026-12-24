@@ -13,17 +13,17 @@ window.SERIE = {
     vi: "Trước tiên, hãy nghe mà không xem lời. Sau đó, nghe và xem lời: câu bạn đang nghe được in đậm." },
   lecture: { fichier: "a2_lire_un_magasin_de_meubles.mp3",
     phrases: [
-      { t: "Depuis quelques mois, Thomas prépare un petit projet avec sa sœur." },
-      { t: "Ils veulent ouvrir un magasin de meubles d'occasion dans leur quartier." },
-      { t: "Thomas a trouvé un local grâce à un propriétaire qui habite près de chez lui." },
-      { t: "Avant, il travaillait dans une entreprise de nettoyage, mais il voulait changer de travail et gagner un peu plus d'argent." },
-      { t: "Chaque matin, il doit se lever tôt pour aller chercher des meubles chez les habitants.", paragraphe: true },
-      { t: "Ensuite, il les transporte au magasin, les nettoie et les prépare pour la vente." },
-      { t: "Sa sœur s'occupe des clients et de l'argent." },
-      { t: "Au début, Thomas avait peur de ne pas réussir, car il n'avait jamais travaillé dans le commerce." },
-      { t: "La semaine dernière, ils ont vendu leur première table et quatre chaises.", paragraphe: true },
-      { t: "Thomas était très content de cette réussite." },
-      { t: "Pour lui, cette activité est une expérience intéressante." },
-      { t: "Il espère développer leur magasin et proposer de nouveaux meubles dans les prochains mois." }
+      { t: "Depuis quelques mois, Thomas prépare un petit projet avec sa sœur.", debut: 0 },
+      { t: "Ils veulent ouvrir un magasin de meubles d'occasion dans leur quartier.", debut: 3.75 },
+      { t: "Thomas a trouvé un local grâce à un propriétaire qui habite près de chez lui.", debut: 7.57 },
+      { t: "Avant, il travaillait dans une entreprise de nettoyage, mais il voulait changer de travail et gagner un peu plus d'argent.", debut: 11.62 },
+      { t: "Chaque matin, il doit se lever tôt pour aller chercher des meubles chez les habitants.", debut: 17.44, paragraphe: true },
+      { t: "Ensuite, il les transporte au magasin, les nettoie et les prépare pour la vente.", debut: 21.45 },
+      { t: "Sa sœur s'occupe des clients et de l'argent.", debut: 26.11 },
+      { t: "Au début, Thomas avait peur de ne pas réussir, car il n'avait jamais travaillé dans le commerce.", debut: 28.76 },
+      { t: "La semaine dernière, ils ont vendu leur première table et quatre chaises.", debut: 33.45, paragraphe: true },
+      { t: "Thomas était très content de cette réussite.", debut: 37.33 },
+      { t: "Pour lui, cette activité est une expérience intéressante.", debut: 39.98 },
+      { t: "Il espère développer leur magasin et proposer de nouveaux meubles dans les prochains mois.", debut: 42.98 }
     ] }
 };

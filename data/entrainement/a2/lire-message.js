@@ -12,14 +12,14 @@ window.SERIE = {
     vi: "Trước tiên, hãy nghe mà không xem lời. Sau đó, nghe và xem lời: câu bạn đang nghe được in đậm." },
   lecture: { fichier: "a2_lire_message.mp3",
     phrases: [
-      { t: "Salut Karim, c'est Paul." },
-      { t: "Samedi, je vais au marché le matin, vers neuf heures." },
-      { t: "Ensuite, je prépare un repas pour des amis." },
-      { t: "Tu veux venir ?" },
-      { t: "Nous mangeons à midi et demi, chez moi, rue des Lilas, au numéro douze." },
-      { t: "Tu peux apporter un dessert, si tu veux." },
-      { t: "Sophie vient aussi, mais elle arrive plus tard, vers deux heures, après son cours de danse." },
-      { t: "Rappelle-moi avant jeudi pour me dire si tu viens." },
-      { t: "Merci et à samedi !" }
+      { t: "Salut Karim, c'est Paul.", debut: 0 },
+      { t: "Samedi, je vais au marché le matin, vers neuf heures.", debut: 1.99 },
+      { t: "Ensuite, je prépare un repas pour des amis.", debut: 4.71 },
+      { t: "Tu veux venir ?", debut: 7.04 },
+      { t: "Nous mangeons à midi et demi, chez moi, rue des Lilas, au numéro douze.", debut: 8.22 },
+      { t: "Tu peux apporter un dessert, si tu veux.", debut: 12.2 },
+      { t: "Sophie vient aussi, mais elle arrive plus tard, vers deux heures, après son cours de danse.", debut: 14.74 },
+      { t: "Rappelle-moi avant jeudi pour me dire si tu viens.", debut: 19.38 },
+      { t: "Merci et à samedi !", debut: 21.8 }
     ] }
 };

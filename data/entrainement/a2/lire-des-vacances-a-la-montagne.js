@@ -13,15 +13,15 @@ window.SERIE = {
     vi: "Trước tiên, hãy nghe mà không xem lời. Sau đó, nghe và xem lời: câu bạn đang nghe được in đậm." },
   lecture: { fichier: "a2_lire_des_vacances_a_la_montagne.mp3",
     phrases: [
-      { t: "L'été prochain, Julie va partir une semaine à la montagne avec ses cousins." },
-      { t: "Ils ont déjà réservé un petit appartement dans un village." },
-      { t: "Ce sera la première fois que Julie passera des vacances à la montagne." },
-      { t: "L'année dernière, elle est allée à la mer avec ses parents.", paragraphe: true },
-      { t: "Elle a beaucoup aimé les promenades et les longues journées à la plage." },
-      { t: "Mais cette année, elle veut découvrir une autre région." },
-      { t: "Pendant les vacances, ils vont faire des randonnées, visiter des petits villages et prendre des photos.", paragraphe: true },
-      { t: "Son cousin connaît déjà la région et il a préparé plusieurs idées de sorties." },
-      { t: "Julie espère qu'il fera beau." },
-      { t: "Elle aimerait aussi goûter les plats du village." }
+      { t: "L'été prochain, Julie va partir une semaine à la montagne avec ses cousins.", debut: 0 },
+      { t: "Ils ont déjà réservé un petit appartement dans un village.", debut: 4.19 },
+      { t: "Ce sera la première fois que Julie passera des vacances à la montagne.", debut: 7.61 },
+      { t: "L'année dernière, elle est allée à la mer avec ses parents.", debut: 11.92, paragraphe: true },
+      { t: "Elle a beaucoup aimé les promenades et les longues journées à la plage.", debut: 14.8 },
+      { t: "Mais cette année, elle veut découvrir une autre région.", debut: 18.42 },
+      { t: "Pendant les vacances, ils vont faire des randonnées, visiter des petits villages et prendre des photos.", debut: 22.33, paragraphe: true },
+      { t: "Son cousin connaît déjà la région et il a préparé plusieurs idées de sorties.", debut: 28.08 },
+      { t: "Julie espère qu'il fera beau.", debut: 32.54 },
+      { t: "Elle aimerait aussi goûter les plats du village.", debut: 34.23 }
     ] }
 };

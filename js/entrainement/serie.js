@@ -335,17 +335,18 @@
   function lecture(S) {
     var L = S.lecture, ph = L.phrases;
     app.innerHTML = entete(S) +
+      // La barre de lecture reste en haut de l'écran quand la page défile.
+      '<div class="barre-lecture" id="barre-lecture"><audio class="lecteur-audio" id="lecteur" controls preload="metadata" src="../audio/entrainement/' + esc(L.fichier) + '"></audio></div>' +
       '<div class="carte lecture-entr">' +
-      '<audio class="lecteur-audio" id="lecteur" controls preload="metadata" src="../audio/entrainement/' + esc(L.fichier) + '"></audio>' +
       '<p class="ko" id="audio-erreur" hidden>' + E.bilingue("audioBientot") + "</p>" +
       '<div class="modes-lecture" role="group">' +
       '<button type="button" class="secondaire" id="mode-sans" aria-pressed="true">' + E.bilingue("sansTexte") + "</button>" +
       '<button type="button" class="secondaire" id="mode-avec" aria-pressed="false">' + E.bilingue("avecTexte") + "</button>" +
       '<button type="button" class="secondaire" id="ralentir" aria-pressed="false">' + E.bilingue("ralentir") + "</button></div></div>" +
       '<p class="aide" id="texte-cache">' + E.bilingue("texteCache") + "</p>" +
-      '<div class="texte-lecture" id="texte-lecture" hidden><p>' +
+      '<div class="texte-lecture" id="texte-lecture" hidden><p class="aide" id="aide-phrases">' + E.bilingue("reecouterPhrase") + "</p><p>" +
       // « paragraphe: true » : la phrase commence un nouveau paragraphe.
-      ph.map(function (p, i) { return (p.paragraphe && i > 0 ? "</p><p>" : "") + '<span class="phrase" data-i="' + i + '">' + esc(p.t) + "</span> "; }).join("") + "</p></div>" +
+      ph.map(function (p, i) { return (p.paragraphe && i > 0 ? "</p><p>" : "") + '<span class="phrase" role="button" tabindex="0" data-i="' + i + '">' + esc(p.t) + "</span> "; }).join("") + "</p></div>" +
       '<p class="actions">' + boutonRetour(S) + "</p>";
     brancherTraduction();
 
@@ -353,7 +354,7 @@
     var spans = zone.querySelectorAll(".phrase"), courante = -1, avecTexte = false;
     var moinsAnimations = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-    // Début de chaque phrase, en secondes.
+    // Début de chaque phrase, en secondes : le repère « debut » de l'exercice, sinon un calcul selon la longueur.
     function debuts() {
       var total = 0, cumul = 0, d = audio.duration;
       ph.forEach(function (p) { total += p.t.length; });
@@ -366,7 +367,7 @@
     function suivre() {
       if (!avecTexte) return;
       var t = audio.currentTime, deb = debuts(), k = 0;
-      for (var i = 0; i < deb.length; i++) if (t >= deb[i]) k = i;
+      for (var i = 0; i < deb.length; i++) if (t + 0.05 >= deb[i]) k = i; // 0,05 s : petite marge après un saut
       if (audio.ended) k = deb.length - 1;
       if (k === courante) return;
       if (courante >= 0) spans[courante].classList.remove("en-cours");
@@ -374,7 +375,7 @@
       spans[k].classList.add("en-cours");
       // Défiler seulement si la phrase sort de l'écran.
       var r = spans[k].getBoundingClientRect();
-      if (r.top < 0 || r.bottom > window.innerHeight) spans[k].scrollIntoView({ block: "center", behavior: moinsAnimations ? "auto" : "smooth" });
+      if (r.top < document.getElementById("barre-lecture").offsetHeight || r.bottom > window.innerHeight) spans[k].scrollIntoView({ block: "center", behavior: moinsAnimations ? "auto" : "smooth" });
     }
     function mode(avec) {
       avecTexte = avec;
@@ -385,6 +386,21 @@
       if (courante >= 0) { spans[courante].classList.remove("en-cours"); courante = -1; }
       if (avec) suivre();
     }
+    // Un appui sur une phrase : l'audio repart du début de cette phrase.
+    function reecouter(i) {
+      function aller() { audio.currentTime = debuts()[i]; suivre(); }
+      if (audio.readyState > 0) aller(); else audio.addEventListener("loadedmetadata", aller, { once: true });
+      if (audio.paused) { var p = audio.play(); if (p && p.catch) p.catch(function () {}); }
+    }
+    spans.forEach(function (s, i) {
+      s.addEventListener("click", function () {
+        if (String(window.getSelection())) return; // l'élève sélectionne du texte
+        reecouter(i);
+      });
+      s.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); reecouter(i); }
+      });
+    });
     document.getElementById("mode-sans").addEventListener("click", function () { mode(false); });
     document.getElementById("mode-avec").addEventListener("click", function () {
       mode(true);
@@ -402,6 +418,7 @@
     audio.addEventListener("error", function () {
       // Fichier introuvable : on prévient et on montre le texte.
       document.getElementById("audio-erreur").hidden = false;
+      document.getElementById("aide-phrases").hidden = true;
       mode(true);
     });
   }
