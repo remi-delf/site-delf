@@ -117,8 +117,6 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Faire relire par un professeur de français les 6 sujets de production orale C1 (entraînement, data/entrainement/c1/parler-01.js à 06.js) et la consigne reprise du B2 (traduction par l'IA). Points à trancher : à l'examen, l'exposé C1 part d'un dossier de plusieurs documents, alors qu'ici chaque sujet n'a qu'un document d'environ 150 mots (simplification d'entraînement, à valider) ; les durées du conseil (10 minutes d'exposé, 1 heure de préparation) et les 2 nouveaux points d'auto-évaluation. À noter : 3 corrections faites par le propriétaire avant la mise en ligne (sujet 3 « toutes les régions ont les mêmes besoins », sujet 4 « versé à chaque personne », sujet 6 « distinguer l'accès aux plateformes de la manière dont elles sont utilisées »).
 - Nouveau chantier, à analyser avant tout code : bouton « Débattre avec l'IA » dans l'entraînement de production orale. Aujourd'hui, l'entraînement n'a aucun prompt, alors que les examens blancs A1 à B2 en ont un. Idée : réutiliser le mécanisme du prompt examinateur, avec le sujet choisi, d'abord pour le B2, puis pour le C1.
 - Relire la traduction anglaise des 2 textes A2 « Un nouveau travail à la boulangerie » et « Un magasin de meubles » (non affichée sur le site, gardée par le propriétaire).
-- Écouter et lire : ajouter des repères de temps si le texte est décalé
-  (à confirmer après test à l'oreille).
 - Compréhension des écrits A1 (examens) : le corrigé n'a pas d'explications
   (à ajouter si les explications sont fournies).
 - Explications A2 (examens, compréhension des écrits) : 3 citations résumées, pas exactes
@@ -134,6 +132,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 
 ## Prochaine étape
 Étape 2, plus tard : réécouter une phrase en appuyant dessus dans la compréhension orale de l'entraînement, en B1, B2 et C1 (18 audios). Il faudra noter le début de chaque phrase. Pas commencée, à faire seulement avec l'accord écrit du propriétaire. A1 et A2 non prévus (audios de moins de 20 secondes).
+À corriger avec l'étape 2 : petit défaut rare dans « Écouter et lire ». Si on appuie sur une phrase puis qu'on déplace le curseur tout de suite, pendant que la page défile encore, la nouvelle phrase est bien surlignée mais peut être coupée en bas de l'écran. L'audio et le surlignage restent justes. Cause : dans js/entrainement/serie.js (fonction suivre), la position de la phrase est mesurée avant la fin du défilement précédent.
 Les 3 étapes de la nouvelle apparence sont en ligne. À décider plus tard : surligner aussi la phrase dans les examens blancs de compréhension des écrits A1 et B2 (les autres examens de compréhension l'ont déjà ; le corrigé A1 n'a pas d'explications).
 Plus tard : informations légales.
 Prochain choix : examens blancs C1 et C2, les 2 rubriques C1 restantes de l'entraînement (Écouter et lire, Production écrite), et le chantier « Débattre avec l'IA ». Plus tard : enlever le prénom du dépôt public, relire les traductions.
