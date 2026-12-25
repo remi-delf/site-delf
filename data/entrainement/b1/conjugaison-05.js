@@ -16,7 +16,7 @@ window.SERIE = {
       e: "« Préparons » : au présent, le verbe pronominal « se préparer » se conjugue « nous nous préparons »." },
     { type: "qcm", question: "Tu ______ (pouvoir) m'aider après le cours ?", choix: ["peut", "pouvons", "peux"], r: 2,
       e: "« Peux » : au présent, le verbe « pouvoir » prend cette forme avec « tu »." },
-    { type: "qcm", question: "Les enfants, ______ (se dépêcher) : le bus arrive !", choix: ["Dépêche-toi", "Dépêchez-vous", "Nous dépêchons"], r: 1,
+    { type: "qcm", question: "Les enfants, ______ (se dépêcher) : le bus arrive !", choix: ["dépêche-toi", "dépêchez-vous", "nous dépêchons"], r: 1,
       e: "« Dépêchez-vous » : à l'impératif, le verbe pronominal « se dépêcher » se place avec le pronom après le verbe pour donner un ordre à plusieurs personnes." }
   ]
 };

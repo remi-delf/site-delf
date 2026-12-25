@@ -49,11 +49,11 @@ window.SERIE = {
   },
   {
    "type": "qcm",
-   "question": "Qu'est-ce qu'elle a apporté pour la réparer ?",
+   "question": "Qu'a-t-elle apporté à réparer ?",
    "choix": [
     "Une vieille lampe.",
     "Un petit meuble.",
-    "Un appareil électrique."
+    "Un vélo ancien."
    ],
    "r": 0,
    "e": "« J'y suis allée avec une vieille lampe qui ne fonctionnait plus. »"

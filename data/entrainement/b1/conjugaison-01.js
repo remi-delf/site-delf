@@ -8,8 +8,8 @@ window.SERIE = {
   items: [
     { type: "qcm", question: "Hier, les invitées ______ (arriver) à l'heure pour le dîner.", choix: ["seront arrivées", "arriveraient", "sont arrivées"], r: 2,
       e: "« Sont arrivées » : le verbe « arriver » se conjugue avec « être » au passé composé, et le participe passé s'accorde avec le sujet féminin pluriel." },
-    { type: "qcm", question: "J'______ (recevoir) une réponse positive hier matin.", choix: ["ai reçu", "recevrai", "reçois"], r: 0,
-      e: "« Ai reçu » : on utilise l'auxiliaire « avoir » au passé composé pour parler d'une action terminée dans le passé." },
+    { type: "qcm", question: "Hier matin, on ______ (recevoir) une réponse positive.", choix: ["a reçu", "recevra", "reçoit"], r: 0,
+      e: "« A reçu » : on utilise l'auxiliaire « avoir » au passé composé pour parler d'une action terminée dans le passé." },
     { type: "qcm", question: "Les chansons que nous ______ (entendre) hier étaient magnifiques.", choix: ["avons entendues", "avons entendu", "aurons entendues"], r: 0,
       e: "« Avons entendues » : avec l'auxiliaire « avoir », le participe passé s'accorde avec le complément direct placé avant le verbe, ici « les chansons »." },
     { type: "qcm", question: "Samedi dernier, nous ______ (voir) un spectacle très amusant.", choix: ["aurons vu", "avons vu", "verrons"], r: 1,

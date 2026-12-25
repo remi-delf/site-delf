@@ -9,8 +9,8 @@ window.SERIE = {
     zh: "找出正确的日常用词。",
     vi: "Tìm từ đúng trong cuộc sống hằng ngày." },
   items: [
-    { type: "qcm", question: "Je mange une ______ au petit déjeuner.", choix: ["pomme", "soupe", "viande"], r: 0,
-      e: "Une pomme est un fruit que l’on peut manger au petit déjeuner." },
+    { type: "qcm", question: "Je mange une ______ : c’est un fruit.", choix: ["pomme", "soupe", "viande"], r: 0,
+      e: "Une pomme est un fruit." },
     { type: "qcm", question: "Avec mon repas, je bois ______.", choix: ["du pain", "de l’eau", "du riz"], r: 1,
       e: "L’eau est une boisson." },
     { type: "qcm", question: "Le matin, je mange du ______.", choix: ["café", "lait", "pain"], r: 2,
