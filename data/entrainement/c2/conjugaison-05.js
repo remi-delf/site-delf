@@ -1,4 +1,4 @@
-// Série 5 de conjugaison C2. Contenu fourni par le propriétaire (fichier C2_conjugaison_FINAL_v1_2.txt).
+// Série 5 de conjugaison C2. Contenu fourni par le propriétaire (fichier C2_conjugaison_FINAL_v1_3.txt).
 // Généré par script : questions, choix et explications recopiés tels quels. Le verbe entre parenthèses reste en fin de phrase, comme au C1.
 // Les débuts « Réponse : X — » du fichier ne sont pas recopiés.
 // Texte écrit par l'IA : à faire relire par un professeur de français.
@@ -10,7 +10,7 @@ window.SERIE = {
   items: [
     { type: "qcm", question: "À supposer que tu ______ raison, il faudrait tout recommencer. (avoir)", choix: ["aurais", "avais", "aies"], r: 2,
       e: "« À supposer que » demande le subjonctif." },
-    { type: "qcm", question: "Sans ton aide, je ______ mon train ce matin-là. (manquer)", choix: ["aurais manqué", "aurai manqué", "avais manqué"], r: 0,
+    { type: "qcm", question: "Sans ton aide, j'______ mon train ce matin-là. (manquer)", choix: ["aurais manqué", "aurai manqué", "avais manqué"], r: 0,
       e: "La conséquence non réalisée dans le passé se met au conditionnel passé." },
     { type: "qcm", question: "Quand bien même vous ______ des excuses, elle ne reviendrait pas sur sa décision. (présenter)", choix: ["présentiez", "présenteriez", "présenterez"], r: 1,
       e: "« Quand bien même » se construit avec le conditionnel." },

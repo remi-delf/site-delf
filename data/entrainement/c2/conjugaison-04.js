@@ -1,4 +1,4 @@
-// Série 4 de conjugaison C2. Contenu fourni par le propriétaire (fichier C2_conjugaison_FINAL_v1_1.txt).
+// Série 4 de conjugaison C2. Contenu fourni par le propriétaire (fichier C2_conjugaison_FINAL_v1_3.txt).
 // Généré par script : questions, choix et explications recopiés tels quels. Le verbe entre parenthèses reste en fin de phrase, comme au C1.
 // Les débuts « Réponse : X — » du fichier ne sont pas recopiés.
 // Texte écrit par l'IA : à faire relire par un professeur de français.
