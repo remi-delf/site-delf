@@ -196,8 +196,10 @@
   // ---------- Document de lecture, ou audio ----------
   function documentHtml(S) {
     if (S.document) {
-      return '<div class="document-entr">' + (S.document.titre ? "<h3>" + esc(S.document.titre) + "</h3>" : "") +
-        S.document.texte.split("\n").map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + "</div>";
+      // sousTitres (facultatif) : lignes du texte à montrer en gras ; le titre est alors au milieu. Sans ce champ, rien ne change.
+      var sous = S.document.sousTitres;
+      return '<div class="document-entr' + (sous ? " avec-sous-titres" : "") + '">' + (S.document.titre ? "<h3>" + esc(S.document.titre) + "</h3>" : "") +
+        S.document.texte.split("\n").map(function (p) { return (sous && sous.indexOf(p) >= 0 ? '<p class="sous-titre">' : "<p>") + esc(p) + "</p>"; }).join("") + "</div>";
     }
     if (S.audio && S.audio.fichier) {
       // Vrai fichier audio : lecteur du navigateur (lecture, pause, réécoute libre).
