@@ -1,0 +1,46 @@
+// Production orale C2, sujet 5. Textes du propriétaire (fichier « C2_production_orale_FINAL_v1.txt »), recopiés par script, sans aucun changement
+// (les numéros des phrases utiles et des points ne sont pas recopiés). Écrits par l'IA : à faire relire par un professeur de français.
+// Dans le document, chaque \n est un nouveau paragraphe. En français seulement. Pas de modèle de réponse. Aucun score.
+// Rubrique et consigne reprises telles quelles du C1 (traduction par l'IA, à relire).
+window.SERIE = {
+  rubrique: { fr: "Production orale", en: "Speaking", zh: "口语表达", vi: "Nói" },
+  titre: "Peut-on tout transformer en espace de travail ?",
+  consigne: { fr: "Entraînez-vous à voix haute. Lisez la situation, regardez les phrases utiles, puis parlez sans lire vos notes. Le minuteur indique la durée conseillée.", en: "Practise out loud. Read the situation, look at the useful phrases, then speak without reading your notes. The timer shows the recommended time.", zh: "请大声练习。阅读情景，看看常用句子，然后不看笔记进行口头表达。计时器会显示建议的时长。", vi: "Hãy luyện nói thành tiếng. Đọc tình huống, xem các câu hữu ích, rồi nói mà không đọc ghi chú. Đồng hồ cho biết thời gian nên nói." },
+  parole: {
+    situation: "Les entreprises devraient-elles pouvoir généraliser le travail à distance dès lors que les tâches peuvent être réalisées hors des locaux professionnels ?",
+    document: "Le travail à distance a longtemps été considéré comme une organisation particulière, réservée à certaines professions ou à des circonstances exceptionnelles. Il est désormais devenu une possibilité concrète pour de nombreux salariés. Ses avantages semblent évidents : réduction des déplacements, meilleure maîtrise de l'emploi du temps, diminution de certaines contraintes matérielles et accès à des emplois sans obligation de résider à proximité immédiate du lieu de travail. Pour ceux qui disposent d'un environnement adapté, cette organisation peut représenter une amélioration considérable de la qualité de vie.\nMais la possibilité de travailler ailleurs ne signifie pas que tout espace puisse devenir un lieu de travail satisfaisant. Le domicile n'est pas nécessairement conçu pour accueillir une activité professionnelle prolongée. Une personne qui partage un logement, s'occupe d'un proche ou ne dispose pas d'une pièce isolée ne bénéficie pas des mêmes conditions qu'un salarié disposant d'un bureau personnel. Présenter le travail à distance comme une liberté universelle revient parfois à transformer des inégalités matérielles en responsabilités individuelles.\nLa question de la coopération mérite également d'être examinée. Les échanges informels, les conversations imprévues et l'observation du travail des autres jouent un rôle important dans la transmission des compétences. Ils ne sont pas toujours indispensables, mais ils permettent souvent de résoudre des difficultés avant qu'elles ne deviennent des problèmes. Une organisation entièrement distante risque de rendre ces interactions plus rares et plus intentionnelles, ce qui peut favoriser les personnes déjà autonomes tout en fragilisant celles qui ont besoin d'un accompagnement régulier.\nIl serait cependant injuste de défendre le bureau comme s'il constituait naturellement un espace de collaboration harmonieuse. Les déplacements peuvent être épuisants, les interruptions permanentes empêchent parfois de se concentrer et certaines réunions pourraient parfaitement être évitées. La présence physique ne garantit ni la qualité des échanges ni la cohésion d'une équipe. Elle peut même devenir une habitude coûteuse lorsqu'elle est exigée sans justification liée au travail effectué.\nLe véritable enjeu est donc moins de choisir entre le domicile et le bureau que de déterminer les conditions dans lesquelles chaque mode d'organisation est pertinent. Certaines tâches exigent une concentration individuelle, d'autres bénéficient d'une confrontation directe des idées. Les périodes d'intégration, les projets collectifs ou les situations de tension peuvent également nécessiter des rencontres en personne. À l'inverse, imposer un déplacement pour réaliser seul une activité qui ne requiert aucune présence particulière relève parfois davantage du rituel que de la nécessité.\nLes entreprises devraient ainsi éviter de faire du travail à distance une récompense accordée aux salariés jugés dignes de confiance, tout comme elles devraient renoncer à considérer la présence comme une preuve automatique d'engagement. Une organisation équilibrée suppose de discuter des besoins réels, de prendre en compte les contraintes domestiques et de préserver des moments de coopération.\nLa liberté d'organisation ne consiste pas à travailler partout et tout le temps. Elle consiste à disposer de conditions adaptées à la nature du travail, sans que le lieu devienne un instrument de contrôle ou un privilège arbitrairement distribué.",
+    problematique: "Comment organiser le travail à distance sans affaiblir la coopération professionnelle ni accentuer les inégalités entre salariés ?",
+    pistes: [
+      "Arguments POUR : Le travail à distance peut améliorer les conditions de vie et permettre une organisation plus adaptée aux besoins individuels. Il réduit les déplacements inutiles et offre davantage de souplesse aux salariés dont les tâches nécessitent surtout de la concentration. Par exemple, un employé chargé de rédiger des documents techniques pourrait accomplir une partie importante de son travail à domicile, dans un environnement calme, puis retrouver ses collègues lors de réunions consacrées aux décisions collectives. Cette organisation permettrait de réserver les déplacements aux moments où la présence physique apporte une réelle valeur ajoutée. Elle pourrait également faciliter l'accès à l'emploi pour des personnes vivant loin des principaux bassins professionnels.",
+      "Arguments CONTRE / Nuances : Une généralisation excessive du travail à distance risque de fragiliser les relations professionnelles et de rendre moins visibles les besoins des salariés. Les nouveaux employés peuvent avoir davantage de difficultés à comprendre les habitudes d'une équipe ou à solliciter spontanément de l'aide. Par exemple, une personne récemment recrutée qui travaille presque exclusivement depuis son domicile pourrait hésiter à interrompre un collègue pour poser une question qu'elle aurait formulée naturellement dans un bureau partagé. Il faut donc préserver des moments de présence collective, sans pour autant imposer des déplacements systématiques. Les modalités de travail devraient dépendre des tâches, de l'expérience et des conditions concrètes de chacun."
+    ],
+    phrases: [
+      "Le document met en évidence les ambivalences d'une organisation du travail présentée comme plus libre.",
+      "L'auteur ne défend ni le retour systématique au bureau ni la généralisation du travail à distance.",
+      "Il invite à dépasser une opposition trop simpliste entre présence physique et autonomie.",
+      "Il me semble nécessaire de distinguer la possibilité technique de travailler à distance de sa pertinence réelle.",
+      "Cette organisation peut constituer un progrès, à condition que les conditions matérielles soient réunies.",
+      "Il convient également de prendre en compte les effets moins visibles sur la coopération.",
+      "Le premier avantage réside dans une meilleure adaptation de certaines tâches aux contraintes individuelles.",
+      "On peut notamment évoquer le cas d'un salarié qui doit réaliser un travail exigeant une forte concentration.",
+      "Toutefois, l'autonomie ne se construit pas toujours dans l'isolement.",
+      "La présence physique peut jouer un rôle important dans la transmission informelle des compétences.",
+      "On pourrait soutenir que le bureau reste indispensable à la cohésion d'une équipe.",
+      "Cette affirmation mérite d'être nuancée, car la présence ne garantit pas à elle seule la qualité des relations.",
+      "Une organisation pertinente devrait tenir compte de la nature des missions plutôt que d'appliquer une règle uniforme.",
+      "L'enjeu consiste à concilier souplesse individuelle, efficacité collective et égalité de traitement.",
+      "En définitive, le lieu de travail devrait être choisi en fonction de ce qu'il permet réellement d'accomplir."
+    ],
+    conseil: "Préparez-vous environ 1 heure. Présentez le document (5 à 10 minutes), puis défendez votre point de vue (environ 10 minutes). Ensuite, si possible, débattez avec un partenaire (environ 10 minutes).",
+    duree: 1200,
+    points: [
+      "J'ai présenté fidèlement les avantages et les limites du travail à distance exposés dans le document.",
+      "J'ai formulé une problématique distincte de la question initiale et centrée sur les conditions d'organisation.",
+      "J'ai annoncé un plan équilibré qui prend en compte les intérêts individuels et collectifs.",
+      "J'ai développé mes arguments en m'appuyant sur des exemples concrets et suffisamment détaillés.",
+      "J'ai nuancé mon propos en tenant compte des différences de situation entre les salariés.",
+      "J'ai répondu à une objection sans caricaturer la position adverse.",
+      "J'ai conclu en proposant une position cohérente sur les modalités d'organisation du travail."
+    ]
+  }
+};

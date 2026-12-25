@@ -429,10 +429,10 @@
 
   // ---------- Débattre avec l'IA (production orale) ----------
   // Affiché seulement si le niveau a un prompt : data/entrainement/<niveau>/prompt_debat.js,
-  // chargé par entrainement/serie.html (B2 = window.PROMPT_DEBAT_ENTR_B2, C1 = window.PROMPT_DEBAT_ENTR_C1). Sinon, rien ne change sur la page.
+  // chargé par entrainement/serie.html (B2 = window.PROMPT_DEBAT_ENTR_B2, C1 = window.PROMPT_DEBAT_ENTR_C1, C2 = window.PROMPT_DEBAT_ENTR_C2). Sinon, rien ne change sur la page.
   // On copie une consigne, comme pour la production écrite. Aucun score, rien n'est enregistré.
   // Nombre d'objections annoncé sur la page : le même que dans le prompt du niveau.
-  var OBJECTIONS_DEBAT = { b2: 8, c1: 12 };
+  var OBJECTIONS_DEBAT = { b2: 8, c1: 12, c2: 8 };
   function promptDebat() {
     var t = window["PROMPT_DEBAT_ENTR_" + niveau.toUpperCase()];
     return typeof t === "string" ? t : "";
@@ -486,13 +486,13 @@
 
   // ---------- Production orale ----------
   // Champs facultatifs (B2), affichés seulement s'ils existent, en français seulement :
-  // document (texte déclencheur), problematique, pistes (liste, dans un bloc fermé), conseil (phrase au-dessus du minuteur).
+  // document (texte déclencheur ; chaque \n est un nouveau paragraphe), problematique, pistes (liste, dans un bloc fermé), conseil (phrase au-dessus du minuteur).
   // Le modèle de réponse (modele) est facultatif : sans lui, le bloc « Voir un modèle de réponse » n'est pas affiché.
   function parole(S) {
     var P = S.parole, duree = P.duree || 120;
     app.innerHTML = entete(S) +
       '<div class="carte"><h3>' + esc(E.fr(P.situation)) + "</h3>" + E.spanTraduction(P.situation) + "</div>" +
-      (P.document ? '<h2>Document</h2><div class="carte"><p>' + esc(P.document) + "</p></div>" : "") +
+      (P.document ? '<h2>Document</h2><div class="carte">' + P.document.split("\n").map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + "</div>" : "") +
       (P.problematique ? '<h2>Problématique</h2><div class="carte"><p>' + esc(P.problematique) + "</p></div>" : "") +
       (P.pistes ? '<details class="carte"><summary>Voir des pistes</summary><ul>' +
         P.pistes.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul></details>" : "") +

@@ -342,6 +342,7 @@
     prompt(await charger("data/entrainement/b1/prompt_redaction.js", "PROMPT_REDACTION_ENTR_B1"), "Entraînement B1 · prompt production écrite", cases("CONSIGNE LANGUE MINIMUM MOTS TEXTE"));
     prompt(await charger("data/entrainement/b2/prompt_debat.js", "PROMPT_DEBAT_ENTR_B2"), "Entraînement B2 · prompt débat (production orale)", cases("DOCUMENT LANGUE PROBLEMATIQUE SITUATION TITRE"));
     prompt(await charger("data/entrainement/c1/prompt_debat.js", "PROMPT_DEBAT_ENTR_C1"), "Entraînement C1 · prompt débat (production orale)", cases("DOCUMENT LANGUE PROBLEMATIQUE SITUATION TITRE"));
+    prompt(await charger("data/entrainement/c2/prompt_debat.js", "PROMPT_DEBAT_ENTR_C2"), "Entraînement C2 · prompt débat (production orale)", cases("DOCUMENT LANGUE PROBLEMATIQUE SITUATION TITRE"));
   }
 
   async function lancer() {

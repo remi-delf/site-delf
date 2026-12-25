@@ -25,5 +25,10 @@ window.LISTE_ENTRAINEMENT.c2 = [
   { titre: {"fr": "Production écrite", "en": "Writing", "zh": "书面表达", "vi": "Viết"},
     gris: true, bientotTexte: "Bientôt disponible.", series: [] },
   { titre: {"fr": "Production orale", "en": "Speaking", "zh": "口语表达", "vi": "Nói"},
-    gris: true, bientotTexte: "Bientôt disponible.", series: [] }
+    series: [{ id: "parler-01", titre: "La culture à l'épreuve de la rentabilité", libre: true },
+             { id: "parler-02", titre: "Faut-il réhabiliter le droit à l'erreur ?", libre: true },
+             { id: "parler-03", titre: "L'école doit-elle enseigner à débattre ?", libre: true },
+             { id: "parler-04", titre: "Faut-il garantir un accès non numérique aux services ?", libre: true },
+             { id: "parler-05", titre: "Peut-on tout transformer en espace de travail ?", libre: true },
+             { id: "parler-06", titre: "La mémoire collective doit-elle être préservée à tout prix ?", libre: true }] }
 ];
