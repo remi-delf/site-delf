@@ -1,4 +1,4 @@
-// Série 3 de conjugaison C2. Contenu fourni par le propriétaire (fichier C2_conjugaison_FINAL_v1_1.txt).
+// Série 3 de conjugaison C2. Contenu fourni par le propriétaire (fichier C2_conjugaison_FINAL_v1_2.txt).
 // Généré par script : questions, choix et explications recopiés tels quels. Le verbe entre parenthèses reste en fin de phrase, comme au C1.
 // Les débuts « Réponse : X — » du fichier ne sont pas recopiés.
 // Texte écrit par l'IA : à faire relire par un professeur de français.
@@ -8,17 +8,17 @@ window.SERIE = {
   titre: "Concordance des temps",
   consigne: {"fr": "Conjuguez les verbes au bon temps.", "en": "Conjugate the verbs in the correct tense.", "zh": "把动词变成正确的时态。", "vi": "Chia động từ ở thì đúng."},
   items: [
-    { type: "qcm", question: "L'ambassadeur affirmait que son gouvernement ______ toute responsabilité dans cette affaire. (décliner)", choix: ["déclinait", "déclinera", "déclina"], r: 0,
-      e: "Avec un verbe principal au passé, la simultanéité s'exprime par l'imparfait." },
-    { type: "qcm", question: "Le directeur avait assuré que les résultats ______ publiés dès la clôture de l'enquête. (être)", choix: ["soient", "seraient", "furent"], r: 1,
-      e: "Le futur vu depuis le passé s'exprime par le conditionnel ; « assurer que » demande l'indicatif." },
-    { type: "qcm", question: "Les enquêteurs ignoraient que le suspect ______ déjà quitté le territoire avant leur intervention. (avoir)", choix: ["aura", "eut", "avait"], r: 2,
-      e: "Le plus-que-parfait « avait quitté » marque l'antériorité." },
-    { type: "qcm", question: "La chercheuse expliqua que les données ______ une évolution plus préoccupante que prévu. (révéler)", choix: ["révéleront", "révélaient", "révélassent"], r: 1,
-      e: "Après « expliqua que », on emploie l'indicatif ; l'imparfait exprime la simultanéité." },
-    { type: "qcm", question: "Le président déclara que les négociations ______ avant la fin du trimestre suivant. (reprendre)", choix: ["reprirent", "reprissent", "reprendraient"], r: 2,
-      e: "Le conditionnel présent exprime un fait futur par rapport à une déclaration passée." },
-    { type: "qcm", question: "Elle avait compris que ses interlocuteurs lui ______ la veille les informations essentielles du dossier. (dissimuler)", choix: ["avaient dissimulé", "auront dissimulé", "eussent dissimulé"], r: 0,
-      e: "Le plus-que-parfait marque que la dissimulation est antérieure à la compréhension." }
+    { type: "qcm", question: "L'ambassadeur affirmait que je ______ toute la vérité ce jour-là. (connaître)", choix: ["connusse", "connaissais", "connaîtrai"], r: 1,
+      e: "Simultanéité avec un verbe principal au passé : imparfait de l'indicatif." },
+    { type: "qcm", question: "Tu m'avais promis que tu ______ le lendemain. (revenir)", choix: ["revins", "reviendrais", "reviennes"], r: 1,
+      e: "Le futur vu depuis le passé s'exprime par le conditionnel." },
+    { type: "qcm", question: "Il croyait qu'elle ______ déjà partie avant son arrivée. (être)", choix: ["fût", "sera", "était"], r: 2,
+      e: "« Croire que », à la forme affirmative, demande l'indicatif." },
+    { type: "qcm", question: "La guide nous expliqua que nous ______ le château après le déjeuner. (visiter)", choix: ["visiterions", "visitâmes", "visitassions"], r: 0,
+      e: "La visite est future par rapport à l'explication : conditionnel présent." },
+    { type: "qcm", question: "Je ne savais pas que vous ______ l'année précédente. (déménager)", choix: ["aurez déménagé", "déménageriez", "aviez déménagé"], r: 2,
+      e: "L'antériorité s'exprime par le plus-que-parfait." },
+    { type: "qcm", question: "Les témoins déclarèrent qu'ils ______ la voiture la veille. (voir)", choix: ["avaient vu", "auront vu", "eussent vu"], r: 0,
+      e: "« Déclarer que » demande l'indicatif ; l'action est antérieure." }
   ]
 };

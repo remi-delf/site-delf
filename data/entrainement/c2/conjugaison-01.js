@@ -1,4 +1,4 @@
-// Série 1 de conjugaison C2. Contenu fourni par le propriétaire (fichier C2_conjugaison_FINAL_v1_1.txt).
+// Série 1 de conjugaison C2. Contenu fourni par le propriétaire (fichier C2_conjugaison_FINAL_v1_2.txt).
 // Généré par script : questions, choix et explications recopiés tels quels. Le verbe entre parenthèses reste en fin de phrase, comme au C1.
 // Les débuts « Réponse : X — » du fichier ne sont pas recopiés.
 // Texte écrit par l'IA : à faire relire par un professeur de français.
@@ -8,17 +8,17 @@ window.SERIE = {
   titre: "Subjonctif imparfait et plus-que-parfait",
   consigne: {"fr": "Conjuguez les verbes au bon temps.", "en": "Conjugate the verbs in the correct tense.", "zh": "把动词变成正确的时态。", "vi": "Chia động từ ở thì đúng."},
   items: [
-    { type: "qcm", question: "Le président exigeait que chaque membre de la commission ______ personnellement responsable de ses déclarations. (être)", choix: ["fut", "serait", "fût"], r: 2,
-      e: "Après « exigeait que », la langue soutenue emploie le subjonctif imparfait : « fût », avec un accent circonflexe." },
-    { type: "qcm", question: "L'avocat souhaitait que son client ne ______ aucune déclaration avant la fin de l'instruction. (faire)", choix: ["fît", "ferait", "fit"], r: 0,
-      e: "Après « souhaitait que », on emploie le subjonctif imparfait « fît » ; « fit » est un passé simple." },
-    { type: "qcm", question: "Le directeur aurait préféré que les négociations ______ avant l'annonce publique de la restructuration. (aboutir)", choix: ["auraient abouti", "eussent aboutis", "eussent abouti"], r: 2,
-      e: "Le subjonctif plus-que-parfait « eussent abouti » marque l'antériorité ; le participe « abouti » ne s'accorde pas ici." },
-    { type: "qcm", question: "Le magistrat regrettait que les témoins ______ leurs déclarations avant même l'ouverture du procès. (retirer)", choix: ["auraient retiré", "eussent retiré", "eussent retirés"], r: 1,
-      e: "Après « regrettait que », le subjonctif plus-que-parfait marque l'action déjà accomplie ; le participe ne s'accorde pas, le complément étant placé après." },
-    { type: "qcm", question: "Il fallait que le rapport ______ des éléments précis pour être recevable par la commission. (contenir)", choix: ["contînt", "contiendrait", "contint"], r: 0,
-      e: "Après « il fallait que », on emploie le subjonctif imparfait « contînt » ; « contint » est un passé simple." },
-    { type: "qcm", question: "La présidente aurait voulu que l'expert ______ ses conclusions avant la délibération. (remettre)", choix: ["eut remis", "eût remis", "aurait remis"], r: 1,
-      e: "Après « aurait voulu que », le subjonctif plus-que-parfait s'écrit « eût remis » ; « eut remis » est un passé antérieur." }
+    { type: "qcm", question: "Mon père exigeait que je ______ à l'heure à chaque repas. (être)", choix: ["serais", "fusse", "étais"], r: 1,
+      e: "« Exiger que » demande le subjonctif ; à l'imparfait : « que je fusse »." },
+    { type: "qcm", question: "Le professeur craignait que tu n'______ pas le temps de terminer. (avoir)", choix: ["eusses", "avais", "aurais"], r: 0,
+      e: "Après « craignait que », le subjonctif imparfait donne « que tu eusses »." },
+    { type: "qcm", question: "Elle aurait voulu qu'il ______ la vérité avant le procès. (dire)", choix: ["eût dit", "avait dit", "aurait dit"], r: 0,
+      e: "Le subjonctif plus-que-parfait exprime une action souhaitée et antérieure au procès." },
+    { type: "qcm", question: "Il fallait que nous ______ une solution avant la nuit. (trouver)", choix: ["trouvâmes", "trouverions", "trouvassions"], r: 2,
+      e: "« Il fallait que » demande le subjonctif : « que nous trouvassions »." },
+    { type: "qcm", question: "Il regrettait que vous ne l'______ pas plus tôt. (prévenir)", choix: ["auriez prévenu", "aviez prévenu", "eussiez prévenu"], r: 2,
+      e: "Après « regrettait que », l'action antérieure se met au subjonctif plus-que-parfait." },
+    { type: "qcm", question: "On doutait qu'elles ______ tenir leur promesse. (pouvoir)", choix: ["pourraient", "pussent", "purent"], r: 1,
+      e: "« Douter que » demande le subjonctif : « qu'elles pussent »." }
   ]
 };
