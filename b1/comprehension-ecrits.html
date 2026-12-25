@@ -18,7 +18,7 @@
 .chrono-b1 .temps { flex: 1; font-size: 22px; font-weight: bold; color: var(--blue); font-variant-numeric: tabular-nums; }
 .chrono-b1.fini .temps { color: var(--ko); font-size: 18px; }
 .chrono-b1 button { margin: 0; padding: 6px 14px; }
-.exercice-b1 h2 { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.exercice-b1 h2 { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px; }
 .pts-ex { flex: none; font-size: 15px; font-weight: normal; color: var(--muted); }
 .exercice-b1 .consigne p { margin: 0 0 6px; }
 .texte-b1 { margin-top: 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); }
@@ -30,6 +30,21 @@
 .q .fb p { margin: 4px 0; }
 .q .preuve { font-style: italic; }
 .hl.vue { outline: 2px solid var(--blue); outline-offset: 1px; }
+/* Exercice « tableau » : critère, OUI, NON ; la correction s'affiche sous chaque ligne */
+.exercice-b1 .consigne ol { margin: 0 0 8px; padding-left: 24px; }
+.tableau-b1 { width: 100%; margin-top: 12px; table-layout: fixed; border-collapse: collapse; border: 1px solid var(--line); background: var(--card); }
+.tableau-b1 thead th { padding: 8px 4px; background: var(--blue-soft); }
+.tableau-b1 thead th:not(:first-child) { width: 62px; text-align: center; }
+.tableau-b1 th:first-child { padding: 8px 10px; text-align: left; overflow-wrap: break-word; }
+.tableau-b1 tbody { border-top: 1px solid var(--line); }
+.tableau-b1 tbody th { font-weight: normal; }
+.tableau-b1 td.choix { padding: 4px; }
+.tableau-b1 td.choix label { justify-content: center; margin: 0; padding: 0; }
+.tableau-b1 .ligne-fb { display: none; }
+.tableau-b1 .corrige .ligne-fb { display: table-row; }
+.tableau-b1 .ligne-fb td { padding: 0 10px 12px; }
+.tableau-b1 .fb p { margin: 4px 0; }
+.tableau-b1 .preuve { font-style: italic; }
 .voir { margin: 4px 0 0; padding: 4px 12px; font-size: 15px; }
 .fin-b1 { margin-top: 30px; text-align: center; }
 .fin-b1 p { margin: 8px 0; }

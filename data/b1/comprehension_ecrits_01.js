@@ -1,171 +1,252 @@
 // DELF B1 – Compréhension des écrits – Sujet 1 (examen blanc).
-// Généré par script à partir du fichier du propriétaire (B1_comprehension_ecrits_examen_corrige.txt) :
+// EN COURS (branche de test) : l'exercice 1 est au nouveau format (8 points) ; l'exercice 2 est encore l'ancien (15 points).
+// Le total (23) reviendra à 25 quand les exercices 2 et 3 seront refaits (8 et 9 points).
+//
+// Exercice 1 : généré par script à partir du fichier du propriétaire (B1_CE_exercice1_FINAL_v1.txt), textes recopiés tels quels.
+// « format: "tableau" » : 4 critères (« criteres »), et pour chaque annonce un tableau OUI / NON (une question par ligne, 0,5 point).
+// Seul ajout : <span data-s="A1">…</span> autour de la justification (annonce A, critère 1), surlignée à la correction.
+//
+// Exercice 2 : généré par script à partir du fichier du propriétaire (B1_comprehension_ecrits_examen_corrige.txt) :
 // consignes, documents, questions, choix et corrigé recopiés tels quels.
 // Seul ajout : <span data-s="qN">…</span> autour de la preuve de la question N, surlignée à la correction.
 // Pas d'explication à la correction (choix du propriétaire) : bonne réponse et preuve.
 // « titre » : titre du fichier, tel quel. « titreAffiche » : le même, avec une majuscule au début seulement
-// (choix du propriétaire), c'est lui qui est affiché. « type » : ligne « Type » du fichier (non affichée).
+// (choix du propriétaire), c'est lui qui est affiché.
 // « consigne » : un paragraphe par ligne.
 window.SUJET_B1_COMPREHENSION_ECRITS = {
  "numero": 1,
  "exercices": [
   {
    "titre": "Exercice 1",
-   "points": 10,
-   "consigne": "Vous souhaitez pratiquer une activité en soirée avec un ami. Vous recherchez une activité adaptée aux adultes, sans expérience particulière. Vous préférez comparer plusieurs possibilités avant de faire votre choix.\nLisez les trois documents suivants, puis répondez aux dix questions.",
+   "format": "tableau",
+   "points": 8,
+   "bareme": "0,5 point par réponse",
+   "consigne": "Vous cherchez un atelier pour le week-end. Il doit correspondre à ces critères :",
+   "criteres": [
+    "Activité en plein air",
+    "Ouvert aux débutants",
+    "Matériel fourni",
+    "Rencontre avec des personnes d'autres pays"
+   ],
+   "consigneFin": "Pour chaque annonce, cochez OUI si elle correspond au critère ou NON si elle ne correspond pas.",
    "documents": [
     {
-     "id": "d1",
-     "titre": "L’ATELIER DES SAVEURS",
-     "titreAffiche": "Document 1 – L’atelier des saveurs",
-     "type": "Annonce d'une association",
-     "html": "<p><span data-s=\"q1\">L’association Les Papilles du Canal propose un atelier de cuisine chaque mardi, de dix-huit heures trente à vingt heures trente, dans une salle près de la place des Tilleuls.</span> <span data-s=\"q2\">Les participants préparent un repas simple avec des produits de saison, puis le dégustent ensemble.</span> Aucun niveau particulier n’est demandé et le matériel est fourni. <span data-s=\"q3\">Le tarif est de douze euros par séance, ingrédients compris.</span> Il faut apporter une boîte pour emporter les restes. Les inscriptions se terminent le vendredi précédent. Une séance d’essai est possible, mais seulement sur réservation.</p>"
+     "id": "A",
+     "titre": "ANNONCE A - La photographie nature",
+     "titreAffiche": "ANNONCE A - La photographie nature",
+     "html": "<p>Vous aimez observer les paysages et garder de beaux souvenirs de vos promenades ? Notre association organise un atelier de photographie <span data-s=\"A1\">dans les collines</span>, le samedi matin. Pendant trois heures, vous photographierez les arbres, les animaux et les villages avec les conseils d'un photographe expérimenté. Attention : cette activité s'adresse aux personnes <span data-s=\"A2\">qui maîtrisent déjà les principales techniques</span> de prise de vue. <span data-s=\"A3\">Vous n'avez rien à apporter</span> : des appareils photo et leurs accessoires vous attendent au point de départ. Les participants sont des habitants des villages voisins, <span data-s=\"A4\">tous nés dans la région</span>.</p>"
     },
     {
-     "id": "d2",
-     "titre": "BOUGER EN MUSIQUE",
-     "titreAffiche": "Document 2 – Bouger en musique",
-     "type": "Programme d'un centre culturel",
-     "html": "<p><span data-s=\"q4\">Le centre culturel des Rives organise un cours de danse chaque jeudi soir, de dix-neuf heures à vingt heures quinze.</span> <span data-s=\"q5\">Le professeur fait découvrir plusieurs styles faciles, sans demander d’expérience.</span> Les exercices sont adaptés aux adultes qui souhaitent reprendre une activité physique doucement. Il est conseillé de porter des chaussures propres et des vêtements confortables. Le premier cours est gratuit ; ensuite, une carte de huit séances coûte soixante euros. <span data-s=\"q6\">Les participants peuvent manquer un cours et le remplacer dans un autre groupe, à condition de prévenir deux jours avant.</span> Les places sont limitées à douze personnes.</p>"
+     "id": "B",
+     "titre": "ANNONCE B - Cuisine du monde : un voyage gourmand",
+     "titreAffiche": "ANNONCE B - Cuisine du monde : un voyage gourmand",
+     "html": "<p>Vous souhaitez découvrir de nouvelles saveurs sans quitter votre ville ? Rejoignez notre atelier du dimanche après-midi ! <span data-s=\"B1\">Dans une cuisine professionnelle</span>, vous préparerez plusieurs spécialités venues des quatre coins du monde. <span data-s=\"B2\">Aucune expérience derrière les fourneaux n'est nécessaire</span> : notre chef vous accompagnera étape par étape. En revanche, <span data-s=\"B3\">chacun doit venir avec son couteau, son tablier et ses boîtes</span>. Notre groupe accueille régulièrement <span data-s=\"B4\">des personnes arrivées de différents continents</span> et installées depuis peu dans la ville. C'est une belle occasion de découvrir leurs traditions et de partager un repas dans une ambiance conviviale.</p>"
     },
     {
-     "id": "d3",
-     "titre": "LES SOIRÉES JEUX DU PHARE",
-     "titreAffiche": "Document 3 – Les soirées jeux du Phare",
-     "type": "Annonce d'une médiathèque",
-     "html": "<p><span data-s=\"q7\">La médiathèque du Phare accueille des soirées jeux deux vendredis par mois, de dix-huit heures à vingt et une heures.</span> Des bénévoles présentent des jeux de société accessibles, puis forment des équipes selon les envies de chacun. <span data-s=\"q8\">Cette activité gratuite s’adresse aux adultes, seuls ou accompagnés.</span> <span data-s=\"q9\">Il n’est pas nécessaire de connaître les règles : elles sont expliquées au début de la soirée.</span> Une petite collation est proposée, mais chacun peut apporter quelque chose à partager. <span data-s=\"q10\">Pour participer, envoyez un message à l’accueil avant le mercredi.</span> Les prochaines rencontres auront lieu les douze et vingt-six avril.</p>"
+     "id": "C",
+     "titre": "ANNONCE C - Les mains dans la terre",
+     "titreAffiche": "ANNONCE C - Les mains dans la terre",
+     "html": "<p>Envie de passer votre samedi au contact de la nature et de faire de nouvelles connaissances ? <span data-s=\"C1\">Notre jardin partagé</span> vous accueille pour une journée consacrée à la culture des légumes et des plantes aromatiques. <span data-s=\"C2\">Que vous n'ayez jamais touché une pelle</span> ou que vous souhaitiez simplement progresser, nos animateurs vous guideront à chaque étape. Venez les mains vides : <span data-s=\"C3\">gants, outils et graines vous seront prêtés gratuitement</span>. Notre association réunit des jardiniers <span data-s=\"C4\">originaires du Sénégal, du Vietnam, du Pérou</span> et de bien d'autres endroits du globe. Vous pourrez apprendre avec eux de nouvelles façons de cultiver un potager.</p>"
+    },
+    {
+     "id": "D",
+     "titre": "ANNONCE D - Le plaisir de la poterie",
+     "titreAffiche": "ANNONCE D - Le plaisir de la poterie",
+     "html": "<p>Venez façonner l'argile et créer vos propres objets décoratifs ! Notre atelier a lieu chaque dimanche après-midi <span data-s=\"D1\">dans la grande salle d'un ancien bâtiment rénové</span>. La séance est <span data-s=\"D2\">réservée aux personnes qui ont déjà suivi au moins un stage</span> de poterie, car une bonne connaissance des gestes de base est indispensable. L'argile, les instruments de sculpture et les tabliers sont <span data-s=\"D3\">compris dans le prix</span>. Les membres du groupe <span data-s=\"D4\">ont tous grandi dans la commune</span> et se connaissent souvent depuis l'enfance. Ils aiment partager leur passion et leurs expériences. Chacun repart avec sa création après la cuisson.</p>"
     }
    ],
    "questions": [
     {
-     "n": 1,
-     "doc": "d1",
-     "s": "q1",
-     "q": "Quand peut-on participer à cet atelier de cuisine ?",
+     "n": "A1",
+     "doc": "A",
+     "s": "A1",
+     "q": "1. Activité en plein air",
      "choix": [
-      "Le mardi en début de soirée.",
-      "Le mercredi pendant la journée.",
-      "Le vendredi en fin de journée."
+      "OUI",
+      "NON"
      ],
      "r": 0,
-     "p": 1
+     "p": 0.5
     },
     {
-     "n": 2,
-     "doc": "d1",
-     "s": "q2",
-     "q": "Que font les participants pendant cette activité ?",
+     "n": "A2",
+     "doc": "A",
+     "s": "A2",
+     "q": "2. Ouvert aux débutants",
      "choix": [
-      "Ils apprennent à cultiver des légumes.",
-      "Ils préparent un repas et le partagent.",
-      "Ils découvrent les produits dans un magasin."
+      "OUI",
+      "NON"
      ],
      "r": 1,
-     "p": 1
+     "p": 0.5
     },
     {
-     "n": 3,
-     "doc": "d1",
-     "s": "q3",
-     "q": "Combien coûte une séance de cuisine ?",
+     "n": "A3",
+     "doc": "A",
+     "s": "A3",
+     "q": "3. Matériel fourni",
      "choix": [
-      "Dix euros, sans les ingrédients.",
-      "Quinze euros, matériel non compris.",
-      "Douze euros, avec les ingrédients."
-     ],
-     "r": 2,
-     "p": 1
-    },
-    {
-     "n": 4,
-     "doc": "d2",
-     "s": "q4",
-     "q": "À quel moment les cours de danse sont-ils organisés ?",
-     "choix": [
-      "Le mercredi soir.",
-      "Le jeudi soir.",
-      "Le samedi après-midi."
-     ],
-     "r": 1,
-     "p": 1
-    },
-    {
-     "n": 5,
-     "doc": "d2",
-     "s": "q5",
-     "q": "Quelle possibilité est proposée aux personnes qui débutent ?",
-     "choix": [
-      "Elles peuvent suivre les cours sans expérience.",
-      "Elles doivent passer un examen avant de s'inscrire.",
-      "Elles doivent participer à plusieurs stages."
+      "OUI",
+      "NON"
      ],
      "r": 0,
-     "p": 1
+     "p": 0.5
     },
     {
-     "n": 6,
-     "doc": "d2",
-     "s": "q6",
-     "q": "Quelle est la condition pour remplacer un cours manqué ?",
+     "n": "A4",
+     "doc": "A",
+     "s": "A4",
+     "q": "4. Rencontre avec des personnes d'autres pays",
      "choix": [
-      "Payer une nouvelle inscription.",
-      "Trouver soi-même un autre professeur.",
-      "Prévenir deux jours à l'avance."
-     ],
-     "r": 2,
-     "p": 1
-    },
-    {
-     "n": 7,
-     "doc": "d3",
-     "s": "q7",
-     "q": "À quelle fréquence les soirées jeux sont-elles organisées ?",
-     "choix": [
-      "Chaque vendredi soir.",
-      "Deux vendredis par mois.",
-      "Un samedi après-midi par mois."
+      "OUI",
+      "NON"
      ],
      "r": 1,
-     "p": 1
+     "p": 0.5
     },
     {
-     "n": 8,
-     "doc": "d3",
-     "s": "q8",
-     "q": "À qui cette activité est-elle destinée ?",
+     "n": "B1",
+     "doc": "B",
+     "s": "B1",
+     "q": "1. Activité en plein air",
      "choix": [
-      "Aux adultes, seuls ou accompagnés.",
-      "Aux enfants accompagnés de leurs parents.",
-      "Aux étudiants inscrits dans la médiathèque."
+      "OUI",
+      "NON"
+     ],
+     "r": 1,
+     "p": 0.5
+    },
+    {
+     "n": "B2",
+     "doc": "B",
+     "s": "B2",
+     "q": "2. Ouvert aux débutants",
+     "choix": [
+      "OUI",
+      "NON"
      ],
      "r": 0,
-     "p": 1
+     "p": 0.5
     },
     {
-     "n": 9,
-     "doc": "d3",
-     "s": "q9",
-     "q": "Comment les participants peuvent-ils apprendre les règles des jeux ?",
+     "n": "B3",
+     "doc": "B",
+     "s": "B3",
+     "q": "3. Matériel fourni",
      "choix": [
-      "Ils doivent les lire avant la rencontre.",
-      "Ils doivent apporter un livre explicatif.",
-      "Les bénévoles les présentent au début."
-     ],
-     "r": 2,
-     "p": 1
-    },
-    {
-     "n": 10,
-     "doc": "d3",
-     "s": "q10",
-     "q": "Comment faut-il s'inscrire à une soirée jeux ?",
-     "choix": [
-      "En téléphonant à l'accueil le jour même.",
-      "En envoyant un message avant le mercredi.",
-      "En remplissant un formulaire papier sur place."
+      "OUI",
+      "NON"
      ],
      "r": 1,
-     "p": 1
+     "p": 0.5
+    },
+    {
+     "n": "B4",
+     "doc": "B",
+     "s": "B4",
+     "q": "4. Rencontre avec des personnes d'autres pays",
+     "choix": [
+      "OUI",
+      "NON"
+     ],
+     "r": 0,
+     "p": 0.5
+    },
+    {
+     "n": "C1",
+     "doc": "C",
+     "s": "C1",
+     "q": "1. Activité en plein air",
+     "choix": [
+      "OUI",
+      "NON"
+     ],
+     "r": 0,
+     "p": 0.5
+    },
+    {
+     "n": "C2",
+     "doc": "C",
+     "s": "C2",
+     "q": "2. Ouvert aux débutants",
+     "choix": [
+      "OUI",
+      "NON"
+     ],
+     "r": 0,
+     "p": 0.5
+    },
+    {
+     "n": "C3",
+     "doc": "C",
+     "s": "C3",
+     "q": "3. Matériel fourni",
+     "choix": [
+      "OUI",
+      "NON"
+     ],
+     "r": 0,
+     "p": 0.5
+    },
+    {
+     "n": "C4",
+     "doc": "C",
+     "s": "C4",
+     "q": "4. Rencontre avec des personnes d'autres pays",
+     "choix": [
+      "OUI",
+      "NON"
+     ],
+     "r": 0,
+     "p": 0.5
+    },
+    {
+     "n": "D1",
+     "doc": "D",
+     "s": "D1",
+     "q": "1. Activité en plein air",
+     "choix": [
+      "OUI",
+      "NON"
+     ],
+     "r": 1,
+     "p": 0.5
+    },
+    {
+     "n": "D2",
+     "doc": "D",
+     "s": "D2",
+     "q": "2. Ouvert aux débutants",
+     "choix": [
+      "OUI",
+      "NON"
+     ],
+     "r": 1,
+     "p": 0.5
+    },
+    {
+     "n": "D3",
+     "doc": "D",
+     "s": "D3",
+     "q": "3. Matériel fourni",
+     "choix": [
+      "OUI",
+      "NON"
+     ],
+     "r": 0,
+     "p": 0.5
+    },
+    {
+     "n": "D4",
+     "doc": "D",
+     "s": "D4",
+     "q": "4. Rencontre avec des personnes d'autres pays",
+     "choix": [
+      "OUI",
+      "NON"
+     ],
+     "r": 1,
+     "p": 0.5
     }
    ]
   },

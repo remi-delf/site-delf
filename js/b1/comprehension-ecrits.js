@@ -2,7 +2,9 @@
 // Écrit à partir des moteurs A2 écrits (js/ecrits.js : phrase surlignée dans le texte, note dans
 // delf-progression) et A1 écrits (js/a1/ecrits.js : un seul bouton « Corriger », chronomètre).
 // Ces deux fichiers ne sont pas modifiés.
-// 2 exercices, 25 questions à 3 choix, 1 point par question, 25 points, 45 minutes.
+// 45 minutes. Deux formats d'exercice :
+// - questions à 3 choix ;
+// - « format: "tableau" » : des critères, et sous chaque annonce un tableau OUI / NON (une question par ligne).
 // Sans ?sujet= : liste des sujets (data/b1/liste_comprehension_ecrits.js).
 // Avec ?sujet=1… : charge data/b1/comprehension_ecrits_01.js… (window.SUJET_B1_COMPREHENSION_ECRITS).
 // Ajouter un sujet = ajouter un fichier de données et son numéro dans la liste : le code ne change pas.
@@ -74,16 +76,34 @@
     function afficher() {
       app.innerHTML = S.exercices.map(function (x, k) {
         var blocs = x.documents.map(function (d) {
+          var qs = x.questions.filter(function (q) { return q.doc === d.id; });
           return '<details class="texte-b1" open id="e' + k + "-" + d.id + '"><summary>' + esc(fine(d.titreAffiche)) + "</summary>" +
             '<div class="lecture">' + fine(d.html) + "</div></details>" +
-            x.questions.filter(function (q) { return q.doc === d.id; }).map(questionHtml).join("");
+            (x.format === "tableau" ? tableauHtml(d, qs) : qs.map(questionHtml).join(""));
         }).join("");
-        return '<section class="exercice-b1"><h2>' + esc(x.titre) + ' <span class="pts-ex">' + x.points + " points</span></h2>" +
-          '<div class="consigne">' + x.consigne.split("\n").map(function (p) { return "<p>" + esc(fine(p)) + "</p>"; }).join("") + "</div>" +
+        return '<section class="exercice-b1"><h2>' + esc(x.titre) + ' <span class="pts-ex">' + x.points + " points" + (x.bareme ? ", " + esc(x.bareme) : "") + "</span></h2>" +
+          '<div class="consigne">' + paragraphes(x.consigne) +
+          (x.criteres ? "<ol>" + x.criteres.map(function (c) { return "<li>" + esc(fine(c)) + "</li>"; }).join("") + "</ol>" : "") +
+          (x.consigneFin ? paragraphes(x.consigneFin) : "") + "</div>" +
           blocs + "</section>";
       }).join("");
       boutonCorriger.hidden = false;
       resultat.textContent = "";
+    }
+
+    function paragraphes(t) { return t.split("\n").map(function (p) { return "<p>" + esc(fine(p)) + "</p>"; }).join(""); }
+
+    // Tableau OUI / NON d'une annonce : une ligne par critère, un seul choix par ligne (boutons radio).
+    // Chaque ligne est un <tbody> : la ligne du critère, puis la ligne de la correction (cachée avant « Corriger »).
+    function tableauHtml(d, qs) {
+      return '<table class="tableau-b1" aria-label="' + esc(d.titreAffiche) + '"><thead><tr><th scope="col">Critère</th>' +
+        qs[0].choix.map(function (c) { return '<th scope="col">' + esc(c) + "</th>"; }).join("") + "</tr></thead>" +
+        qs.map(function (q) {
+          var id = "q" + q.n;
+          return '<tbody id="' + id + '"><tr><th scope="row">' + esc(fine(q.q)) + "</th>" + q.choix.map(function (c, j) {
+            return '<td class="choix"><label><input type="radio" autocomplete="off" name="' + id + '" value="' + j + '" aria-label="' + esc(q.q + " : " + c) + '"></label></td>';
+          }).join("") + '</tr><tr class="ligne-fb"><td colspan="' + (q.choix.length + 1) + '"><div class="fb" aria-live="polite"></div></td></tr></tbody>';
+        }).join("") + "</table>";
     }
 
     function questionHtml(q) {
@@ -112,11 +132,13 @@
         if (rep !== null && rep !== q.r) labels[rep].classList.add("bad");
         if (rep === q.r) score += q.p;
         if (p) p.classList.add("hl");
+        var tableau = S.exercices[q.k].format === "tableau";
+        bloc.classList.add("corrige");
         bloc.querySelector(".fb").innerHTML = (rep === q.r
           ? '<p class="ok">✔ Bonne réponse</p>'
           : '<p class="ko">✘ ' + (rep === null ? "Pas de réponse" : "Réponse fausse") + "</p>" +
-            "<p><b>Bonne réponse : " + LETTRES[q.r] + ".</b> " + esc(fine(q.choix[q.r])) + "</p>") +
-          (p ? '<p class="preuve">Preuve : « ' + esc(fine(p.textContent)) + " »</p>" +
+            "<p><b>Bonne réponse : " + (tableau ? "" : LETTRES[q.r] + ".") + "</b> " + esc(fine(q.choix[q.r])) + "</p>") +
+          (p ? '<p class="preuve">' + (tableau ? "Justification" : "Preuve") + ' : « ' + esc(fine(p.textContent)) + " »</p>" +
             '<p><button type="button" class="secondaire voir" data-n="' + q.n + '">Voir dans le texte</button></p>' : "");
       });
       boutonCorriger.hidden = true;
@@ -136,7 +158,7 @@
     app.addEventListener("click", function (ev) {
       var b = ev.target.closest("button.voir");
       if (!b) return;
-      var q = questions.filter(function (x) { return x.n === +b.dataset.n; })[0], p = q && preuve(q);
+      var q = questions.filter(function (x) { return String(x.n) === b.dataset.n; })[0], p = q && preuve(q);
       if (!p) return;
       // Cadre bleu autour de la preuve demandée (les preuves voisines restent distinctes)
       app.querySelectorAll(".hl.vue").forEach(function (x) { x.classList.remove("vue"); });
