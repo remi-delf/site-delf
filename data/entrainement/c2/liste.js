@@ -1,0 +1,29 @@
+// « Apprendre et s'entraîner », niveau C2 : les rubriques et leurs séries (même ordre que les autres niveaux).
+// Ce fichier est chargé APRÈS les listes A2, A1, B1, B2 et C1 : il AJOUTE le niveau c2 sans effacer les autres.
+// Pour ajouter une série : créer data/entrainement/c2/<id>.js, puis l'ajouter ici.
+// gris: true + bientotTexte = carte grise « Bientôt disponible », sans lien.
+// Traductions des titres de rubriques : les mêmes que pour les autres niveaux (par l'IA, à faire relire).
+window.LISTE_ENTRAINEMENT = window.LISTE_ENTRAINEMENT || {};
+window.LISTE_ENTRAINEMENT.c2 = [
+  { titre: {"fr": "Compréhension écrite", "en": "Reading", "zh": "阅读理解", "vi": "Đọc hiểu"},
+    series: [{ id: "lecture-01", titre: "Le paradoxe de la vitrine patrimoniale" },
+             { id: "lecture-02", titre: "Réécrire le code du vivant" },
+             { id: "lecture-03", titre: "L'obsolescence programmée des savoirs" },
+             { id: "lecture-04", titre: "Les droits de la nature" }] },
+  { titre: {"fr": "Compréhension orale", "en": "Listening", "zh": "听力理解", "vi": "Nghe hiểu"},
+    gris: true, bientotTexte: "Bientôt disponible.", series: [] },
+  { titre: {"fr": "Écouter et lire", "en": "Listen and read", "zh": "边听边读", "vi": "Nghe và đọc"},
+    gris: true, bientotTexte: "Bientôt disponible.", series: [] },
+  { titre: {"fr": "Vocabulaire", "en": "Vocabulary", "zh": "词汇", "vi": "Từ vựng"},
+    gris: true, bientotTexte: "Bientôt disponible.", series: [] },
+  { titre: {"fr": "Grammaire", "en": "Grammar", "zh": "语法", "vi": "Ngữ pháp"},
+    gris: true, bientotTexte: "Bientôt disponible.", series: [] },
+  { titre: {"fr": "Conjugaison", "en": "Verb conjugation", "zh": "动词变位", "vi": "Chia động từ"},
+    gris: true, bientotTexte: "Bientôt disponible.", series: [] },
+  { titre: {"fr": "Orthographe", "en": "Spelling", "zh": "拼写", "vi": "Chính tả"},
+    gris: true, bientotTexte: "Bientôt disponible.", series: [] },
+  { titre: {"fr": "Production écrite", "en": "Writing", "zh": "书面表达", "vi": "Viết"},
+    gris: true, bientotTexte: "Bientôt disponible.", series: [] },
+  { titre: {"fr": "Production orale", "en": "Speaking", "zh": "口语表达", "vi": "Nói"},
+    gris: true, bientotTexte: "Bientôt disponible.", series: [] }
+];

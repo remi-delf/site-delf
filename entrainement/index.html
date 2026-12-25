@@ -26,8 +26,8 @@
     <p class="sub">Des exercices courts, corrigés tout de suite, pour progresser à votre rythme.</p>
   </div>
 
-  <!-- Niveau choisi dans l'adresse : index.html#a1, #a2, #b1, #b2 ou #c1 (A2 par défaut). -->
-  <div class="niveaux-entr" aria-label="Niveau"><a href="#a1" data-couleur="a1" data-niveau="a1">A1</a><a href="#a2" data-couleur="a2" data-niveau="a2">A2</a><a href="#b1" data-couleur="b1" data-niveau="b1">B1</a><a href="#b2" data-couleur="b2" data-niveau="b2">B2</a><a href="#c1" data-couleur="c1" data-niveau="c1">C1</a><span data-couleur="c2">C2 <span class="bientot-niveau">Bientôt</span></span></div>
+  <!-- Niveau choisi dans l'adresse : index.html#a1, #a2, #b1, #b2, #c1 ou #c2 (A2 par défaut). -->
+  <div class="niveaux-entr" aria-label="Niveau"><a href="#a1" data-couleur="a1" data-niveau="a1">A1</a><a href="#a2" data-couleur="a2" data-niveau="a2">A2</a><a href="#b1" data-couleur="b1" data-niveau="b1">B1</a><a href="#b2" data-couleur="b2" data-niveau="b2">B2</a><a href="#c1" data-couleur="c1" data-niveau="c1">C1</a><a href="#c2" data-couleur="c2" data-niveau="c2">C2</a></div>
 
   <!-- Bouton « Reprendre » : la dernière série ouverte (partie « derniere » de delf-entrainement), sur tous les niveaux. -->
   <p class="reprendre-entr" id="reprendre" hidden></p>
@@ -50,6 +50,8 @@
 <script src="../data/entrainement/b2/liste.js"></script>
 <!-- La liste C1 est chargée après les listes A2, A1, B1 et B2 : elle s'ajoute sans les effacer. -->
 <script src="../data/entrainement/c1/liste.js"></script>
+<!-- La liste C2 est chargée après les listes A2, A1, B1, B2 et C1 : elle s'ajoute sans les effacer. -->
+<script src="../data/entrainement/c2/liste.js"></script>
 <script>
 // Deux vues dans la même page, choisies par l'adresse :
 //   #b1            → les 9 rubriques du niveau B1, en cartes, sans aucun exercice (A2 par défaut) ;
@@ -58,7 +60,7 @@
 (function () {
   var E = Entr, esc = E.esc, l = E.langue();
   var codes = { en: "en", zh: "zh-Hans", vi: "vi" };
-  var NIVEAUX = ["a1", "a2", "b1", "b2", "c1"];
+  var NIVEAUX = ["a1", "a2", "b1", "b2", "c1", "c2"];
 
   // Courte phrase et icône (trait gris) de chaque rubrique.
   // Traductions des phrases faites par l'IA : à faire relire par un locuteur de chaque langue.
