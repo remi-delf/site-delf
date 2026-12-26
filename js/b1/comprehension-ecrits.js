@@ -3,7 +3,7 @@
 // delf-progression) et A1 écrits (js/a1/ecrits.js : un seul bouton « Corriger », chronomètre).
 // Ces deux fichiers ne sont pas modifiés.
 // 45 minutes. Deux formats d'exercice :
-// - questions à 3 choix ;
+// - questions à 3 choix (A, B, C) ou Vrai / Faux (sans lettres) ;
 // - « format: "tableau" » : des critères, et sous chaque annonce un tableau OUI / NON (une question par ligne).
 // Sans ?sujet= : liste des sujets (data/b1/liste_comprehension_ecrits.js).
 // Avec ?sujet=1… : charge data/b1/comprehension_ecrits_01.js… (window.SUJET_B1_COMPREHENSION_ECRITS).
@@ -61,7 +61,7 @@
 
   function demarrer(S) {
     var questions = [];
-    S.exercices.forEach(function (x, k) { x.questions.forEach(function (q) { q.k = k; questions.push(q); }); });
+    S.exercices.forEach(function (x, k) { x.questions.forEach(function (q) { q.k = k; q.id = "e" + k + "q" + q.n; questions.push(q); }); });
     var MAX = questions.reduce(function (a, q) { return a + q.p; }, 0);
     document.title = "DELF B1 – Compréhension des écrits – Sujet " + S.numero;
     document.getElementById("sous-titre").textContent = "Examen blanc · sujet n° " + S.numero + " · 45 minutes · " + fmt(MAX) + " points";
@@ -99,25 +99,29 @@
       return '<table class="tableau-b1" aria-label="' + esc(d.titreAffiche) + '"><thead><tr><th scope="col">Critère</th>' +
         qs[0].choix.map(function (c) { return '<th scope="col">' + esc(c) + "</th>"; }).join("") + "</tr></thead>" +
         qs.map(function (q) {
-          var id = "q" + q.n;
+          var id = q.id;
           return '<tbody id="' + id + '"><tr><th scope="row">' + esc(fine(q.q)) + "</th>" + q.choix.map(function (c, j) {
             return '<td class="choix"><label><input type="radio" autocomplete="off" name="' + id + '" value="' + j + '" aria-label="' + esc(q.q + " : " + c) + '"></label></td>';
           }).join("") + '</tr><tr class="ligne-fb"><td colspan="' + (q.choix.length + 1) + '"><div class="fb" aria-live="polite"></div></td></tr></tbody>';
         }).join("") + "</table>";
     }
 
+    // OUI / NON et Vrai / Faux (2 choix) : pas de lettre devant la réponse.
+    function lettre(q, j) { return q.choix.length > 2 ? "<b>" + LETTRES[j] + ".</b> " : ""; }
+
     function questionHtml(q) {
-      var id = "q" + q.n;
+      var id = q.id;
       return '<div class="q" id="' + id + '"><b>' + q.n + ". " + esc(fine(q.q)) + ' <span class="pts">' + fmt(q.p) + " point</span></b>" +
+        (q.precision ? "<p>" + esc(fine(q.precision)) + "</p>" : "") +
         '<div class="choix">' + q.choix.map(function (c, j) {
-          return '<label><input type="radio" autocomplete="off" name="' + id + '" value="' + j + '"> <span><b>' + LETTRES[j] + ".</b> " + esc(fine(c)) + "</span></label>";
+          return '<label><input type="radio" autocomplete="off" name="' + id + '" value="' + j + '"> <span>' + lettre(q, j) + esc(fine(c)) + "</span></label>";
         }).join("") + "</div>" +
         '<div class="fb" aria-live="polite"></div></div>';
     }
 
     function preuve(q) { return document.querySelector("#e" + q.k + "-" + q.doc + ' [data-s="' + q.s + '"]'); }
     function reponse(q) {
-      var v = document.querySelector("#q" + q.n + " input:checked");
+      var v = document.querySelector("#" + q.id + " input:checked");
       return v ? +v.value : null;
     }
 
@@ -125,7 +129,7 @@
     function corriger() {
       var score = 0;
       questions.forEach(function (q) {
-        var bloc = document.getElementById("q" + q.n), rep = reponse(q), p = preuve(q);
+        var bloc = document.getElementById(q.id), rep = reponse(q), p = preuve(q);
         bloc.querySelectorAll("input").forEach(function (x) { x.disabled = true; });
         var labels = bloc.querySelectorAll(".choix label");
         labels[q.r].classList.add("good");
@@ -137,9 +141,9 @@
         bloc.querySelector(".fb").innerHTML = (rep === q.r
           ? '<p class="ok">✔ Bonne réponse</p>'
           : '<p class="ko">✘ ' + (rep === null ? "Pas de réponse" : "Réponse fausse") + "</p>" +
-            "<p><b>Bonne réponse : " + (tableau ? "" : LETTRES[q.r] + ".") + "</b> " + esc(fine(q.choix[q.r])) + "</p>") +
+            "<p><b>Bonne réponse :</b> " + lettre(q, q.r) + esc(fine(q.choix[q.r])) + "</p>") +
           (p ? '<p class="preuve">' + (tableau ? "Justification" : "Preuve") + ' : « ' + esc(fine(p.textContent)) + " »</p>" +
-            '<p><button type="button" class="secondaire voir" data-n="' + q.n + '">Voir dans le texte</button></p>' : "");
+            '<p><button type="button" class="secondaire voir" data-q="' + q.id + '">Voir dans le texte</button></p>' : "");
       });
       boutonCorriger.hidden = true;
       Progression.enregistrer(EPREUVE, n, score, MAX);
@@ -158,7 +162,7 @@
     app.addEventListener("click", function (ev) {
       var b = ev.target.closest("button.voir");
       if (!b) return;
-      var q = questions.filter(function (x) { return String(x.n) === b.dataset.n; })[0], p = q && preuve(q);
+      var q = questions.filter(function (x) { return x.id === b.dataset.q; })[0], p = q && preuve(q);
       if (!p) return;
       // Cadre bleu autour de la preuve demandée (les preuves voisines restent distinctes)
       app.querySelectorAll(".hl.vue").forEach(function (x) { x.classList.remove("vue"); });

@@ -137,9 +137,9 @@
   }
 
   // ---------- Examen B1 écrits : contrôles en plus de sujetA2 ----------
-  // Questions : 3 choix, 1 point chacune, 25 au total s'il n'y a pas de tableau.
+  // Questions : 3 choix ou Vrai / Faux, 1 ou 1,5 point chacune ; 25 questions s'il n'y a pas de tableau.
   // Exercice « tableau » : sous chaque annonce, les mêmes critères dans le même ordre, choix OUI / NON, 0,5 point par ligne.
-  // Partout : chaque preuve surlignée une seule fois ; aucun chiffre dans les textes (sauf le numéro du critère).
+  // Partout : chaque preuve surlignée une seule fois ; aucun chiffre dans les textes (sauf le numéro du critère et les âges, « 22 ans »).
   function sujetB1Ecrits(S, ou) {
     var nb = 0, avecTableau = false;
     (S.exercices || []).forEach(function (ex, i) {
@@ -164,15 +164,15 @@
           if ((q.choix || []).join("|") !== "OUI|NON") erreur(oq, "les choix doivent être OUI et NON");
           if (q.p !== 0.5) erreur(oq, "il faut 0,5 point par ligne");
         } else {
-          if (!Array.isArray(q.choix) || q.choix.length !== 3) erreur(oq, "il faut exactement 3 choix");
-          if (q.p !== 1) erreur(oq, "il faut 1 point par question");
+          if (!Array.isArray(q.choix) || (q.choix.length !== 3 && q.choix.join("|") !== "Vrai|Faux")) erreur(oq, "il faut 3 choix, ou Vrai et Faux");
+          if (q.p !== 1 && q.p !== 1.5) erreur(oq, "il faut 1 ou 1,5 point par question");
         }
         var fois = html.split('data-s="' + q.s + '"').length - 1;
         if (fois !== 1) erreur(oq, "preuve surlignée " + fois + " fois au lieu d'une");
         var m = html.match(new RegExp('<span data-s="' + q.s + '">([^<]*)</span>'));
         if (m && !m[1].trim()) erreur(oq, "preuve vide");
       });
-      var chiffres = lu.replace(/<[^>]*>/g, " ").match(/\d/g);
+      var chiffres = lu.replace(/<[^>]*>/g, " ").replace(/\b\d+ ans\b/g, " ").match(/\d/g);
       if (chiffres) erreur(oe, "chiffre écrit en chiffres dans les textes ou les questions : " + chiffres.join(" "));
     });
     if (!avecTableau && nb !== 25) erreur(ou, nb + " questions au lieu de 25");

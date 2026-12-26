@@ -1,18 +1,16 @@
 // DELF B1 – Compréhension des écrits – Sujet 1 (examen blanc).
-// EN COURS (branche de test) : l'exercice 1 est au nouveau format (8 points) ; l'exercice 2 est encore l'ancien (15 points).
-// Le total (23) reviendra à 25 quand les exercices 2 et 3 seront refaits (8 et 9 points).
+// EN COURS (branche de test) : exercices 1 et 2 au nouveau format (8 + 8 = 16 points).
+// Le total reviendra à 25 avec l'exercice 3 (9 points).
 //
 // Exercice 1 : généré par script à partir du fichier du propriétaire (B1_CE_exercice1_FINAL_v1.txt), textes recopiés tels quels.
 // « format: "tableau" » : 4 critères (« criteres »), et pour chaque annonce un tableau OUI / NON (une question par ligne, 0,5 point).
 // Seul ajout : <span data-s="A1">…</span> autour de la justification (annonce A, critère 1), surlignée à la correction.
 //
-// Exercice 2 : généré par script à partir du fichier du propriétaire (B1_comprehension_ecrits_examen_corrige.txt) :
-// consignes, documents, questions, choix et corrigé recopiés tels quels.
+// Exercice 2 : généré par script à partir du fichier du propriétaire (B1_CE_exercice2.txt), textes recopiés tels quels,
+// avec un mot ajouté par le propriétaire (« je rentrais parfois tard, après… », texte et preuve de la question 3).
+// Consigne validée par le propriétaire (absente du fichier). Vrai / Faux : 2 choix, sans lettres.
 // Seul ajout : <span data-s="qN">…</span> autour de la preuve de la question N, surlignée à la correction.
-// Pas d'explication à la correction (choix du propriétaire) : bonne réponse et preuve.
-// « titre » : titre du fichier, tel quel. « titreAffiche » : le même, avec une majuscule au début seulement
-// (choix du propriétaire), c'est lui qui est affiché.
-// « consigne » : un paragraphe par ligne.
+// « titreAffiche » : le titre affiché. « consigne » : un paragraphe par ligne. « precision » : ligne sous la question.
 window.SUJET_B1_COMPREHENSION_ECRITS = {
  "numero": 1,
  "exercices": [
@@ -252,211 +250,107 @@ window.SUJET_B1_COMPREHENSION_ECRITS = {
   },
   {
    "titre": "Exercice 2",
-   "points": 15,
-   "consigne": "Vous lisez un article dans un magazine consacré à la vie quotidienne et aux loisirs.\nLisez le texte, puis répondez aux quinze questions.",
+   "points": 8,
+   "consigne": "Vous lisez cet article dans un magazine.\nLisez le texte, puis répondez aux questions.",
    "documents": [
     {
      "id": "d1",
-     "titre": "APPRENDRE À NAGER À L’ÂGE ADULTE : UN NOUVEAU DÉPART",
-     "titreAffiche": "Texte – Apprendre à nager à l’âge adulte : un nouveau départ",
-     "html": "<p>Pendant longtemps, beaucoup d’adultes qui ne savent pas nager évitent les piscines et les plages. <span data-s=\"q11\">Certains ont peur de l’eau, tandis que d’autres n’ont jamais eu l’occasion d’apprendre.</span> <span data-s=\"q12\">Pourtant, de plus en plus de centres sportifs proposent aujourd’hui des cours spécialement conçus pour eux.</span> Cette évolution rappelle que l’apprentissage n’est pas réservé aux enfants.</p><p><span data-s=\"q13\">Dans la ville de Val-des-Sources, la piscine municipale a ouvert un groupe pour débutants adultes il y a deux ans.</span> Au départ, seulement six personnes se sont inscrites. <span data-s=\"q14\">Aujourd’hui, le groupe accueille près de vingt-cinq participants chaque trimestre.</span> <span data-s=\"q15\">Les demandes viennent de jeunes parents, de nouveaux habitants et de retraités.</span> Certains veulent accompagner leurs enfants dans l’eau sans inquiétude.</p><p>Les premières séances ne ressemblent pas à un cours de natation classique. <span data-s=\"q16\">Avant d’apprendre à avancer, les participants prennent le temps de se familiariser avec l’eau.</span> <span data-s=\"q17\">Ils apprennent à mettre le visage dans l’eau, à souffler doucement et à retrouver leur équilibre.</span> <span data-s=\"q18\">Le professeur propose ensuite de petits exercices près du bord, puis dans une partie moins profonde du bassin.</span> Chacun avance à son rythme ; personne n’est obligé de faire un exercice qui lui semble trop difficile.</p><p>L’ambiance joue également un rôle important. <span data-s=\"q19\">Dans un cours pour enfants, les jeux et les déplacements rapides occupent souvent une grande place, alors que les adultes ont parfois besoin de comprendre chaque étape avant d’essayer.</span> <span data-s=\"q20\">C’est pourquoi les groupes restent petits et le professeur encourage les participants à parler de leurs difficultés.</span> Plusieurs élèves disent que cette expérience partagée les aide à continuer.</p><p>Les progrès ne sont pas toujours réguliers. <span data-s=\"q21\">Une personne peut réussir un exercice un jour, puis retrouver sa peur à la séance suivante.</span> La responsable explique que ce n’est pas un échec. <span data-s=\"q22\">Il faut parfois plusieurs semaines pour accepter de mettre la tête sous l’eau, et davantage de temps pour traverser le bassin sans aide.</span> <span data-s=\"q23\">Comparés aux cours intensifs, qui cherchent à obtenir des résultats rapides, ces cours prennent donc plus de temps. En revanche, ils permettent de construire une confiance plus solide et de respecter les besoins de chacun.</span></p><p>Le prix peut cependant représenter un obstacle. <span data-s=\"q24\">À Val-des-Sources, un trimestre coûte cent huit euros, sans compter le transport pour les habitants des villages voisins.</span> La municipalité propose quelques réductions aux personnes qui disposent de revenus modestes, mais elles ne couvrent pas toutes les demandes. Plusieurs associations souhaitent donc financer des places supplémentaires. Elles estiment que savoir nager est une compétence utile pour la sécurité, et pas simplement une activité de loisir.</p><p><span data-s=\"q25\">À mon avis, ces cours devraient être proposés dans davantage de villes.</span> Le but n’est pas de faire de chacun un excellent nageur, mais de permettre à tous de se sentir en sécurité. Bien sûr, les piscines doivent trouver des professeurs disponibles et des horaires adaptés aux personnes qui travaillent. Pourtant, les résultats observés à Val-des-Sources montrent qu’un apprentissage patient peut changer le rapport à l’eau. Pour certains participants, le plus grand succès n’est pas de parcourir une longue distance : c’est simplement d’oser entrer dans le bassin.</p>"
+     "titre": "La colocation entre générations : une expérience à partager ?",
+     "titreAffiche": "La colocation entre générations : une expérience à partager ?",
+     "html": "<p>Face au prix élevé des logements, certains étudiants choisissent une solution différente : vivre chez une personne âgée. Ce type de colocation permet à deux générations de partager un même logement, mais aussi des moments de vie. En échange d’un loyer réduit ou de petits services, le jeune locataire profite d’une chambre chez son hôte. Cette formule attire de plus en plus de personnes, même si elle demande quelques efforts d’adaptation.</p><p>Nora, 22 ans, étudiante en histoire, a découvert cette possibilité grâce à une annonce sur Internet. Elle habite depuis six mois chez Madeleine, une retraitée de 78 ans. « <span data-s=\"q1\">Je ne pouvais pas payer un appartement seule avec mon petit budget.</span> Ici, je verse une somme raisonnable chaque mois et j’ai une chambre agréable. En plus, nous dînons souvent ensemble. Madeleine me raconte sa jeunesse et moi, je lui parle de mes études. <span data-s=\"q2\">J’ai aussi appris à préparer plusieurs recettes qu’elle connaît depuis longtemps.</span> Au départ, j’avais peur de perdre mon indépendance, mais nous avons fixé des règles simples. Je peux recevoir des amis si je la préviens à l’avance. Pour moi, c’est une très bonne expérience. »</p><p>Samir, 24 ans, a vécu une situation moins facile. Il a partagé pendant un an la maison d’un ancien professeur à la retraite. « Au début, tout se passait bien. Je payais moins cher que dans une résidence étudiante et je pouvais travailler dans une pièce calme. Mais nous n’avions pas les mêmes habitudes. <span data-s=\"q3\">Mon hôte se couchait très tôt et n’aimait pas entendre du bruit le soir. De mon côté, je rentrais parfois tard, après mes cours ou mes activités.</span> <span data-s=\"q4\">Nous avons essayé de trouver un accord, mais les désaccords revenaient régulièrement.</span> J’ai finalement préféré chercher un studio. Je pense que cette formule peut fonctionner, mais il faut discuter clairement des horaires et des habitudes avant de commencer. »</p><p>Hélène, 69 ans, accueille une étudiante depuis deux ans. Elle apprécie cette présence au quotidien, surtout depuis qu’elle vit seule. « <span data-s=\"q5\">Cela me fait plaisir d’avoir quelqu’un avec qui échanger quelques mots. La jeune fille m’aide parfois à utiliser mon ordinateur et elle m’accompagne au marché quand elle est disponible.</span> En retour, je lui propose une chambre à un prix accessible. <span data-s=\"q6\">Cependant, je ne considère pas cette jeune personne comme une aide à domicile.</span> Elle a ses études, ses amis et ses projets. Il ne faut donc pas attendre d’elle qu’elle soit toujours présente ou qu’elle s’occupe de toutes les tâches de la maison. Chacun doit garder sa liberté. »</p><p>La colocation entre générations peut donc apporter beaucoup aux deux personnes, à condition de bien préparer la vie commune. <span data-s=\"q7\">Avant de s’engager, il est important de parler des attentes de chacun et de définir quelques règles.</span> Une bonne entente ne dépend pas de l’âge, mais surtout du respect et de la communication.</p>"
     }
    ],
    "questions": [
     {
-     "n": 11,
+     "n": 1,
      "doc": "d1",
-     "s": "q11",
-     "q": "Pourquoi certains adultes évitent-ils les piscines et les plages ?",
+     "s": "q1",
+     "q": "Pourquoi Nora a-t-elle choisi cette forme de logement ?",
      "choix": [
-      "Ils préfèrent pratiquer d'autres sports.",
-      "Ils ont peur de l'eau ou n'ont jamais appris à nager.",
-      "Ils trouvent les installations trop éloignées de chez eux."
+      "Elle voulait surtout éviter de passer ses soirées seule.",
+      "Elle cherchait un logement adapté à ses moyens.",
+      "Elle voulait apprendre à cuisiner avec une retraitée."
      ],
      "r": 1,
      "p": 1
     },
     {
-     "n": 12,
+     "n": 2,
      "doc": "d1",
-     "s": "q12",
-     "q": "Quelle évolution observe-t-on dans les centres sportifs ?",
+     "s": "q2",
+     "q": "Grâce à Madeleine, Nora a développé un nouveau savoir-faire.",
+     "precision": "Vrai ou faux ?",
      "choix": [
-      "Ils proposent davantage de cours pour les adultes débutants.",
-      "Ils remplacent les cours de natation par des activités sportives.",
-      "Ils réservent les piscines aux enfants pendant les vacances."
+      "Vrai",
+      "Faux"
      ],
      "r": 0,
      "p": 1
     },
     {
-     "n": 13,
+     "n": 3,
      "doc": "d1",
-     "s": "q13",
-     "q": "Depuis quand le groupe pour adultes existe-t-il à Val-des-Sources ?",
+     "s": "q3",
+     "q": "Quelle difficulté Samir a-t-il rencontrée pendant cette colocation ?",
      "choix": [
-      "Depuis six mois.",
-      "Depuis cinq ans.",
-      "Depuis deux ans."
+      "Son hôte refusait de partager les dépenses du logement.",
+      "Il ne disposait pas d’un endroit suffisamment calme pour étudier.",
+      "Leurs rythmes de vie étaient difficiles à concilier."
      ],
      "r": 2,
      "p": 1
     },
     {
-     "n": 14,
+     "n": 4,
      "doc": "d1",
-     "s": "q14",
-     "q": "Combien de personnes participent aujourd'hui à ce groupe chaque trimestre ?",
+     "s": "q4",
+     "q": "Après en avoir parlé, Samir et son hôte ont réussi à mieux vivre ensemble.",
+     "precision": "Vrai ou faux ?",
      "choix": [
-      "Près de quinze personnes.",
-      "Près de vingt-cinq personnes.",
-      "Près de quarante-cinq personnes."
+      "Vrai",
+      "Faux"
      ],
      "r": 1,
      "p": 1
     },
     {
-     "n": 15,
+     "n": 5,
      "doc": "d1",
-     "s": "q15",
-     "q": "Quels types de personnes souhaitent apprendre à nager ?",
+     "s": "q5",
+     "q": "Pourquoi Hélène apprécie-t-elle la présence de son étudiante ?",
      "choix": [
-      "Des parents, de nouveaux habitants et des retraités.",
-      "Des sportifs de haut niveau et des entraîneurs de club.",
-      "Des enfants, des étudiants et des touristes."
+      "Elle aime avoir une personne avec qui parler et partager certaines activités.",
+      "Elle est surtout contente de recevoir un revenu en plus chaque mois.",
+      "Elle souhaite transmettre son expérience professionnelle à une jeune personne."
      ],
      "r": 0,
      "p": 1
     },
     {
-     "n": 16,
+     "n": 6,
      "doc": "d1",
-     "s": "q16",
-     "q": "Comment se déroulent les premières séances ?",
+     "s": "q6",
+     "q": "Que veut faire comprendre Hélène au sujet de la jeune personne qu’elle accueille ?",
      "choix": [
-      "Les participants commencent par traverser le bassin.",
-      "Ils apprennent immédiatement plusieurs styles de nage.",
-      "Ils découvrent progressivement le contact avec l'eau."
+      "Elle doit s’occuper régulièrement de l’entretien de la maison.",
+      "Elle devrait consacrer davantage de temps à la personne âgée.",
+      "Son aide est la bienvenue, mais on ne peut pas l’exiger d’elle."
      ],
      "r": 2,
-     "p": 1
+     "p": 1.5
     },
     {
-     "n": 17,
+     "n": 7,
      "doc": "d1",
-     "s": "q17",
-     "q": "Que doivent apprendre les participants au début ?",
+     "s": "q7",
+     "q": "Selon l’article, quelle condition favorise la réussite d’une colocation entre générations ?",
      "choix": [
-      "À plonger et à nager très vite.",
-      "À mettre le visage dans l'eau et à souffler.",
-      "À utiliser du matériel pour avancer dans le bassin."
+      "Choisir une personne qui possède les mêmes habitudes et le même mode de vie.",
+      "Exprimer ses besoins et se mettre d’accord sur le fonctionnement du logement.",
+      "Prévoir des activités communes pour éviter que chacun reste de son côté."
      ],
      "r": 1,
-     "p": 1
-    },
-    {
-     "n": 18,
-     "doc": "d1",
-     "s": "q18",
-     "q": "Comment le professeur organise-t-il les exercices après cette première étape ?",
-     "choix": [
-      "Il propose des exercices près du bord, puis en eau peu profonde.",
-      "Il demande aux participants de nager seuls dans le grand bassin.",
-      "Il organise directement des courses entre les participants."
-     ],
-     "r": 0,
-     "p": 1
-    },
-    {
-     "n": 19,
-     "doc": "d1",
-     "s": "q19",
-     "q": "Quelle différence existe entre les cours pour enfants et ceux pour adultes ?",
-     "choix": [
-      "Les adultes apprennent uniquement grâce à des jeux.",
-      "Les enfants prennent davantage de temps pour comprendre.",
-      "Les adultes veulent parfois comprendre avant d'essayer."
-     ],
-     "r": 2,
-     "p": 1
-    },
-    {
-     "n": 20,
-     "doc": "d1",
-     "s": "q20",
-     "q": "Pourquoi les groupes restent-ils petits ?",
-     "choix": [
-      "Pour réduire le prix des inscriptions.",
-      "Pour que chacun puisse parler de ses difficultés.",
-      "Pour réserver davantage de place aux professeurs du centre."
-     ],
-     "r": 1,
-     "p": 1
-    },
-    {
-     "n": 21,
-     "doc": "d1",
-     "s": "q21",
-     "q": "Que peut-il arriver pendant l'apprentissage ?",
-     "choix": [
-      "Une personne peut retrouver sa peur après un succès.",
-      "Tous les participants progressent toujours à la même vitesse.",
-      "Les difficultés disparaissent après deux séances."
-     ],
-     "r": 0,
-     "p": 1
-    },
-    {
-     "n": 22,
-     "doc": "d1",
-     "s": "q22",
-     "q": "Combien de temps peut-il parfois falloir pour accepter de mettre la tête sous l'eau ?",
-     "choix": [
-      "Quelques jours seulement.",
-      "Au moins six mois.",
-      "Plusieurs semaines."
-     ],
-     "r": 2,
-     "p": 1
-    },
-    {
-     "n": 23,
-     "doc": "d1",
-     "s": "q23",
-     "q": "Quelle est la différence entre ces cours et les cours intensifs ?",
-     "choix": [
-      "Les cours intensifs sont réservés aux adultes expérimentés.",
-      "Ils prennent plus de temps, mais renforcent la confiance.",
-      "Les cours pour débutants demandent davantage d'efforts physiques."
-     ],
-     "r": 1,
-     "p": 1
-    },
-    {
-     "n": 24,
-     "doc": "d1",
-     "s": "q24",
-     "q": "Pourquoi le prix des cours peut-il poser problème ?",
-     "choix": [
-      "Le trimestre et le transport peuvent coûter cher.",
-      "Les réductions sont réservées aux personnes qui travaillent.",
-      "Les participants doivent acheter leur propre matériel."
-     ],
-     "r": 0,
-     "p": 1
-    },
-    {
-     "n": 25,
-     "doc": "d1",
-     "s": "q25",
-     "q": "Quelle est l'opinion de l'auteur sur ces cours ?",
-     "choix": [
-      "Ils devraient être remplacés par des cours pour enfants.",
-      "Ils devraient être réservés aux personnes qui partent en vacances.",
-      "Ils devraient être proposés dans davantage de villes."
-     ],
-     "r": 2,
-     "p": 1
+     "p": 1.5
     }
    ]
   }
