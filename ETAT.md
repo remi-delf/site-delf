@@ -62,6 +62,8 @@ B1 : les 9 rubriques sont ouvertes (plus de carte grise). Scores dans delf-entra
 
 B1 « Compréhension écrite », série 6 (lecture-06, « Apprendre à nager à l’âge adulte : un nouveau départ »), en ligne depuis le 26/12/2026 : texte de l'ancien exercice 2 de l'examen blanc B1 (environ 500 mots, plus long que les autres séries), 7 nouvelles questions.
 
+B1 « Production écrite » (ecrire-01 à ecrire-05) : 160 mots minimum depuis le 26/12/2026 (100 avant), comme à l'examen blanc. La correction par l'IA est possible à partir de 80 mots. Sujet 3 (« Un cours du soir ») : consigne enrichie (raison et expérience passée), 8 points à cocher.
+
 B1 Grammaire : négation, comparaison, pronoms compléments, pronoms relatifs, connecteurs logiques. B1 Conjugaison : 7 séries, dont grammaire-02 et grammaire-05 (déplacées de la grammaire ; noms de fichiers gardés pour garder les scores des élèves).
 
 B2 : les 9 rubriques sont ouvertes (plus de carte grise) : « Compréhension écrite » (4 séries : lecture-01 à lecture-04, scores dans delf-entrainement « b2-lecture-01 »…), « Compréhension orale » (6 séries : ecoute-01 à ecoute-06, audios audio/entrainement/b2_entr_oral_…, scores dans delf-entrainement « b2-ecoute-01 »…), « Vocabulaire » (5 séries : vocabulaire-01 à vocabulaire-05, scores dans delf-entrainement « b2-vocabulaire-01 »…), « Grammaire » (5 séries : grammaire-01 à grammaire-05, scores dans delf-entrainement « b2-grammaire-01 »…), « Conjugaison » (6 séries : conjugaison-01 à conjugaison-06, scores dans delf-entrainement « b2-conjugaison-01 »…), « Orthographe » (5 séries : orthographe-01 à orthographe-05, scores dans delf-entrainement « b2-orthographe-01 »…), « Écouter et lire » (5 textes « série a », audios audio/entrainement/b2a_lire_…, pas de score) et « Production écrite » (3 séries : ecrire-01 à ecrire-03, sujets du PDF 2 « Production_Ecrite », bouton IA avec un prompt B2, brouillons dans delf-entrainement « b2-ecrire-01 »…), « Production orale » (6 sujets : parler-01 à parler-06, textes des 2 PDF « Production_Orale » ; document, problématique, pistes ; minuteur de 7 minutes, durée conseillée non officielle ; partie « Débattre avec l'IA », sans barème ; n'enregistre rien).
@@ -115,7 +117,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Traductions des 9 phrases à relire : anglais, chinois et vietnamien des courtes phrases des rubriques (entrainement/index.html), écrites par l'IA.
 - Relecture des traductions anglais, chinois, vietnamien par des locuteurs ; traductions de « Reprendre » (en, zh, vi) à faire relire.
 - Relire les traductions de la production écrite A1 (entraînement, 5 sujets).
-- Relire les traductions et le prompt de la production écrite B1 (entraînement, 5 sujets).
+- Relire les traductions et le prompt de la production écrite B1 (entraînement, 5 sujets). En priorité, les nouvelles traductions du sujet 3 (data/entrainement/b1/ecrire-03.js : consigne et points sur la raison, l'expérience et les deux questions), écrites par l'IA.
 - Relire les traductions de la production orale B1 (entraînement, 5 sujets : consigne, situations et points).
 - Relire les traductions des consignes de la compréhension orale A1 (entraînement, 2 consignes).
 - Relire les consignes et traductions déjà signalées « à relire » (commentaires des fichiers), y compris celles reprises dans l'entraînement B1.
