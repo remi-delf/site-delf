@@ -54,6 +54,8 @@ window.Entr = (function () {
     retour: { fr: "Retour aux rubriques", en: "Back to topics", zh: "返回主题", vi: "Quay lại các chủ đề" },
     ecouter: { fr: "▶ Écouter", en: "Listen", zh: "听", vi: "Nghe" },
     texteAudio: { fr: "Voir le texte de l'audio", en: "Show the audio text", zh: "显示录音文字", vi: "Xem lời của đoạn nghe" },
+    // Le même bouton quand le texte est affiché (traductions par l'IA, à faire relire)
+    cacherTexteAudio: { fr: "Cacher le texte de l'audio", en: "Hide the audio text", zh: "隐藏录音文字", vi: "Ẩn lời của đoạn nghe" },
     audioBientot: { fr: "Audio bientôt disponible : lisez le texte.", en: "Audio coming soon: read the text.", zh: "音频即将上线：请先阅读文字。", vi: "Sắp có âm thanh: hãy đọc lời." },
     reprendre: { fr: "Reprendre", en: "Resume", zh: "继续", vi: "Tiếp tục" },
     // Correction : bouton qui monte à la phrase surlignée (traductions par l'IA, à faire relire)
