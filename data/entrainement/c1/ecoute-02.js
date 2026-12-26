@@ -6,6 +6,7 @@
 // Texte de l'audio : une ligne par paragraphe, noms des personnes gardés. Question vrai/faux : QCM à 2 choix (comme au B2).
 // Citations des explications vérifiées par script. Texte écrit et corrigé par l'IA : à faire relire par un professeur de français.
 // Rubrique et consigne reprises telles quelles du B2 (traduction par l'IA, à faire relire).
+// Bonnes réponses des questions 1 et 2 reformulées (validées par le propriétaire) : elles ne recopient plus l'audio. À faire relire.
 window.SERIE = {
   rubrique: {"fr": "Compréhension orale", "en": "Listening", "zh": "听力理解", "vi": "Nghe hiểu"},
   titre: "Débat : évaluer autrement",
@@ -19,9 +20,9 @@ window.SERIE = {
     "Homme : Tout à fait. L'important est de ne pas imposer un modèle unique. Les équipes pédagogiques doivent pouvoir adapter leurs méthodes à leurs élèves, à leur discipline et aux ressources disponibles. L'objectif reste simple : permettre à chacun de comprendre, de raisonner et d'apprendre à apprendre."
   ] },
   items: [
-    { type: "qcm", question: "Selon l'intervenante, l'évaluation traditionnelle présente surtout l'inconvénient de :", choix: ["favoriser les élèves qui participent activement aux discussions collectives.", "réduire les apprentissages à la mémorisation de contenus ponctuels.", "négliger les compétences techniques exigées par les examens nationaux."], r: 1,
+    { type: "qcm", question: "Selon l'intervenante, l'évaluation traditionnelle présente surtout l'inconvénient de :", choix: ["favoriser les élèves qui participent activement aux discussions collectives.", "limiter le savoir à quelques notions apprises par cœur.", "négliger les compétences techniques exigées par les examens nationaux."], r: 1,
       e: "L'intervenante reproche à l'évaluation traditionnelle « de réduire les apprentissages à la mémorisation de contenus ponctuels »." },
-    { type: "qcm", question: "Pour l'intervenant, les projets collectifs permettent de :", choix: ["diminuer le temps consacré aux connaissances fondamentales en classe.", "développer la coopération et l'autonomie chez les apprenants.", "garantir la réussite des élèves dans l'ensemble des matières."], r: 1,
+    { type: "qcm", question: "Pour l'intervenant, les projets collectifs permettent de :", choix: ["diminuer le temps consacré aux connaissances fondamentales en classe.", "apprendre à travailler ensemble et à se débrouiller seul.", "garantir la réussite des élèves dans l'ensemble des matières."], r: 1,
       e: "L'intervenant indique que les projets « permettent plutôt de développer la coopération et l'autonomie chez les apprenants »." },
     { type: "qcm", question: "Quel accord les deux intervenants finissent-ils par exprimer ?", choix: ["l'importance d'accompagner les enseignants dans l'évolution de leurs pratiques.", "la nécessité d'abandonner les examens dans l'enseignement secondaire général.", "l'urgence de réduire les moyens consacrés à la formation continue des enseignants."], r: 0,
       e: "L'intervenante déclare : « Et cela suppose de soutenir les enseignants », et l'intervenant approuve : « Tout à fait »." },

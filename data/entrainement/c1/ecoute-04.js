@@ -6,6 +6,7 @@
 // Texte de l'audio : une ligne par paragraphe, noms des personnes gardés. Question vrai/faux : QCM à 2 choix (comme au B2).
 // Citations des explications vérifiées par script. Texte écrit et corrigé par l'IA : à faire relire par un professeur de français.
 // Rubrique et consigne reprises telles quelles du B2 (traduction par l'IA, à faire relire).
+// Bonnes réponses des questions 1, 2 et 3 reformulées (validées par le propriétaire) : elles ne recopient plus l'audio. À faire relire.
 window.SERIE = {
   rubrique: {"fr": "Compréhension orale", "en": "Listening", "zh": "听力理解", "vi": "Nghe hiểu"},
   titre: "Interview : écrire les silences",
@@ -23,11 +24,11 @@ window.SERIE = {
     "Écrivain : Non. Ils posent des questions. Je préfère que le lecteur reparte avec une interrogation plutôt qu'avec une réponse toute faite."
   ] },
   items: [
-    { type: "qcm", question: "Selon l'écrivain, l'écriture commence souvent par :", choix: ["une observation attentive des gestes et des silences quotidiens.", "une recherche documentaire sur les événements historiques majeurs.", "une volonté de défendre une thèse morale dans ses romans."], r: 0,
+    { type: "qcm", question: "Selon l'écrivain, l'écriture commence souvent par :", choix: ["un regard attentif sur ce que chacun fait ou ne dit pas.", "une recherche documentaire sur les événements historiques majeurs.", "une volonté de défendre une thèse morale dans ses romans."], r: 0,
       e: "L'écrivain affirme que « l'écriture commence souvent par une observation attentive des gestes et des silences quotidiens »." },
-    { type: "qcm", question: "L'écrivain explique que ses personnages lui permettent de :", choix: ["raconter des événements vécus pendant son enfance rurale.", "explorer des choix moraux sans donner de réponse définitive.", "présenter des solutions politiques aux conflits du monde contemporain."], r: 1,
+    { type: "qcm", question: "L'écrivain explique que ses personnages lui permettent de :", choix: ["raconter des événements vécus pendant son enfance rurale.", "examiner des dilemmes en laissant le lecteur juger par lui-même.", "présenter des solutions politiques aux conflits du monde contemporain."], r: 1,
       e: "Il déclare qu'ils lui permettent d'« explorer des choix moraux sans donner de réponse définitive »." },
-    { type: "qcm", question: "Quel conseil l'écrivain donne-t-il aux jeunes auteurs ?", choix: ["imiter le style des écrivains reconnus pour progresser rapidement.", "écrire régulièrement tout en acceptant les versions imparfaites.", "attendre l'inspiration avant de commencer un nouveau manuscrit."], r: 1,
+    { type: "qcm", question: "Quel conseil l'écrivain donne-t-il aux jeunes auteurs ?", choix: ["imiter le style des écrivains reconnus pour progresser rapidement.", "produire souvent, même si les premiers essais ne sont pas réussis.", "attendre l'inspiration avant de commencer un nouveau manuscrit."], r: 1,
       e: "Il conseille d'« écrire régulièrement tout en acceptant les versions imparfaites »." },
     { type: "qcm", question: "L'écrivain affirme que ses romans proposent des solutions politiques claires aux lecteurs.", choix: ["Vrai", "Faux"], r: 1,
       e: "Faux. Il répond : « Non. Ils posent des questions »." }

@@ -6,6 +6,7 @@
 // Texte de l'audio : une ligne par paragraphe, noms des personnes gardés. Question vrai/faux : QCM à 2 choix (comme au B2).
 // Citations des explications vérifiées par script. Texte écrit et corrigé par l'IA : à faire relire par un professeur de français.
 // Rubrique et consigne reprises telles quelles du B2 (traduction par l'IA, à faire relire).
+// Bonnes réponses des questions 1, 2 et 3 reformulées (validées par le propriétaire) : elles ne recopient plus l'audio. À faire relire.
 window.SERIE = {
   rubrique: {"fr": "Compréhension orale", "en": "Listening", "zh": "听力理解", "vi": "Nghe hiểu"},
   titre: "Reportage : faire revivre les zones humides",
@@ -17,11 +18,11 @@ window.SERIE = {
     "Scientifique : Nous ne cherchons pas à transformer les zones humides en espaces réservés aux visiteurs. L'objectif est de concilier les usages agricoles, la biodiversité et la gestion de l'eau. Une zone humide restaurée n'est pas un musée : c'est un milieu vivant, qui évolue avec les saisons et avec les activités humaines."
   ] },
   items: [
-    { type: "qcm", question: "Selon le reportage, la restauration des zones humides vise principalement à :", choix: ["développer le tourisme nature dans les régions rurales concernées.", "accroître la production agricole sur les terres anciennement drainées de la région.", "retrouver des fonctions écologiques essentielles pour les territoires."], r: 2,
+    { type: "qcm", question: "Selon le reportage, la restauration des zones humides vise principalement à :", choix: ["développer le tourisme nature dans les régions rurales concernées.", "accroître la production agricole sur les terres anciennement drainées de la région.", "redonner à ces milieux leur rôle naturel, utile à toute une région."], r: 2,
       e: "Le scientifique explique que l'objectif est de « retrouver des fonctions écologiques essentielles pour les territoires »." },
-    { type: "qcm", question: "Selon le reportage, qu'est-ce qui étonne souvent les habitants ?", choix: ["l'absence de données scientifiques sur les espèces locales protégées.", "le refus des agriculteurs de participer aux programmes environnementaux.", "la lenteur des résultats visibles après les travaux entrepris."], r: 2,
+    { type: "qcm", question: "Selon le reportage, qu'est-ce qui étonne souvent les habitants ?", choix: ["l'absence de données scientifiques sur les espèces locales protégées.", "le refus des agriculteurs de participer aux programmes environnementaux.", "le temps qu'il faut avant de constater des changements sur place."], r: 2,
       e: "Le reportage évoque « cette lenteur des résultats visibles après les travaux entrepris »." },
-    { type: "qcm", question: "Le reportage souligne que la réussite du projet dépend de :", choix: ["la coopération entre collectivités, agriculteurs, scientifiques et habitants.", "l'installation rapide de panneaux solaires sur les sites restaurés de la région.", "la transformation des zones humides en espaces réservés aux visiteurs et aux touristes."], r: 0,
+    { type: "qcm", question: "Le reportage souligne que la réussite du projet dépend de :", choix: ["le travail commun de tous ceux qui sont concernés par ce site.", "l'installation rapide de panneaux solaires sur les sites restaurés de la région.", "la transformation des zones humides en espaces réservés aux visiteurs et aux touristes."], r: 0,
       e: "Le reportage indique que la réussite « dépend de la coopération entre collectivités, agriculteurs, scientifiques et habitants »." },
     { type: "qcm", question: "Le reportage présente la restauration des zones humides comme un processus progressif.", choix: ["Vrai", "Faux"], r: 0,
       e: "Vrai. L'habitante, citée par la journaliste, déclare : « progressivement, des oiseaux sont revenus »." }

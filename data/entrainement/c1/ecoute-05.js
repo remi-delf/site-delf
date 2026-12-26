@@ -6,6 +6,7 @@
 // Texte de l'audio : une ligne par paragraphe, noms des personnes gardés. Question vrai/faux : QCM à 2 choix (comme au B2).
 // Citations des explications vérifiées par script. Texte écrit et corrigé par l'IA : à faire relire par un professeur de français.
 // Rubrique et consigne reprises telles quelles du B2 (traduction par l'IA, à faire relire).
+// Bonnes réponses des questions 1, 2 et 3 reformulées (validées par le propriétaire) : elles ne recopient plus l'audio. À faire relire.
 window.SERIE = {
   rubrique: {"fr": "Compréhension orale", "en": "Listening", "zh": "听力理解", "vi": "Nghe hiểu"},
   titre: "Chronique : le télétravail, entre liberté et cohésion",
@@ -19,11 +20,11 @@ window.SERIE = {
     "Le débat ne doit donc pas opposer le bureau et le domicile. Il doit interroger la manière dont nous organisons le travail. Le télétravail n'est ni une solution miracle ni une menace inévitable : c'est un outil, dont les effets dépendent des choix que nous faisons ensemble."
   ] },
   items: [
-    { type: "qcm", question: "Selon la chroniqueuse, l'essor du télétravail a surtout modifié :", choix: ["les horaires d'ouverture des commerces situés dans les centres-villes animés.", "le prix des logements dans les périphéries des grandes métropoles.", "les déplacements quotidiens entre résidence et lieu de travail."], r: 2,
+    { type: "qcm", question: "Selon la chroniqueuse, l'essor du télétravail a surtout modifié :", choix: ["les horaires d'ouverture des commerces situés dans les centres-villes animés.", "le prix des logements dans les périphéries des grandes métropoles.", "les trajets que l'on fait d'habitude pour aller travailler."], r: 2,
       e: "La chroniqueuse affirme que le télétravail a « profondément modifié les déplacements quotidiens entre résidence et lieu de travail »." },
-    { type: "qcm", question: "La chroniqueuse souligne que le télétravail peut favoriser :", choix: ["la rémunération supplémentaire des salariés qui travaillent à distance.", "la baisse des salaires dans les entreprises du secteur privé.", "un meilleur équilibre entre vie professionnelle et vie personnelle."], r: 2,
+    { type: "qcm", question: "La chroniqueuse souligne que le télétravail peut favoriser :", choix: ["la rémunération supplémentaire des salariés qui travaillent à distance.", "la baisse des salaires dans les entreprises du secteur privé.", "une conciliation plus harmonieuse entre le métier et la vie privée."], r: 2,
       e: "Elle indique qu'il « peut favoriser un meilleur équilibre entre vie professionnelle et vie personnelle »." },
-    { type: "qcm", question: "Quelle limite la chroniqueuse associe-t-elle au télétravail ?", choix: ["l'impossibilité de maintenir des relations professionnelles à distance.", "la difficulté à préserver la coopération entre les équipes.", "l'augmentation systématique des dépenses liées aux équipements informatiques."], r: 1,
+    { type: "qcm", question: "Quelle limite la chroniqueuse associe-t-elle au télétravail ?", choix: ["l'impossibilité de maintenir des relations professionnelles à distance.", "le risque que les collègues collaborent moins bien entre eux.", "l'augmentation systématique des dépenses liées aux équipements informatiques."], r: 1,
       e: "Elle évoque « la difficulté à préserver la coopération entre les équipes »." },
     { type: "qcm", question: "La chroniqueuse estime que le télétravail nécessite des règles collectives claires.", choix: ["Vrai", "Faux"], r: 0,
       e: "Vrai. Elle affirme : « le télétravail nécessite des règles collectives claires »." }

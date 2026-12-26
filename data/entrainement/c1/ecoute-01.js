@@ -6,6 +6,7 @@
 // Texte de l'audio : une ligne par paragraphe, noms des personnes gardés. Question vrai/faux : QCM à 2 choix (comme au B2).
 // Citations des explications vérifiées par script. Texte écrit et corrigé par l'IA : à faire relire par un professeur de français.
 // Rubrique et consigne reprises telles quelles du B2 (traduction par l'IA, à faire relire).
+// Bonnes réponses des questions 1, 2 et 3 reformulées (validées par le propriétaire) : elles ne recopient plus l'audio. À faire relire.
 window.SERIE = {
   rubrique: {"fr": "Compréhension orale", "en": "Listening", "zh": "听力理解", "vi": "Nghe hiểu"},
   titre: "Conférence : lire une ville",
@@ -18,11 +19,11 @@ window.SERIE = {
     "Bien sûr, la mémoire n'est pas un document neutre. Elle sélectionne, oublie et interprète. Mais c'est précisément ce qui la rend précieuse : elle révèle les tensions, les attachements et les silences que les sources administratives ne retiennent pas. Lire une ville, c'est donc apprendre à écouter ce que ses murs, ses rues et ses habitants racontent."
   ] },
   items: [
-    { type: "qcm", question: "Selon la conférencière, l'histoire urbaine permet surtout de :", choix: ["comprendre les transformations sociales à travers l'évolution des quartiers.", "célébrer les monuments anciens afin d'attirer davantage de visiteurs étrangers.", "comparer les villes européennes selon leur richesse architecturale et historique."], r: 0,
+    { type: "qcm", question: "Selon la conférencière, l'histoire urbaine permet surtout de :", choix: ["saisir comment la société a changé en observant ses différents quartiers.", "célébrer les monuments anciens afin d'attirer davantage de visiteurs étrangers.", "comparer les villes européennes selon leur richesse architecturale et historique."], r: 0,
       e: "La conférencière explique que l'histoire urbaine cherche à « comprendre les transformations sociales à travers l'évolution des quartiers urbains »." },
-    { type: "qcm", question: "Quelle période la conférencière choisit-elle comme exemple ?", choix: ["les années soixante-dix, marquées par la rénovation urbaine.", "le dix-neuvième siècle, caractérisé par l'industrialisation rapide des villes.", "l'entre-deux-guerres, marqué par la construction de logements sociaux."], r: 0,
+    { type: "qcm", question: "Quelle période la conférencière choisit-elle comme exemple ?", choix: ["la période où l'on a rebâti une partie des vieux secteurs populaires.", "le dix-neuvième siècle, caractérisé par l'industrialisation rapide des villes.", "l'entre-deux-guerres, marqué par la construction de logements sociaux."], r: 0,
       e: "Elle présente « les années soixante-dix, marquées par la rénovation urbaine »." },
-    { type: "qcm", question: "Selon la conférencière, les archives orales permettent de :", choix: ["publier les récits personnels d'anciens élus de la municipalité.", "démontrer que les sources écrites sont systématiquement partiales.", "éclairer les expériences vécues par des groupes peu documentés."], r: 2,
+    { type: "qcm", question: "Selon la conférencière, les archives orales permettent de :", choix: ["publier les récits personnels d'anciens élus de la municipalité.", "démontrer que les sources écrites sont systématiquement partiales.", "faire connaître le vécu de personnes dont on parle rarement."], r: 2,
       e: "Elle affirme que ces témoignages permettent d'« éclairer les expériences vécues par des groupes peu documentés »." },
     { type: "qcm", question: "La conférencière affirme que l'histoire urbaine se limite à l'étude des monuments.", choix: ["Vrai", "Faux"], r: 1,
       e: "Faux. Elle déclare : « l'histoire urbaine ne se limite pas à l'étude des monuments »." }
