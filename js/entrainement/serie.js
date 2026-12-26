@@ -94,6 +94,7 @@
 
     function afficherItem() {
       surligner(S, null);
+      montrerTexteAudio(audioAbsent); // le texte se referme à chaque question, sauf si l'audio est introuvable
       var zone = document.getElementById("zone");
       if (n >= items.length) return fin();
       var it = items[n], type = E.types[it.type];
@@ -123,8 +124,7 @@
           (surligner(S, it) ? '<p><button type="button" class="secondaire" id="voir-phrase">' + E.bilingue("voirPhrase") + "</button></p>" : "");
         var voirPhrase = document.getElementById("voir-phrase");
         if (voirPhrase) voirPhrase.addEventListener("click", function () {
-          var texteCache = document.querySelector(".script-audio");
-          if (texteCache) texteCache.hidden = false;
+          montrerTexteAudio(true);
           document.querySelector(".document-entr mark").scrollIntoView({ behavior: "smooth", block: "center" });
         });
         this.parentNode.innerHTML = '<button type="button" id="suivant">' + E.bilingue("suivant") + "</button>";
@@ -141,8 +141,7 @@
         '<div class="actions" style="justify-content:center"><button type="button" id="encore">' + E.bilingue("recommencer") + "</button>" +
         boutonRetour(S) + "</div></div>";
       document.getElementById("encore").addEventListener("click", function () { n = 0; score = 0; afficherItem(); });
-      var s = document.querySelector(".script-audio");
-      if (s) s.hidden = false;
+      montrerTexteAudio(true);
     }
   }
 
@@ -211,6 +210,7 @@
     }
     if (S.audio) {
       var voix = "speechSynthesis" in window && window.SpeechSynthesisUtterance;
+      if (!voix) audioAbsent = true;
       return '<div class="document-entr"><h3>' + esc(S.audio.titre || "Audio") + "</h3>" +
         (voix ? '<p><button type="button" id="ecouter">' + E.bilingue("ecouter") + '</button></p>' +
                 '<p class="aide">Voix de synthèse du navigateur, en attendant les vrais enregistrements. Vous pouvez réécouter autant de fois que vous voulez.</p>'
@@ -220,6 +220,17 @@
         S.audio.script.map(function (l) { return "<p>" + esc(l) + "</p>"; }).join("") + "</div></div>";
     }
     return "";
+  }
+  // Bouton « Voir / Cacher le texte de l'audio » : seule cette fonction ouvre ou ferme le texte,
+  // pour que le libellé du bouton soit toujours le bon.
+  var audioAbsent = false;
+  function montrerTexteAudio(oui) {
+    var texte = document.querySelector(".script-audio"), bouton = document.getElementById("voir-script");
+    if (!texte || !bouton) return;
+    texte.hidden = !oui;
+    // Si le navigateur a encore l'ancien moteur.js en mémoire, le libellé « Cacher » n'existe pas : on garde « Voir ».
+    bouton.innerHTML = E.bilingue(oui && E.TEXTES.cacherTexteAudio ? "cacherTexteAudio" : "texteAudio");
+    bouton.setAttribute("aria-expanded", String(oui));
   }
   function brancherAudio(S) {
     var b = document.getElementById("ecouter");
@@ -236,12 +247,14 @@
     });
     var lecteur = document.getElementById("lecteur");
     if (lecteur) lecteur.addEventListener("error", function () {
-      // Fichier introuvable : on prévient et on donne le texte tout de suite.
+      // Fichier introuvable : on prévient et on ouvre le texte tout de suite (il reste ouvert aux questions suivantes).
+      audioAbsent = true;
       document.getElementById("audio-erreur").hidden = false;
       document.getElementById("voir-script").disabled = false;
+      montrerTexteAudio(true);
     });
     var v = document.getElementById("voir-script");
-    if (v) v.addEventListener("click", function () { document.querySelector(".script-audio").hidden = false; });
+    if (v) v.addEventListener("click", function () { montrerTexteAudio(document.querySelector(".script-audio").hidden); });
   }
 
   // ---------- Liste de points à cocher soi-même ----------
