@@ -1,6 +1,5 @@
 // DELF B1 – Compréhension des écrits – Sujet 1 (examen blanc).
-// EN COURS (branche de test) : exercices 1 et 2 au nouveau format (8 + 8 = 16 points).
-// Le total reviendra à 25 avec l'exercice 3 (9 points).
+// 3 exercices : 8 + 8 + 9 = 25 points.
 //
 // Exercice 1 : généré par script à partir du fichier du propriétaire (B1_CE_exercice1_FINAL_v1.txt), textes recopiés tels quels.
 // « format: "tableau" » : 4 critères (« criteres »), et pour chaque annonce un tableau OUI / NON (une question par ligne, 0,5 point).
@@ -9,6 +8,12 @@
 // Exercice 2 : généré par script à partir du fichier du propriétaire (B1_CE_exercice2.txt), textes recopiés tels quels,
 // avec un mot ajouté par le propriétaire (« je rentrais parfois tard, après… », texte et preuve de la question 3).
 // Consigne validée par le propriétaire (absente du fichier). Vrai / Faux : 2 choix, sans lettres.
+//
+// Exercice 3 : généré par script à partir du fichier du propriétaire (B1_CE_exercice3.txt), textes recopiés tels quels, sauf
+// 3 changements validés par le propriétaire : question 4 reformulée (« À quoi voit-on que… »), titre sans majuscules,
+// ligne « Vrai ou faux ? » ajoutée aux questions 5 et 7.
+//
+// Exercices 2 et 3 :
 // Seul ajout : <span data-s="qN">…</span> autour de la preuve de la question N, surlignée à la correction.
 // « titreAffiche » : le titre affiché. « consigne » : un paragraphe par ligne. « precision » : ligne sous la question.
 window.SUJET_B1_COMPREHENSION_ECRITS = {
@@ -351,6 +356,112 @@ window.SUJET_B1_COMPREHENSION_ECRITS = {
      ],
      "r": 1,
      "p": 1.5
+    }
+   ]
+  },
+  {
+   "titre": "Exercice 3",
+   "points": 9,
+   "consigne": "Lisez l’article puis répondez aux questions en choisissant la bonne réponse ou en indiquant si les affirmations sont vraies ou fausses.",
+   "documents": [
+    {
+     "id": "d1",
+     "titre": "Le télétravail : plus de liberté, mais à quel prix ?",
+     "titreAffiche": "Le télétravail : plus de liberté, mais à quel prix ?",
+     "html": "<p>Depuis quelques années, le télétravail occupe une place de plus en plus importante dans le monde professionnel. <span data-s=\"q1\">De nombreux salariés peuvent désormais exercer leur activité depuis leur domicile, au lieu de se rendre chaque jour dans les locaux de leur entreprise.</span> Cette organisation, qui s’est développée rapidement, transforme les habitudes de travail. Elle présente des avantages réels, mais elle soulève aussi plusieurs difficultés.</p><p>Le premier avantage souvent cité est le temps gagné sur les déplacements. Dans les grandes villes, certains employés passent parfois plusieurs heures par semaine dans les transports. <span data-s=\"q2\">En travaillant chez eux, ils peuvent utiliser ce temps pour se reposer, préparer les repas ou pratiquer une activité personnelle.</span> Le télétravail permet également une meilleure organisation de la journée. Par exemple, certains salariés peuvent commencer plus tôt et terminer leur travail avant l’heure habituelle, à condition de respecter leurs horaires et leurs missions. Cette souplesse peut améliorer leur qualité de vie.</p><p>Cependant, travailler chez soi ne signifie pas forcément travailler dans de meilleures conditions. <span data-s=\"q3\">Tout le monde ne possède pas une pièce calme ou un bureau adapté.</span> Dans un petit appartement, il peut être difficile de se concentrer lorsque d’autres personnes sont présentes. Les interruptions sont parfois nombreuses, notamment pour les parents qui doivent aussi s’occuper de leurs enfants. De plus, certains employés ont du mal à séparer leur vie professionnelle de leur vie privée. <span data-s=\"q4\">Ils consultent leurs messages après le dîner ou continuent à travailler alors que leur journée devrait être terminée.</span></p><p>Une autre difficulté concerne les relations avec les collègues. Au bureau, les échanges ont souvent lieu naturellement, pendant une pause ou au moment de résoudre un problème. À distance, les contacts passent davantage par les messages et les réunions en ligne. <span data-s=\"q5\">Ces outils sont pratiques, mais ils ne remplacent pas toujours une conversation directe.</span> Certains salariés peuvent alors se sentir isolés ou avoir l’impression de moins participer à la vie de leur équipe.</p><p>Pourtant, il serait injuste de considérer le télétravail comme une mauvaise solution. Son efficacité dépend surtout de la manière dont il est organisé. <span data-s=\"q6\">Les entreprises doivent fixer des règles claires, respecter le temps de repos et maintenir des moments de rencontre entre collègues.</span> De leur côté, les salariés doivent apprendre à organiser leur journée et à s’accorder de vraies pauses.</p><p>Le télétravail n’est donc ni une solution parfaite ni un problème en soi. <span data-s=\"q7\">Il peut être bénéfique lorsqu’il répond aux besoins des salariés et qu’il s’accompagne d’une organisation équilibrée.</span></p>"
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "doc": "d1",
+     "s": "q1",
+     "q": "Qu’est-ce qui change pour de nombreux salariés ?",
+     "choix": [
+      "Leurs entreprises ont fermé la plupart de leurs bureaux.",
+      "Ils choisissent désormais eux-mêmes leurs missions.",
+      "Ils ne sont plus obligés d’aller chaque jour au bureau."
+     ],
+     "r": 2,
+     "p": 1
+    },
+    {
+     "n": 2,
+     "doc": "d1",
+     "s": "q2",
+     "q": "Quel avantage les salariés peuvent-ils tirer de la réduction des déplacements ?",
+     "choix": [
+      "Ils disposent de davantage de moments pour eux.",
+      "Ils peuvent travailler moins d’heures chaque semaine.",
+      "Ils peuvent dépenser moins d’argent pour leurs repas."
+     ],
+     "r": 0,
+     "p": 1.5
+    },
+    {
+     "n": 3,
+     "doc": "d1",
+     "s": "q3",
+     "q": "Quelle difficulté peut rencontrer une personne qui travaille chez elle ?",
+     "choix": [
+      "Elle se laisse souvent distraire par ses loisirs.",
+      "Son logement ne permet pas toujours de travailler tranquillement.",
+      "Elle doit commencer plus tôt que ses collègues."
+     ],
+     "r": 1,
+     "p": 1.5
+    },
+    {
+     "n": 4,
+     "doc": "d1",
+     "s": "q4",
+     "q": "À quoi voit-on que certains salariés ont du mal à séparer leur travail de leur vie personnelle ?",
+     "choix": [
+      "Leurs collègues les appellent souvent pendant leurs congés.",
+      "Leur entreprise exige qu’ils restent disponibles le soir.",
+      "Leur activité professionnelle déborde sur leurs soirées."
+     ],
+     "r": 2,
+     "p": 1.5
+    },
+    {
+     "n": 5,
+     "doc": "d1",
+     "s": "q5",
+     "q": "Les messages et les réunions en ligne ne permettent pas toujours d’échanger aussi bien qu’en face à face.",
+     "precision": "Vrai ou faux ?",
+     "choix": [
+      "Vrai",
+      "Faux"
+     ],
+     "r": 0,
+     "p": 1
+    },
+    {
+     "n": 6,
+     "doc": "d1",
+     "s": "q6",
+     "q": "Selon l’article, que devraient notamment faire les entreprises ?",
+     "choix": [
+      "Veiller à ce que chacun puisse se reposer et voir son équipe.",
+      "Obliger les salariés à prendre leurs pauses au bureau.",
+      "Installer un bureau au domicile de chaque salarié."
+     ],
+     "r": 0,
+     "p": 1.5
+    },
+    {
+     "n": 7,
+     "doc": "d1",
+     "s": "q7",
+     "q": "Pour l’auteur, le télétravail pose trop de problèmes pour être une bonne solution.",
+     "precision": "Vrai ou faux ?",
+     "choix": [
+      "Vrai",
+      "Faux"
+     ],
+     "r": 1,
+     "p": 1
     }
    ]
   }
