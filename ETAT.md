@@ -48,7 +48,7 @@ Bouton « Voir / Cacher le texte de l'audio », en ligne depuis le 26/12/2026 : 
 
 | # | Rubrique | A1 | A2 | B1 | B2 | C1 | C2 |
 |---|---|---|---|---|---|---|---|
-| 1 | Compréhension écrite | 5 séries | 7 séries | 5 séries | 4 séries | 5 séries | 4 séries |
+| 1 | Compréhension écrite | 5 séries | 7 séries | 6 séries | 4 séries | 5 séries | 4 séries |
 | 2 | Compréhension orale | 5 séries + 3 objets cités (audios) | 2 séries (audios) | 7 dialogues (audios) | 6 séries (audios) | 5 séries (audios) | 4 séries (audios) |
 | 3 | Écouter et lire | 5 textes | 10 textes | 5 textes | 5 textes | 5 textes | bientôt |
 | 4 | Vocabulaire | 5 séries | 1 série | 5 séries | 5 séries | 5 séries | 5 séries |
@@ -59,6 +59,8 @@ Bouton « Voir / Cacher le texte de l'audio », en ligne depuis le 26/12/2026 : 
 | 9 | Production orale | lien vers les examens blancs A1 | bientôt | 5 sujets (minuteur) | 6 sujets (minuteur, débat avec l'IA) | 6 sujets (minuteur, débat avec l'IA) | 6 sujets (minuteur, débat avec l'IA) |
 
 B1 : les 9 rubriques sont ouvertes (plus de carte grise). Scores dans delf-entrainement (« b1-ecoute-01 », « b1-vocabulaire-01 », « b1-lecture-01 »…) ; brouillons de production écrite aussi (« b1-ecrire-01 »…). La production orale n'enregistre rien.
+
+B1 « Compréhension écrite », série 6 (lecture-06, « Apprendre à nager à l’âge adulte : un nouveau départ »), en ligne depuis le 26/12/2026 : texte de l'ancien exercice 2 de l'examen blanc B1 (environ 500 mots, plus long que les autres séries), 7 nouvelles questions.
 
 B1 Grammaire : négation, comparaison, pronoms compléments, pronoms relatifs, connecteurs logiques. B1 Conjugaison : 7 séries, dont grammaire-02 et grammaire-05 (déplacées de la grammaire ; noms de fichiers gardés pour garder les scores des élèves).
 
@@ -141,6 +143,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Faire relire par un professeur de français le prompt « Débattre avec l'IA » C1 (data/entrainement/c1/prompt_debat.js), écrit par l'IA : niveau de langue, exigence des objections, consignes du bilan. Points à trancher : nombre d'objections (12), à confirmer selon l'usage ; un seul document au lieu d'un dossier, simplification à valider. À noter : le bilan est fait par une IA, il n'est pas officiel.
 - Textes C2 à faire relire par un professeur : les 4 textes et les 20 questions de compréhension écrite C2 (entraînement, data/entrainement/c2/lecture-01.js à 04.js), écrits par l'IA, et la consigne reprise du C1 (traduction par l'IA). À noter : les textes 3 et 4 sont plus courts (environ 300 mots) que ceux du C1.
 - Faire relire les traductions du bouton « Cacher le texte de l'audio » (en, zh, vi, écrites par l'IA, dans js/entrainement/moteur.js).
+- Faire relire par un professeur de français la série 6 de compréhension écrite B1 (entraînement, data/entrainement/b1/lecture-06.js) : le texte, les 7 questions et les explications.
 - Faire relire par un professeur de français le nouvel examen blanc B1 de compréhension des écrits (data/b1/comprehension_ecrits_01.js, 3 exercices). Points à trancher : exercice 2, question 6, la preuve affichée est « Cependant, je ne considère pas cette jeune personne comme une aide à domicile. », une autre phrase montre peut-être mieux la réponse : « Il ne faut donc pas attendre d’elle qu’elle soit toujours présente ou qu’elle s’occupe de toutes les tâches de la maison. » ; exercice 3, question 7, la preuve affichée est « Il peut être bénéfique lorsqu’il répond aux besoins des salariés et qu’il s’accompagne d’une organisation équilibrée. », une autre phrase est plus directe : « Pourtant, il serait injuste de considérer le télétravail comme une mauvaise solution. » ; exercice 3, question 4, reformulée (« À quoi voit-on que… »).
 - Compréhension orale C2 à faire relire par un professeur : les 4 textes et les 20 questions (entraînement, data/entrainement/c2/ecoute-01.js à 04.js) et la consigne reprise du C1 (traduction par l'IA). À relire en priorité, car reformulées : série 2, question 4 (la question : « Quelle réserve l'homme formule-t-il à propos de l'avis des habitants ? ») et série 4, question 4 (le choix A, bonne réponse : « La différence entre l'importance d'une sollicitation et l'urgence d'y répondre. »).
 - Vocabulaire C2 à faire relire par un professeur : les 30 questions (entraînement, data/entrainement/c2/vocabulaire-01.js à 05.js), écrites par l'IA, et la consigne reprise du C1 (traduction par l'IA).
