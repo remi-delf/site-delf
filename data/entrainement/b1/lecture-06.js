@@ -4,6 +4,7 @@
 // « Vrai ou Faux ? » écrit à la fin de la question comme dans les autres séries).
 // Dans le texte, chaque \n est un nouveau paragraphe. À faire relire par un professeur de français.
 // Rubrique et consigne reprises telles quelles de la série 5 (traduction par l'IA, à faire relire).
+// Bonne réponse de la question 7 reformulée (validée par le propriétaire) : elle ne recopie plus le texte. À faire relire.
 window.SERIE = {
   rubrique: {"fr": "Compréhension écrite", "en": "Reading", "zh": "阅读理解", "vi": "Đọc hiểu"},
   titre: "Apprendre à nager à l’âge adulte : un nouveau départ",
@@ -22,7 +23,7 @@ window.SERIE = {
       e: "Un retour de la peur est possible et n’est pas un échec. « La responsable explique que ce n’est pas un échec »." },
     { type: "qcm", question: "Les aides de la municipalité permettent à tous ceux qui les demandent de suivre le cours. Vrai ou Faux ?", choix: ["Vrai", "Faux"], r: 1,
       e: "Certaines personnes restent sans aide. « elles ne couvrent pas toutes les demandes »." },
-    { type: "qcm", question: "Pour l’auteur, qu’est-ce qui compte avant tout ?", choix: ["Que les élèves deviennent capables de nager longtemps.", "Que les cours donnent des résultats le plus vite possible.", "Que chacun puisse aller dans l’eau sans se sentir en danger."], r: 2,
+    { type: "qcm", question: "Pour l’auteur, qu’est-ce qui compte avant tout ?", choix: ["Que les élèves deviennent capables de nager longtemps.", "Que les cours donnent des résultats le plus vite possible.", "Que chacun se sente rassuré quand il se baigne."], r: 2,
       e: "Le but n’est pas la performance, mais la sécurité de chacun. « permettre à tous de se sentir en sécurité »." }
   ]
 };

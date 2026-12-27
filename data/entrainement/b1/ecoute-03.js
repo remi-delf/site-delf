@@ -2,6 +2,7 @@
 // Généré par script : dialogue, questions, choix et explications recopiés tels quels (« Voix 1 » / « Voix 2 » gardés).
 // Titre : écrit par l'IA, validé par le propriétaire. Consigne reprise de l'A2 (traduction par l'IA, à faire relire).
 // Audio du propriétaire (b1_entr_oral_interview01.mp3).
+// Bonnes réponses des questions 3 et 4 reformulées (validées par le propriétaire) : elles ne recopient plus l'audio. À faire relire.
 window.SERIE = {
  "rubrique": {
   "fr": "Compréhension orale",
@@ -58,7 +59,7 @@ window.SERIE = {
    "question": "Pourquoi le projet a-t-il été créé ?",
    "choix": [
     "Les bibliothèques recherchaient de nouveaux employés pour l'été.",
-    "Des personnes avaient besoin d'aide avec le numérique.",
+    "Certains habitants avaient du mal avec les outils informatiques.",
     "Les bénévoles voulaient organiser des voyages à l'étranger."
    ],
    "r": 1,
@@ -68,7 +69,7 @@ window.SERIE = {
    "type": "qcm",
    "question": "Quel est le projet de l'association pour l'avenir ?",
    "choix": [
-    "Développer des ateliers dans des bibliothèques.",
+    "Proposer des activités dans des lieux de lecture.",
     "Ouvrir un centre de formation privé en ville.",
     "Organiser des cours dans les écoles de la région."
    ],

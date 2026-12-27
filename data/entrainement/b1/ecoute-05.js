@@ -2,6 +2,7 @@
 // Généré par script : dialogue, questions, choix et explications recopiés tels quels (« Voix 1 » / « Voix 2 » gardés).
 // Titre : écrit par l'IA, validé par le propriétaire. Consigne reprise de l'A2 (traduction par l'IA, à faire relire).
 // Audio du propriétaire (b1_entr_oral_interview03.mp3).
+// Bonnes réponses des questions 1 et 4 reformulées (validées par le propriétaire) : elles ne recopient plus l'audio. À faire relire.
 window.SERIE = {
  "rubrique": {
   "fr": "Compréhension orale",
@@ -39,7 +40,7 @@ window.SERIE = {
    "type": "qcm",
    "question": "Quel est le but de l'association « Échange Livres » ?",
    "choix": [
-    "Organiser des échanges gratuits de livres.",
+    "Faire circuler des livres sans rien payer.",
     "Vendre des livres d'occasion à prix réduit.",
     "Proposer des cours de lecture aux adultes."
    ],
@@ -73,7 +74,7 @@ window.SERIE = {
    "question": "Quel projet l'association souhaite-t-elle réaliser ?",
    "choix": [
     "Construire une nouvelle grande bibliothèque municipale.",
-    "Installer des boîtes à livres dans des quartiers.",
+    "Mettre de petites bibliothèques dans certaines rues.",
     "Organiser un festival du livre chaque année."
    ],
    "r": 1,

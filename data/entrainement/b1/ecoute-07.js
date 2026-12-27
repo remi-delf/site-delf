@@ -2,6 +2,7 @@
 // Généré par script : dialogue, questions, choix et explications recopiés tels quels (« Voix 1 » / « Voix 2 » gardés).
 // Titre : écrit par l'IA, validé par le propriétaire. Consigne reprise de l'A2 (traduction par l'IA, à faire relire).
 // Audio du propriétaire (b1_entr_oral_presentation03.mp3).
+// Bonne réponse de la question 4 reformulée (validée par le propriétaire) : elle ne recopie plus l'audio. À faire relire.
 window.SERIE = {
  "rubrique": {
   "fr": "Compréhension orale",
@@ -74,7 +75,7 @@ window.SERIE = {
    "choix": [
     "Ouvrir un magasin en ville et vendre des appareils d'occasion.",
     "Organiser des événements dans les écoles de la région.",
-    "Ouvrir un deuxième atelier et des formations en ligne."
+    "Avoir un second local et enseigner sur Internet."
    ],
    "r": 2,
    "e": "« Ouvrir un deuxième atelier et développer des formations en ligne. »"

@@ -2,6 +2,7 @@
 // Généré par script : dialogue, questions, choix et explications recopiés tels quels (« Voix 1 » / « Voix 2 » gardés).
 // Titre : écrit par l'IA, validé par le propriétaire. Consigne reprise de l'A2 (traduction par l'IA, à faire relire).
 // Audio du propriétaire (b1_entr_oral_conversation03.mp3).
+// Bonnes réponses des questions 1 et 3 reformulées (validées par le propriétaire) : elles ne recopient plus l'audio. À faire relire.
 window.SERIE = {
  "rubrique": {
   "fr": "Compréhension orale",
@@ -42,7 +43,7 @@ window.SERIE = {
    "question": "Où Florian a-t-il passé son week-end ?",
    "choix": [
     "Dans un village à la montagne.",
-    "Dans une petite ville près d'un lac.",
+    "Dans une ville tranquille, près d'un lac.",
     "Dans une grande ville au bord de la mer."
    ],
    "r": 1,
@@ -65,7 +66,7 @@ window.SERIE = {
    "choix": [
     "Un château et un jardin.",
     "Une exposition de photographies.",
-    "Un petit musée local."
+    "Un lieu culturel pas très grand."
    ],
    "r": 2,
    "e": "« Nous avons loué des vélos pour faire le tour du lac et nous avons visité un petit musée local. »"

@@ -2,6 +2,7 @@
 // Généré par script : dialogue, questions, choix et explications recopiés tels quels (« Voix 1 » / « Voix 2 » gardés).
 // Titre : écrit par l'IA, validé par le propriétaire. Consigne reprise de l'A2 (traduction par l'IA, à faire relire).
 // Audio du propriétaire (b1_entr_oral_interview02.mp3).
+// Bonnes réponses des questions 1 et 2 reformulées (validées par le propriétaire) : elles ne recopient plus l'audio. À faire relire.
 window.SERIE = {
  "rubrique": {
   "fr": "Compréhension orale",
@@ -47,7 +48,7 @@ window.SERIE = {
    "choix": [
     "Installer des panneaux solaires sur les toits des immeubles.",
     "Construire de nouveaux immeubles écologiques.",
-    "Créer de petits jardins sur les toits des immeubles."
+    "Faire pousser des plantes en haut des bâtiments."
    ],
    "r": 2,
    "e": "« Notre association aide les habitants à créer de petits jardins sur les toits de certains immeubles de la ville. »"
@@ -56,7 +57,7 @@ window.SERIE = {
    "type": "qcm",
    "question": "Quel est l'objectif principal de l'association ?",
    "choix": [
-    "Améliorer le cadre de vie des habitants.",
+    "Rendre la ville plus agréable à vivre.",
     "Construire des logements pour les familles.",
     "Organiser des concours entre les habitants."
    ],

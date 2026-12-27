@@ -2,6 +2,7 @@
 // Généré par script : dialogue, questions, choix et explications recopiés tels quels (« Voix 1 » / « Voix 2 » gardés).
 // Titre : écrit par l'IA, validé par le propriétaire. Consigne reprise de l'A2 (traduction par l'IA, à faire relire).
 // Audio du propriétaire (b1_entr_oral_presentation02.mp3).
+// Bonnes réponses des questions 1, 2 et 4 reformulées (validées par le propriétaire) : elles ne recopient plus l'audio. À faire relire.
 window.SERIE = {
  "rubrique": {
   "fr": "Compréhension orale",
@@ -39,7 +40,7 @@ window.SERIE = {
    "type": "qcm",
    "question": "Quel est le principe du projet « Zéro Perte » ?",
    "choix": [
-    "Redistribuer des invendus encore consommables.",
+    "Sauver des aliments non vendus mais toujours bons.",
     "Distribuer des repas gratuits dans les écoles.",
     "Vendre des produits alimentaires moins chers."
    ],
@@ -52,7 +53,7 @@ window.SERIE = {
    "choix": [
     "Aux restaurants et aux grandes entreprises locales.",
     "Aux touristes et aux étudiants étrangers.",
-    "Aux associations et aux habitants à petit budget."
+    "Aux organisations d'entraide et aux familles modestes."
    ],
    "r": 2,
    "e": "« Nous les redistribuons à des associations et à des habitants à petit budget. »"
@@ -72,7 +73,7 @@ window.SERIE = {
    "type": "qcm",
    "question": "Quel nouveau projet souhaite développer l'association ?",
    "choix": [
-    "Créer une application mobile d'information.",
+    "Proposer un outil d'information sur téléphone.",
     "Ouvrir un nouveau magasin alimentaire en ville.",
     "Organiser des marchés locaux chaque semaine."
    ],

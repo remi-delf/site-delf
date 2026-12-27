@@ -2,6 +2,7 @@
 // Généré par script à partir du fichier du propriétaire (textes, questions, choix et explications recopiés tels quels).
 // Dans le texte, chaque \n est un retour à la ligne (courriers : objet, salutation, signature).
 // Rubrique et consigne reprises telles quelles de l'A1 (traduction par l'IA, à faire relire).
+// Bonne réponse de la question 3 reformulée (validée par le propriétaire) : elle ne recopie plus le texte. À faire relire.
 window.SERIE = {
   rubrique: {"fr": "Compréhension écrite", "en": "Reading", "zh": "阅读理解", "vi": "Đọc hiểu"},
   titre: "Lettre de motivation pour un emploi d’été",
@@ -12,7 +13,7 @@ window.SERIE = {
       e: "Lucas écrit : « je souhaite postuler à l’emploi d’assistant dans votre magasin »." },
     { type: "qcm", question: "Où Lucas a-t-il travaillé l’année dernière ?", choix: ["Dans une librairie", "Dans une boulangerie", "Dans un supermarché"], r: 0,
       e: "Le texte précise : « j’ai travaillé dans une librairie »." },
-    { type: "qcm", question: "Quelle qualité Lucas met-il en avant ?", choix: ["Il parle plusieurs langues", "Il connaît bien l’informatique", "Il est à l’aise avec le public"], r: 2,
+    { type: "qcm", question: "Quelle qualité Lucas met-il en avant ?", choix: ["Il parle plusieurs langues", "Il connaît bien l’informatique", "Il parle facilement avec les gens"], r: 2,
       e: "Lucas indique : « Je suis sérieux, ponctuel et à l’aise avec le public »." },
     { type: "qcm", question: "Lucas est disponible pour un entretien. Vrai ou Faux ?", choix: ["Vrai", "Faux"], r: 0,
       e: "Il écrit : « Je reste disponible pour un entretien à votre convenance »." }
