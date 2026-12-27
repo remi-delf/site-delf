@@ -120,6 +120,11 @@ a.carte-rubrique:hover { border-color: var(--blue); background: var(--blue-soft)
 .phrases-utiles li { margin: 4px 0; }
 .minuteur { font-size: 36px; font-weight: bold; color: var(--blue); font-variant-numeric: tabular-nums; text-align: center; }
 .redaction textarea { font-size: 17px; background: var(--card); }
+/* Dossier de documents (production écrite C2) : blocs à ouvrir ou fermer. */
+.document-dossier { margin-top: 10px; }
+.document-dossier summary { cursor: pointer; font-weight: 700; line-height: 1.4; }
+.document-dossier p { margin: 10px 0 0; }
+.note-dossier { margin: 0 0 10px; }
 .compteur-entr { color: var(--muted); font-size: 15px; text-align: right; margin: 4px 0 0; }
 .compteur-entr.assez { color: var(--ok); font-weight: bold; }
 .fin-serie { text-align: center; }

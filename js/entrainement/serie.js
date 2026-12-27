@@ -265,10 +265,19 @@
   }
 
   // ---------- Production écrite ----------
+  // Dossier (facultatif, C2) : R.documents = [{ titre, texte }], affichés dans des blocs à ouvrir ou fermer ; R.noteDocuments = phrase au-dessus.
+  function dossierHtml(R) {
+    if (!R.documents) return "";
+    return "<h2>Documents</h2>" + (R.noteDocuments ? '<p class="note-dossier">' + esc(E.fr(R.noteDocuments)) + " " + E.spanTraduction(R.noteDocuments) + "</p>" : "") +
+      R.documents.map(function (d, i) {
+        return '<details class="carte document-dossier"><summary>Document ' + (i + 1) + " : " + esc(d.titre) + "</summary>" +
+          d.texte.split("\n").map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + "</details>";
+      }).join("") + "<h2>Votre texte</h2>";
+  }
   function redaction(S) {
     var R = S.redaction, min = R.minimum || 60;
-    app.innerHTML = entete(S) +
-      '<div class="carte redaction"><textarea id="texte" rows="10" placeholder="Écrivez votre texte ici…"></textarea>' +
+    app.innerHTML = entete(S) + dossierHtml(R) +
+      '<div class="carte redaction"><textarea id="texte" rows="' + (R.documents ? 18 : 10) + '" placeholder="Écrivez votre texte ici…"></textarea>' +
       '<p class="compteur-entr" id="compteur"></p>' +
       '<div class="actions"><button type="button" id="sauver">' + E.bilingue("sauver") + '</button></div><p id="msg" aria-live="polite"></p></div>' +
       '<h2>' + E.bilingue("corrigerTitre") + '</h2><div class="carte"><ol class="etapes">' +
@@ -294,22 +303,50 @@
     compter();
     document.getElementById("sauver").addEventListener("click", function () {
       E.garderBrouillon(cleScore, zone.value);
+      dernier = zone.value; plusLong = dernier.length;
       document.getElementById("msg").innerHTML = '<span class="ok">✔ ' + E.bilingue("sauve") + "</span>";
     });
+
+    // ----- Sauvegarde automatique (seulement les sujets avec un dossier : textes longs) -----
+    // Même brouillon que le bouton. Elle n'efface jamais un brouillon : rien n'est gardé si la zone est vide,
+    // si le texte est devenu beaucoup plus court, ou si le brouillon a changé dans un autre onglet. Dans ces cas, seul le bouton remplace.
+    // plusLong : la plus grande longueur gardée depuis l'ouverture ou depuis le dernier appui sur le bouton (suppressions petit à petit).
+    var dernier = zone.value, plusLong = dernier.length, attente = null;
+    function message(html) { var m = document.getElementById("msg"); if (m.dataset.auto !== html || !m.innerHTML) { m.innerHTML = html; m.dataset.auto = html; } }
+    function sauverSeul() {
+      clearTimeout(attente);
+      var v = zone.value;
+      if (v === dernier) return;
+      var pourquoi = E.lireBrouillon(cleScore) !== dernier ? "Le brouillon a changé dans un autre onglet."
+        : !v.trim() ? "La zone de texte est vide."
+        : v.length < plusLong / 2 ? "Votre texte est beaucoup plus court que le brouillon." : "";
+      if (pourquoi) return message('<span class="ko">' + pourquoi + " L'ancien brouillon est gardé. Pour le remplacer, touchez « Sauvegarder le brouillon ».</span>");
+      E.garderBrouillon(cleScore, v);
+      if (E.lireBrouillon(cleScore) !== v) return message('<span class="ko">La sauvegarde automatique ne marche pas sur cet appareil. Copiez votre texte ailleurs pour ne pas le perdre.</span>');
+      dernier = v;
+      plusLong = Math.max(plusLong, v.length);
+      message('<span class="ok">✔ ' + E.bilingue("sauve") + "</span>");
+    }
+    if (R.documents) {
+      zone.addEventListener("input", function () { clearTimeout(attente); attente = setTimeout(sauverSeul, 1000); });
+      window.addEventListener("pagehide", sauverSeul);
+      document.addEventListener("visibilitychange", function () { if (document.hidden) sauverSeul(); });
+    }
 
     // ----- Correction par une IA (même mécanisme que l'examen blanc : on copie une consigne) -----
     function nbMots() { return zone.value.split(/\s+/).filter(function (w) { return /[0-9A-Za-zÀ-ÿœŒ]/.test(w); }).length; }
     function prompt() {
       var nom = NOMS_LANGUES[E.langue()];
       var valeurs = {
+        "{{DOCUMENTS}}": (R.documents || []).map(function (d, i) { return "Document " + (i + 1) + " : " + d.titre + "\n" + d.texte; }).join("\n\n"),
         "{{CONSIGNE}}": E.fr(S.consigne), "{{MINIMUM}}": String(min),
         "{{MOTS}}": String(nbMots()), "{{TEXTE}}": zone.value.trim(),
         "{{LANGUE}}": nom ? " Pour chaque explication (corrections, notes et conseils), écris d'abord en français, puis donne la même explication en " + nom + ", pour que je comprenne bien." : ""
       };
       // split/join : le texte de l'élève est recopié tel quel, même avec des caractères comme « $ ».
-      // Prompt selon le niveau : A1 = PROMPT_REDACTION_ENTR_A1, A2 = PROMPT_REDACTION_ENTR, B1 = PROMPT_REDACTION_ENTR_B1, B2 = PROMPT_REDACTION_ENTR_B2.
+      // Prompt selon le niveau : A1 = PROMPT_REDACTION_ENTR_A1, A2 = PROMPT_REDACTION_ENTR, B1 = PROMPT_REDACTION_ENTR_B1, B2 = PROMPT_REDACTION_ENTR_B2, C2 = PROMPT_REDACTION_ENTR_C2.
       // Autre niveau (C1…) : aucun prompt (message d'erreur, rien n'est copié). Jamais le prompt d'un autre niveau.
-      var resultat = niveau === "a1" ? window.PROMPT_REDACTION_ENTR_A1 : niveau === "a2" ? window.PROMPT_REDACTION_ENTR : niveau === "b1" ? window.PROMPT_REDACTION_ENTR_B1 : niveau === "b2" ? window.PROMPT_REDACTION_ENTR_B2 : "";
+      var resultat = niveau === "a1" ? window.PROMPT_REDACTION_ENTR_A1 : niveau === "a2" ? window.PROMPT_REDACTION_ENTR : niveau === "b1" ? window.PROMPT_REDACTION_ENTR_B1 : niveau === "b2" ? window.PROMPT_REDACTION_ENTR_B2 : niveau === "c2" ? window.PROMPT_REDACTION_ENTR_C2 : "";
       if (typeof resultat !== "string" || !resultat) return "";
       Object.keys(valeurs).forEach(function (cle) { resultat = resultat.split(cle).join(valeurs[cle]); });
       return resultat;

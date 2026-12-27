@@ -277,9 +277,14 @@
     var R2 = S.redaction, min = R2.minimum;
     if (!(min > 0)) { erreur(ou, "minimum de mots absent"); return; }
     var fr = typeof S.consigne === "string" ? S.consigne : (S.consigne || {}).fr || "";
-    var m = fr.match(/\((\d+) mots minimum\)/);
-    if (!m) avert(ou, "la consigne n'indique pas « (" + min + " mots minimum) »");
+    var m = fr.match(/(\d+) mots minimum/);
+    if (!m) avert(ou, "la consigne n'indique pas « " + min + " mots minimum »");
     else if (+m[1] !== min) avert(ou, "minimum différent : " + m[1] + " mots dans la consigne, " + min + " dans le réglage");
+    if (R2.noteDocuments) traductions(R2.noteDocuments, ou, "phrase sur le dossier");
+    if (R2.documents) {
+      if (!Array.isArray(R2.documents) || !R2.documents.length) erreur(ou, "dossier sans document");
+      else R2.documents.forEach(function (d, i) { if (vide(d.titre)) erreur(ou, "document n° " + (i + 1) + " sans titre"); if (vide(d.texte)) erreur(ou, "document n° " + (i + 1) + " vide"); });
+    }
     var pts = R2.points || [];
     if (!pts.length) erreur(ou, "aucun point à vérifier");
     pts.forEach(function (p, i) { traductions(p, ou, "point à vérifier n° " + (i + 1)); });
@@ -357,6 +362,7 @@
     prompt(await charger("data/entrainement/a2/prompt_redaction.js", "PROMPT_REDACTION_ENTR"), "Entraînement A2 · prompt production écrite", cases("CONSIGNE LANGUE MINIMUM MOTS TEXTE"));
     prompt(await charger("data/entrainement/a1/prompt_redaction.js", "PROMPT_REDACTION_ENTR_A1"), "Entraînement A1 · prompt production écrite", cases("CONSIGNE LANGUE MINIMUM MOTS TEXTE"));
     prompt(await charger("data/entrainement/b1/prompt_redaction.js", "PROMPT_REDACTION_ENTR_B1"), "Entraînement B1 · prompt production écrite", cases("CONSIGNE LANGUE MINIMUM MOTS TEXTE"));
+    prompt(await charger("data/entrainement/c2/prompt_redaction.js", "PROMPT_REDACTION_ENTR_C2"), "Entraînement C2 · prompt production écrite", cases("CONSIGNE DOCUMENTS LANGUE MINIMUM MOTS TEXTE"));
     prompt(await charger("data/entrainement/b2/prompt_debat.js", "PROMPT_DEBAT_ENTR_B2"), "Entraînement B2 · prompt débat (production orale)", cases("DOCUMENT LANGUE PROBLEMATIQUE SITUATION TITRE"));
     prompt(await charger("data/entrainement/c1/prompt_debat.js", "PROMPT_DEBAT_ENTR_C1"), "Entraînement C1 · prompt débat (production orale)", cases("DOCUMENT LANGUE PROBLEMATIQUE SITUATION TITRE"));
     prompt(await charger("data/entrainement/c2/prompt_debat.js", "PROMPT_DEBAT_ENTR_C2"), "Entraînement C2 · prompt débat (production orale)", cases("DOCUMENT LANGUE PROBLEMATIQUE SITUATION TITRE"));
