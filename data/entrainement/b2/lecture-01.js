@@ -3,6 +3,7 @@
 // Questions et choix écrits par le propriétaire. Explications écrites par l'IA (citations vérifiées par script) : à relire.
 // Dans le texte, chaque \n est un nouveau paragraphe.
 // Rubrique et consigne reprises telles quelles du B1 (traduction par l'IA, à faire relire).
+// Bonnes réponses des questions 2 et 6 reformulées (validées par le propriétaire) : elles ne recopient plus le texte. À faire relire.
 window.SERIE = {
   rubrique: {"fr": "Compréhension écrite", "en": "Reading", "zh": "阅读理解", "vi": "Đọc hiểu"},
   titre: "L'agriculture en ville",
@@ -11,7 +12,7 @@ window.SERIE = {
   items: [
     { type: "qcm", question: "Quel est le but de l'article ?", choix: ["Montrer l'échec des fermes souterraines", "Prouver que les grandes villes peuvent se nourrir seules", "Présenter les atouts et les limites de l'agriculture en ville"], r: 2,
       e: "Le texte présente d'abord des « bénéfices multiples », puis invite à « nuancer cet enthousiasme »." },
-    { type: "qcm", question: "Quel avantage écologique est cité ?", choix: ["Lutter contre les îlots de chaleur", "Faire baisser le prix des terrains", "Supprimer la pollution des sols"], r: 0,
+    { type: "qcm", question: "Quel avantage écologique est cité ?", choix: ["Rafraîchir les endroits trop chauds", "Faire baisser le prix des terrains", "Supprimer la pollution des sols"], r: 0,
       e: "Le texte dit : « ces espaces cultivés permettent de lutter contre les îlots de chaleur urbains »." },
     { type: "qcm", question: "Ces espaces créent du lien entre les habitants. Vrai ou Faux ?", choix: ["Vrai", "Faux"], r: 0,
       e: "Le texte dit : « ils recréent du lien entre des citadins souvent isolés »." },
@@ -19,7 +20,7 @@ window.SERIE = {
       e: "Le texte dit : « les rendements demeurent modestes et se limitent essentiellement aux herbes aromatiques, aux petits fruits ou aux légumes-feuilles »." },
     { type: "qcm", question: "Pourquoi les récoltes sont-elles souvent réservées aux personnes aisées ?", choix: ["Elles sont vendues seulement dans des magasins de luxe", "Le prix des terrains oblige à vendre cher", "Elles viennent de très loin"], r: 1,
       e: "Le texte dit : « le coût élevé du foncier en centre-ville contraint souvent les porteurs de projets à vendre leurs récoltes à des prix prohibitifs »." },
-    { type: "qcm", question: "Pourquoi la pollution est-elle un obstacle ?", choix: ["Elle empêche toute culture", "Elle fait fuir les insectes", "Elle impose des analyses coûteuses"], r: 2,
+    { type: "qcm", question: "Pourquoi la pollution est-elle un obstacle ?", choix: ["Elle empêche toute culture", "Elle fait fuir les insectes", "Elle exige des tests chers"], r: 2,
       e: "Le texte dit : « la question de la pollution des sols et de l'air urbain impose des analyses sanitaires coûteuses avant toute mise en culture »." },
     { type: "qcm", question: "Que signifie « des prix prohibitifs » ?", choix: ["Des prix aidés par la mairie", "Des prix si élevés qu'ils découragent l'achat", "Des prix qui changent selon les saisons"], r: 1,
       e: "Ces prix sont si élevés qu'ils réservent les produits « à une clientèle aisée »." }

@@ -4,6 +4,7 @@
 // Questions et choix écrits par le propriétaire. Explications écrites par l'IA (citations vérifiées par script) : à relire.
 // Dans le texte, chaque \n est un nouveau paragraphe.
 // Rubrique et consigne reprises telles quelles du B1 (traduction par l'IA, à faire relire).
+// Bonnes réponses des questions 5 et 6 reformulées (validées par le propriétaire) : elles ne recopient plus le texte. À faire relire.
 window.SERIE = {
   rubrique: {"fr": "Compréhension écrite", "en": "Reading", "zh": "阅读理解", "vi": "Đọc hiểu"},
   titre: "Les bibliothèques humaines",
@@ -18,9 +19,9 @@ window.SERIE = {
       e: "Le texte dit : « Née au Danemark au début des années 2000 lors d’un festival de musique »." },
     { type: "qcm", question: "On peut poser des questions délicates avec respect. Vrai ou Faux ?", choix: ["Vrai", "Faux"], r: 0,
       e: "Le texte dit que ce format « autorise toutes les questions, même les plus maladroites, à condition qu’elles soient posées avec bienveillance »." },
-    { type: "qcm", question: "Quelle différence avec une conférence ?", choix: ["On parle en tête-à-tête", "On regarde un film ensemble", "Les questions sont interdites"], r: 0,
+    { type: "qcm", question: "Quelle différence avec une conférence ?", choix: ["On échange seul à seul", "On regarde un film ensemble", "Les questions sont interdites"], r: 0,
       e: "Dans une conférence, « un expert s’adresse à un auditoire passif » ; ici, le format est « en tête-à-tête »." },
-    { type: "qcm", question: "Quelle limite est signalée ?", choix: ["L'entrée coûte trop cher", "Le public est souvent déjà ouvert", "Les écoles refusent de venir"], r: 1,
+    { type: "qcm", question: "Quelle limite est signalée ?", choix: ["L'entrée coûte trop cher", "Le public est souvent tolérant", "Les écoles refusent de venir"], r: 1,
       e: "Le texte dit : « le public qui franchit volontairement les portes d’une bibliothèque humaine est souvent déjà ouvert au dialogue »." },
     { type: "qcm", question: "Comment protège-t-on les bénévoles ?", choix: ["On les remplace par des experts", "On interdit les questions personnelles", "On leur apprend à poser des limites"], r: 2,
       e: "Le texte dit que les associations les forment désormais « à poser leurs limites »." }
