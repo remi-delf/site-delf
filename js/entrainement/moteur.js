@@ -76,6 +76,16 @@ window.Entr = (function () {
     debattre: { fr: "Débattre avec l'IA", en: "Debate with the AI", zh: "与人工智能辩论", vi: "Tranh luận với AI" },
     copierPrompt: { fr: "📋 Copier le prompt", en: "Copy the prompt", zh: "复制提示词", vi: "Sao chép câu lệnh" },
     aideDebat: { fr: "Copiez le prompt, collez-le dans une IA (Claude, ChatGPT…), puis parlez : elle vous contredit poliment.", en: "Copy the prompt, paste it into an AI (Claude, ChatGPT…), then speak: it will politely disagree with you.", zh: "复制提示词，粘贴到人工智能工具（Claude、ChatGPT 等）中，然后开始说：它会礼貌地反驳你。", vi: "Sao chép câu lệnh, dán vào một AI (Claude, ChatGPT…), rồi nói: AI sẽ phản biện bạn một cách lịch sự." },
+    // Production orale A2 : monologues et jeux de rôle (traductions par l'IA, à faire relire)
+    questionsAide: { fr: "Questions pour vous aider", en: "Questions to help you", zh: "帮助你的问题", vi: "Câu hỏi gợi ý" },
+    votreRole: { fr: "Votre rôle", en: "Your role", zh: "你的角色", vi: "Vai của bạn" },
+    vousDevez: { fr: "Vous devez", en: "You must", zh: "你需要", vi: "Bạn cần" },
+    vousObtenez: { fr: "Vous devez obtenir", en: "You must obtain", zh: "你需要得到", vi: "Bạn cần có được" },
+    exempleReponse: { fr: "Voir un exemple de réponse", en: "See a sample answer", zh: "查看回答示例", vi: "Xem câu trả lời mẫu" },
+    exempleDialogue: { fr: "Voir un exemple de dialogue", en: "See a sample dialogue", zh: "查看对话示例", vi: "Xem đoạn hội thoại mẫu" },
+    parlerIA: { fr: "S'entraîner avec l'IA", en: "Practise with the AI", zh: "与人工智能练习", vi: "Luyện tập với AI" },
+    aideMonologue: { fr: "Copiez le prompt, collez-le dans une IA (Claude, ChatGPT…), puis parlez : elle vous écoute et vous pose deux ou trois questions.", en: "Copy the prompt, paste it into an AI (Claude, ChatGPT…), then speak: it listens and asks you two or three questions.", zh: "复制提示词，粘贴到人工智能工具（Claude、ChatGPT 等）中，然后开始说：它会听你说，并问你两三个问题。", vi: "Sao chép câu lệnh, dán vào một AI (Claude, ChatGPT…), rồi nói: AI sẽ lắng nghe và hỏi bạn hai hoặc ba câu." },
+    aideJeu: { fr: "Copiez le prompt, collez-le dans une IA (Claude, ChatGPT…), puis parlez : elle joue l'autre personne.", en: "Copy the prompt, paste it into an AI (Claude, ChatGPT…), then speak: it plays the other person.", zh: "复制提示词，粘贴到人工智能工具（Claude、ChatGPT 等）中，然后开始说：它会扮演另一个人。", vi: "Sao chép câu lệnh, dán vào một AI (Claude, ChatGPT…), rồi nói: AI sẽ đóng vai người kia." },
     // « Écouter et lire » (traductions par l'IA, à faire relire)
     sansTexte: { fr: "1. Écouter d'abord sans le texte", en: "1. Listen first without the text", zh: "1. 先不看文字听", vi: "1. Nghe trước, không xem lời" },
     avecTexte: { fr: "2. Écouter avec le texte", en: "2. Listen with the text", zh: "2. 看着文字听", vi: "2. Nghe và xem lời" },

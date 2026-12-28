@@ -1,7 +1,7 @@
 // « Apprendre et s'entraîner », niveau A2 : les rubriques et leurs séries.
 // Pour ajouter une série : créer data/entrainement/a2/<id>.js, puis l'ajouter ici.
 // Toutes les séries listées ici sont validées par Rémi (28/11/2026).
-// Production orale : mise de côté pour l'instant (bientot: true = carte « Bientôt disponible », sans lien).
+// Production orale : 5 monologues et 5 jeux de rôle (« groupe » = petit titre dans la liste).
 // Traductions des titres faites par l'IA : à faire relire.
 window.LISTE_ENTRAINEMENT = {
   a2: [
@@ -41,6 +41,15 @@ window.LISTE_ENTRAINEMENT = {
     { titre: { fr: "Production écrite", en: "Writing", zh: "书面表达", vi: "Viết" },
       series: [{ id: "ecrire-01", titre: "Inviter un ami à dîner", libre: true }] },
     { titre: { fr: "Production orale", en: "Speaking", zh: "口语表达", vi: "Nói" },
-      bientot: true, series: [] }
+      series: [{ id: "parler-01", titre: "Mes loisirs", groupe: "Monologues", libre: true },
+               { id: "parler-02", titre: "Mon alimentation", groupe: "Monologues", libre: true },
+               { id: "parler-03", titre: "Mon quartier", groupe: "Monologues", libre: true },
+               { id: "parler-04", titre: "Un voyage ou un week-end", groupe: "Monologues", libre: true },
+               { id: "parler-05", titre: "Mes projets pour l'avenir", groupe: "Monologues", libre: true },
+               { id: "parler-06", titre: "Au restaurant", groupe: "Jeux de rôle", libre: true },
+               { id: "parler-07", titre: "À la gare", groupe: "Jeux de rôle", libre: true },
+               { id: "parler-08", titre: "Prendre rendez-vous chez le médecin", groupe: "Jeux de rôle", libre: true },
+               { id: "parler-09", titre: "Chercher un logement", groupe: "Jeux de rôle", libre: true },
+               { id: "parler-10", titre: "S'inscrire à un cours de sport", groupe: "Jeux de rôle", libre: true }] }
   ]
 };

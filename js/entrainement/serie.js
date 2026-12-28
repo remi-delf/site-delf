@@ -483,13 +483,35 @@
   // On copie une consigne, comme pour la production écrite. Aucun score, rien n'est enregistré.
   // Nombre d'objections annoncé sur la page : le même que dans le prompt du niveau.
   var OBJECTIONS_DEBAT = { b2: 8, c1: 12, c2: 8 };
-  function promptDebat() {
-    var t = window["PROMPT_DEBAT_ENTR_" + niveau.toUpperCase()];
+  // Sujet avec « exercice » ("monologue" ou "jeu", A2) : partie « S'entraîner avec l'IA », avec le texte
+  // window.PROMPT_PARLER_ENTR_A2_MONOLOGUE ou window.PROMPT_PARLER_ENTR_A2_JEU (data/entrainement/a2/prompt_parler.js).
+  function promptDebat(P) {
+    var t = window[P.exercice ? "PROMPT_PARLER_ENTR_" + niveau.toUpperCase() + "_" + P.exercice.toUpperCase() : "PROMPT_DEBAT_ENTR_" + niveau.toUpperCase()];
     return typeof t === "string" ? t : "";
   }
-  function debatHtml() {
-    if (!promptDebat()) return "";
+  // Étapes affichées pour les sujets avec « exercice » (traductions par l'IA, à faire relire).
+  var ETAPE_COPIER = { fr: "Appuyez sur « Copier le prompt », ouvrez l'IA de votre choix, collez le texte et envoyez-le. Si possible, utilisez le mode vocal.", en: "Tap “Copier le prompt”, open the AI of your choice, paste the text and send it. If possible, use voice mode.", zh: "点击“Copier le prompt”，打开你选择的人工智能工具，粘贴文字并发送。如果可以，请使用语音模式。", vi: "Chạm vào “Copier le prompt”, mở AI bạn chọn, dán văn bản rồi gửi. Nếu có thể, hãy dùng chế độ giọng nói." };
+  var ETAPES_PARLER = {
+    monologue: [ETAPE_COPIER,
+      { fr: "Parlez du sujet pendant environ deux minutes, puis dites « J'ai terminé ».", en: "Speak about the topic for about two minutes, then say « J'ai terminé ».", zh: "围绕题目说大约两分钟，然后说 « J'ai terminé »。", vi: "Nói về đề bài khoảng hai phút, rồi nói « J'ai terminé »." },
+      { fr: "Répondez aux questions de l'IA. Elle vous donne ensuite un bilan sans note. Pour arrêter plus tôt, dites « fin ».", en: "Answer the AI's questions. It then gives you feedback without a mark. To stop earlier, say « fin ».", zh: "回答人工智能的问题。之后它会给你一份不打分的总结。想提前结束，请说 « fin »。", vi: "Trả lời các câu hỏi của AI. Sau đó AI đưa ra nhận xét, không chấm điểm. Để dừng sớm hơn, hãy nói « fin »." }],
+    jeu: [ETAPE_COPIER,
+      { fr: "Jouez votre rôle : posez vos questions, une par une. L'IA joue l'autre personne.", en: "Play your role: ask your questions one at a time. The AI plays the other person.", zh: "扮演你的角色：一个一个地提问。人工智能扮演另一个人。", vi: "Đóng vai của bạn: đặt từng câu hỏi một. AI đóng vai người kia." },
+      { fr: "À la fin, dites « au revoir ». L'IA vous donne un bilan sans note. Pour arrêter plus tôt, dites « fin ».", en: "At the end, say « au revoir ». The AI gives you feedback without a mark. To stop earlier, say « fin ».", zh: "最后，请说 « au revoir »。人工智能会给你一份不打分的总结。想提前结束，请说 « fin »。", vi: "Cuối cùng, hãy nói « au revoir ». AI đưa ra nhận xét, không chấm điểm. Để dừng sớm hơn, hãy nói « fin »." }]
+  };
+  function blocCopier() {
+    return '<p><button type="button" id="copier-debat">' + E.bilingue("copierPrompt") + '</button></p><p id="copie-debat" aria-live="polite"></p>' +
+      '<details class="voir-prompt" id="voir-debat"><summary>Voir le texte copié</summary><textarea id="texte-debat" readonly rows="14" aria-label="Texte copié"></textarea></details></div>';
+  }
+  function debatHtml(P) {
+    if (!promptDebat(P)) return "";
     var nom = NOMS_LANGUES[E.langue()];
+    if (P.exercice) {
+      var perso = { fr: "Bilan fait par une IA, non officiel. Ne donnez pas d'informations personnelles à l'IA : vous pouvez inventer.", en: "Feedback given by an AI, not official. Do not give the AI any personal information: you can make things up.", zh: "总结由人工智能给出，不是官方评价。不要把个人信息告诉人工智能：你可以编造。", vi: "Nhận xét do AI đưa ra, không chính thức. Đừng cung cấp thông tin cá nhân cho AI: bạn có thể tự nghĩ ra." };
+      return '<h2 id="debat">' + E.bilingue("parlerIA") + '</h2><div class="carte"><p>' + E.bilingue(P.exercice === "jeu" ? "aideJeu" : "aideMonologue") + '</p><ol class="etapes">' +
+        ETAPES_PARLER[P.exercice].map(function (e) { return "<li>" + esc(e.fr) + " " + E.spanTraduction(e) + "</li>"; }).join("") + "</ol>" +
+        '<p class="aide">' + (nom ? "L'IA donnera aussi les explications du bilan en <b>" + nom + "</b>. " : "") + esc(perso.fr) + " " + E.spanTraduction(perso) + "</p>" + blocCopier();
+    }
     return '<h2 id="debat">' + E.bilingue("debattre") + '</h2><div class="carte"><p>' + E.bilingue("aideDebat") + '</p><ol class="etapes">' +
       "<li>" + esc("Entraînez-vous d'abord seul(e) avec le minuteur. Il peut s'arrêter si vous quittez cette page.") + "</li>" +
       "<li>" + esc("Appuyez sur « Copier le prompt », puis ouvrez l'IA de votre choix, collez le texte et envoyez-le. Si possible, passez en mode vocal.") + "</li>" +
@@ -497,8 +519,7 @@
       "<li>" + esc("À la fin, l'IA vous donne un bilan sans note. Pour arrêter plus tôt, dites « fin ».") + "</li></ol>" +
       '<p class="aide">' + (nom ? "L'IA donnera aussi les explications du bilan en <b>" + nom + "</b>. " : "") +
       esc("Bilan fait par une IA, non officiel. Ne donnez pas d'informations personnelles à l'IA.") + "</p>" +
-      '<p><button type="button" id="copier-debat">' + E.bilingue("copierPrompt") + '</button></p><p id="copie-debat" aria-live="polite"></p>' +
-      '<details class="voir-prompt" id="voir-debat"><summary>Voir le texte copié</summary><textarea id="texte-debat" readonly rows="14" aria-label="Texte copié"></textarea></details></div>';
+      blocCopier();
   }
   function brancherDebat(S) {
     var bouton = document.getElementById("copier-debat");
@@ -506,11 +527,14 @@
     var P = S.parole, copie = document.getElementById("copie-debat"), voir = document.getElementById("texte-debat");
     // Jamais les pistes, les phrases utiles ni un modèle de réponse dans le prompt.
     function prompt() {
-      var nom = NOMS_LANGUES[E.langue()], resultat = promptDebat();
+      var nom = NOMS_LANGUES[E.langue()], resultat = promptDebat(P);
       var valeurs = {
         "{{TITRE}}": S.titre, "{{SITUATION}}": E.fr(P.situation),
         "{{DOCUMENT}}": P.document || "", "{{PROBLEMATIQUE}}": P.problematique || "",
-        "{{LANGUE}}": nom ? " Pour chaque explication et chaque conseil du bilan, écris d'abord en français, puis donne la même explication en " + nom + ", pour que je comprenne bien." : ""
+        "{{ROLE_ELEVE}}": E.fr(P.role || ""), "{{ROLE_IA}}": P.roleIA || "", "{{INFOS}}": P.infosIA || "",
+        "{{OBJECTIFS}}": (P.aFaire || []).map(function (a) { return "- " + E.fr(a); }).join("\n"), "{{OBTENIR}}": E.fr(P.obtenir || ""),
+        "{{LANGUE}}": nom && P.exercice ? " Pour chaque explication et chaque conseil du bilan, écrivez d'abord en français, puis donnez la même explication en " + nom + ", pour que je comprenne bien." :
+          nom ? " Pour chaque explication et chaque conseil du bilan, écris d'abord en français, puis donne la même explication en " + nom + ", pour que je comprenne bien." : ""
       };
       // split/join : les textes sont recopiés tels quels, même avec des caractères comme « $ ».
       Object.keys(valeurs).forEach(function (cle) { resultat = resultat.split(cle).join(valeurs[cle]); });
@@ -538,22 +562,32 @@
   // Champs facultatifs (B2), affichés seulement s'ils existent, en français seulement :
   // document (texte déclencheur ; chaque \n est un nouveau paragraphe), problematique, pistes (liste, dans un bloc fermé), conseil (phrase au-dessus du minuteur).
   // Le modèle de réponse (modele) est facultatif : sans lui, le bloc « Voir un modèle de réponse » n'est pas affiché.
+  // Champs facultatifs (A2) : exercice ("monologue" ou "jeu"), questions (liste), role, note, aFaire (liste) et obtenir, traduits ;
+  // roleIA et infosIA (français) vont seulement dans le texte pour l'IA, pas sur la page.
+  function liste(cle, textes) {
+    return textes ? "<h2>" + E.bilingue(cle) + '</h2><ul class="phrases-utiles">' + textes.map(function (t) { return "<li>" + esc(E.fr(t)) + " " + E.spanTraduction(t) + "</li>"; }).join("") + "</ul>" : "";
+  }
+  function texteCarte(cle, t, note) {
+    return t ? "<h2>" + E.bilingue(cle) + '</h2><div class="carte"><p>' + esc(E.fr(t)) + "</p>" + E.spanTraduction(t) +
+      (note ? "<p><b>" + esc(E.fr(note)) + "</b></p>" + E.spanTraduction(note) : "") + "</div>" : "";
+  }
   function parole(S) {
     var P = S.parole, duree = P.duree || 120;
     app.innerHTML = entete(S) +
       '<div class="carte"><h3>' + esc(E.fr(P.situation)) + "</h3>" + E.spanTraduction(P.situation) + "</div>" +
+      liste("questionsAide", P.questions) + texteCarte("votreRole", P.role, P.note) + liste("vousDevez", P.aFaire) + texteCarte("vousObtenez", P.obtenir) +
       (P.document ? '<h2>Document</h2><div class="carte">' + P.document.split("\n").map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + "</div>" : "") +
       (P.problematique ? '<h2>Problématique</h2><div class="carte"><p>' + esc(P.problematique) + "</p></div>" : "") +
       (P.pistes ? '<details class="carte"><summary>Voir des pistes</summary><ul>' +
         P.pistes.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul></details>" : "") +
       '<h2>' + E.bilingue("phrasesUtiles") + '</h2><ul class="phrases-utiles">' +
       P.phrases.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul>" +
-      (P.modele ? '<details class="carte"><summary>' + esc(E.TEXTES.modele.fr) + "</summary>" +
+      (P.modele ? '<details class="carte"><summary>' + (P.exercice ? E.bilingue(P.exercice === "jeu" ? "exempleDialogue" : "exempleReponse") : esc(E.TEXTES.modele.fr)) + "</summary>" +
       P.modele.split("\n").map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + "</details>" : "") +
       '<h2>' + E.bilingue("minuteur") + '</h2><div class="carte">' + (P.conseil ? "<p>" + esc(P.conseil) + "</p>" : "") +
       '<p class="minuteur" id="chrono"></p>' +
       '<div class="actions" style="justify-content:center"><button type="button" id="chrono-bouton">' + esc(E.TEXTES.demarrer.fr) + "</button></div></div>" +
-      debatHtml() +
+      debatHtml(P) +
       points(P.points) +
       '<p class="actions">' + boutonRetour(S) + "</p>";
     brancherTraduction();

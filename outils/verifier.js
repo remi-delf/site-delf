@@ -228,6 +228,14 @@
     if (S.parole) {
       traductions(S.parole.situation, ou, "situation");
       (S.parole.points || []).forEach(function (p, i) { traductions(p, ou, "point à vérifier n° " + (i + 1)); });
+      var P = S.parole;
+      (P.questions || []).forEach(function (q, i) { traductions(q, ou, "question n° " + (i + 1)); });
+      (P.aFaire || []).forEach(function (a, i) { traductions(a, ou, "objectif n° " + (i + 1)); });
+      ["role", "note", "obtenir"].forEach(function (c) { traductions(P[c], ou, c); });
+      if (P.exercice !== undefined) {
+        if (["monologue", "jeu"].indexOf(P.exercice) < 0) erreur(ou, "exercice inconnu « " + P.exercice + " »");
+        (P.exercice === "jeu" ? ["role", "aFaire", "obtenir", "roleIA", "infosIA"] : ["questions"]).forEach(function (c) { if (!P[c]) erreur(ou, "champ absent : " + c); });
+      }
       if (!(nombre(S.parole.duree) && S.parole.duree > 0)) erreur(ou, "durée du minuteur absente ou pas un nombre positif");
       return sansVide(S.parole, ou, "parole");
     }
@@ -363,6 +371,8 @@
     prompt(await charger("data/entrainement/a1/prompt_redaction.js", "PROMPT_REDACTION_ENTR_A1"), "Entraînement A1 · prompt production écrite", cases("CONSIGNE LANGUE MINIMUM MOTS TEXTE"));
     prompt(await charger("data/entrainement/b1/prompt_redaction.js", "PROMPT_REDACTION_ENTR_B1"), "Entraînement B1 · prompt production écrite", cases("CONSIGNE LANGUE MINIMUM MOTS TEXTE"));
     prompt(await charger("data/entrainement/c2/prompt_redaction.js", "PROMPT_REDACTION_ENTR_C2"), "Entraînement C2 · prompt production écrite", cases("CONSIGNE DOCUMENTS LANGUE MINIMUM MOTS TEXTE"));
+    prompt(await charger("data/entrainement/a2/prompt_parler.js", "PROMPT_PARLER_ENTR_A2_MONOLOGUE"), "Entraînement A2 · prompt monologue (production orale)", cases("LANGUE SITUATION TITRE"));
+    prompt(await charger("data/entrainement/a2/prompt_parler.js", "PROMPT_PARLER_ENTR_A2_JEU"), "Entraînement A2 · prompt jeu de rôle (production orale)", cases("INFOS LANGUE OBJECTIFS OBTENIR ROLE_ELEVE ROLE_IA SITUATION TITRE"));
     prompt(await charger("data/entrainement/b2/prompt_debat.js", "PROMPT_DEBAT_ENTR_B2"), "Entraînement B2 · prompt débat (production orale)", cases("DOCUMENT LANGUE PROBLEMATIQUE SITUATION TITRE"));
     prompt(await charger("data/entrainement/c1/prompt_debat.js", "PROMPT_DEBAT_ENTR_C1"), "Entraînement C1 · prompt débat (production orale)", cases("DOCUMENT LANGUE PROBLEMATIQUE SITUATION TITRE"));
     prompt(await charger("data/entrainement/c2/prompt_debat.js", "PROMPT_DEBAT_ENTR_C2"), "Entraînement C2 · prompt débat (production orale)", cases("DOCUMENT LANGUE PROBLEMATIQUE SITUATION TITRE"));
