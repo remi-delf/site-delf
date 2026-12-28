@@ -16,7 +16,7 @@ window.SERIE = {
       { t: "Un potier ne façonne pas seulement l'argile selon une méthode apprise.", debut: 22.5, paragraphe: true },
       { t: "Il observe son humidité, anticipe la réaction de la matière et ajuste sa pression au moindre changement.", debut: 26.06 },
       { t: "De même, une dentellière mobilise une mémoire des doigts que les explications théoriques ne suffisent pas à transmettre.", debut: 32.74 },
-      { t: "Dans ces pratiques, le savoir réside autant dans le corps que dans les mots.", debut: 40.16 },
+      { t: "Dans ces pratiques, le savoir réside autant dans le corps que dans les mots.", debut: 38.96 },
       { t: "Certes, préserver ces métiers peut sembler essentiel à la continuité culturelle.", debut: 43.45, paragraphe: true },
       { t: "Mais une tradition ne demeure vivante que si elle accepte d'évoluer.", debut: 47.78 },
       { t: "Les artisans adaptent leurs outils, leurs formes et parfois leurs usages aux attentes contemporaines.", debut: 51.39 },
