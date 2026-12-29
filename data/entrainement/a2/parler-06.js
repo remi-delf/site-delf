@@ -25,7 +25,7 @@ window.SERIE = {
       "Je voudrais prendre...",
       "L'addition, s'il vous plaît."
     ],
-    modele: "Élève : Bonjour, avez-vous une table pour une personne ?\nIA : Bonjour ! Oui, bien sûr. Suivez-moi. Voici le menu.\nÉlève : Merci. Est-ce que le poisson est servi avec des légumes ?\nIA : Non, il est servi avec du riz. Nous avons aussi une salade de poulet.\nÉlève : Très bien. Je vais prendre le poisson avec du riz et un jus d'orange.\nIA : Très bien. Vous désirez un dessert ?\nÉlève : Oui, un gâteau au chocolat, s'il vous plaît.\nIA : Bien sûr. Cela fait vingt-quatre euros.\nÉlève : Merci beaucoup.",
+    modele: "Élève : Bonjour, avez-vous une table pour une personne ?\nIA : Bonjour ! Oui, bien sûr. Suivez-moi. Voici le menu.\nÉlève : Merci. Est-ce que le poisson est servi avec des légumes ?\nIA : Oui, il est servi avec du riz et des courgettes. Nous avons aussi une salade de poulet.\nÉlève : Très bien. Je vais prendre le poisson avec du riz et un jus d'orange.\nIA : Très bien. Vous désirez un dessert ?\nÉlève : Oui, un gâteau au chocolat, s'il vous plaît.\nIA : Bien sûr. Cela fait vingt-quatre euros.\nÉlève : Merci beaucoup.",
     duree: 240,
     points: [
       { fr: "J'ai demandé une table et le menu.", en: "I asked for a table and the menu.", zh: "我要了一张桌子和菜单。", vi: "Tôi đã hỏi bàn và thực đơn." },
