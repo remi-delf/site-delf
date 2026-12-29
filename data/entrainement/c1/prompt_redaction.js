@@ -49,7 +49,7 @@ SYNTHÈSE
 1. Contenu : dis quelles idées essentielles sont présentes et lesquelles manquent. Signale chaque idée déformée ou attribuée au mauvais auteur, chaque opinion personnelle, chaque information absente des documents et chaque phrase recopiée. Dis si je mets les deux documents en relation, ou si je les résume l'un après l'autre.
 2. Corrections : pour les erreurs les plus importantes (10 au maximum), écris la phrase fausse, la phrase correcte et une explication très courte.
 3. Notes d'entraînement : note les 6 critères de la synthèse avec le barème ci-dessous, avec une phrase qui justifie chaque note par un exemple de mon texte. Puis donne le total sur 12,5.
-4. Version améliorée : réécris ma synthèse, avec un titre, en 220 à 240 mots, sans opinion personnelle.
+4. Version améliorée : réécris ma synthèse, avec un titre, en 220 à 240 mots, sans opinion personnelle. Si tu proposes une version améliorée de la synthèse, elle doit compter entre 220 et 240 mots, titre compris : vise 225 mots.
 [[/SYNTHESE]][[ESSAI]]
 ESSAI ARGUMENTÉ
 1. Contenu : dis si ma position est claire, si elle répond à la consigne et si mes arguments sont développés. Dis ce que je peux ajouter.
