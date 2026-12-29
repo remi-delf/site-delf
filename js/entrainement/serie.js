@@ -1,7 +1,7 @@
 // Page d'une série d'entraînement : entrainement/serie.html?niveau=a2&id=lecture-courses
 // Charge data/entrainement/<niveau>/<id>.js (window.SERIE), puis affiche, selon la série :
 // - des exercices (items), un par un, avec correction immédiate et explication ;
-// - ou une production écrite (SERIE.redaction) ;
+// - ou une production écrite (SERIE.redaction, ou SERIE.redactionDouble au C1 : synthèse et essai) ;
 // - ou une production orale (SERIE.parole) ;
 // - ou « Écouter et lire » (SERIE.lecture) : le texte suit l'audio, phrase par phrase.
 (function () {
@@ -71,6 +71,7 @@
     // La série s'est bien ouverte : on la retient pour le bouton « Reprendre » (entrainement/index.html).
     E.garderDerniere(niveau, id);
     if (S.redaction) return redaction(S);
+    if (S.redactionDouble) return redactionDouble(S);
     if (S.parole) return parole(S);
     if (S.lecture) return lecture(S);
     exercices(S);
@@ -265,18 +266,53 @@
   }
 
   // ---------- Production écrite ----------
-  // Dossier (facultatif, C2) : R.documents = [{ titre, texte }], affichés dans des blocs à ouvrir ou fermer ; R.noteDocuments = phrase au-dessus.
+  // Dossier (facultatif, C2) : R.documents = [{ titre, auteur (facultatif, C1), texte }], affichés dans des blocs à ouvrir ou fermer ; R.noteDocuments = phrase au-dessus.
   function dossierHtml(R) {
     if (!R.documents) return "";
     return "<h2>Documents</h2>" + (R.noteDocuments ? '<p class="note-dossier">' + esc(E.fr(R.noteDocuments)) + " " + E.spanTraduction(R.noteDocuments) + "</p>" : "") +
       R.documents.map(function (d, i) {
-        return '<details class="carte document-dossier"><summary>Document ' + (i + 1) + " : " + esc(d.titre) + "</summary>" +
+        return '<details class="carte document-dossier"><summary>Document ' + (i + 1) + " : " + esc(d.titre) + "</summary>" + (d.auteur ? "<p><i>" + esc(d.auteur) + "</i></p>" : "") +
           d.texte.split("\n").map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + "</details>";
-      }).join("") + "<h2>Votre texte</h2>";
+      }).join("");
+  }
+  function compterMots(t) { return t.split(/\s+/).filter(function (w) { return /[0-9A-Za-zÀ-ÿœŒ]/.test(w); }).length; }
+  // Brouillon d'une zone de texte : bouton « Sauvegarder », et sauvegarde automatique si auto = true.
+  function brancherBrouillon(zone, cle, bouton, msg, auto) {
+    bouton.addEventListener("click", function () {
+      E.garderBrouillon(cle, zone.value);
+      dernier = zone.value; plusLong = dernier.length;
+      msg.innerHTML = '<span class="ok">✔ ' + E.bilingue("sauve") + "</span>";
+    });
+
+    // ----- Sauvegarde automatique (seulement les sujets avec un dossier : textes longs) -----
+    // Même brouillon que le bouton. Elle n'efface jamais un brouillon : rien n'est gardé si la zone est vide,
+    // si le texte est devenu beaucoup plus court, ou si le brouillon a changé dans un autre onglet. Dans ces cas, seul le bouton remplace.
+    // plusLong : la plus grande longueur gardée depuis l'ouverture ou depuis le dernier appui sur le bouton (suppressions petit à petit).
+    var dernier = zone.value, plusLong = dernier.length, attente = null;
+    function message(html) { if (msg.dataset.auto !== html || !msg.innerHTML) { msg.innerHTML = html; msg.dataset.auto = html; } }
+    function sauverSeul() {
+      clearTimeout(attente);
+      var v = zone.value;
+      if (v === dernier) return;
+      var pourquoi = E.lireBrouillon(cle) !== dernier ? "Le brouillon a changé dans un autre onglet."
+        : !v.trim() ? "La zone de texte est vide."
+        : v.length < plusLong / 2 ? "Votre texte est beaucoup plus court que le brouillon." : "";
+      if (pourquoi) return message('<span class="ko">' + pourquoi + " L'ancien brouillon est gardé. Pour le remplacer, touchez « Sauvegarder le brouillon ».</span>");
+      E.garderBrouillon(cle, v);
+      if (E.lireBrouillon(cle) !== v) return message('<span class="ko">La sauvegarde automatique ne marche pas sur cet appareil. Copiez votre texte ailleurs pour ne pas le perdre.</span>');
+      dernier = v;
+      plusLong = Math.max(plusLong, v.length);
+      message('<span class="ok">✔ ' + E.bilingue("sauve") + "</span>");
+    }
+    if (auto) {
+      zone.addEventListener("input", function () { clearTimeout(attente); attente = setTimeout(sauverSeul, 1000); });
+      window.addEventListener("pagehide", sauverSeul);
+      document.addEventListener("visibilitychange", function () { if (document.hidden) sauverSeul(); });
+    }
   }
   function redaction(S) {
     var R = S.redaction, min = R.minimum || 60;
-    app.innerHTML = entete(S) + dossierHtml(R) +
+    app.innerHTML = entete(S) + dossierHtml(R) + (R.documents ? "<h2>Votre texte</h2>" : "") +
       '<div class="carte redaction"><textarea id="texte" rows="' + (R.documents ? 18 : 10) + '" placeholder="Écrivez votre texte ici…"></textarea>' +
       '<p class="compteur-entr" id="compteur"></p>' +
       '<div class="actions"><button type="button" id="sauver">' + E.bilingue("sauver") + '</button></div><p id="msg" aria-live="polite"></p></div>' +
@@ -295,46 +331,16 @@
     var zone = document.getElementById("texte"), compteur = document.getElementById("compteur");
     zone.value = E.lireBrouillon(cleScore);
     function compter() {
-      var m = zone.value.split(/\s+/).filter(function (w) { return /[0-9A-Za-zÀ-ÿœŒ]/.test(w); }).length;
+      var m = nbMots();
       compteur.className = "compteur-entr" + (m >= min ? " assez" : "");
       compteur.textContent = m + " " + E.TEXTES.mots.fr + (m >= min ? " ✔" : " (" + min + " minimum)");
     }
     zone.addEventListener("input", compter);
     compter();
-    document.getElementById("sauver").addEventListener("click", function () {
-      E.garderBrouillon(cleScore, zone.value);
-      dernier = zone.value; plusLong = dernier.length;
-      document.getElementById("msg").innerHTML = '<span class="ok">✔ ' + E.bilingue("sauve") + "</span>";
-    });
-
-    // ----- Sauvegarde automatique (seulement les sujets avec un dossier : textes longs) -----
-    // Même brouillon que le bouton. Elle n'efface jamais un brouillon : rien n'est gardé si la zone est vide,
-    // si le texte est devenu beaucoup plus court, ou si le brouillon a changé dans un autre onglet. Dans ces cas, seul le bouton remplace.
-    // plusLong : la plus grande longueur gardée depuis l'ouverture ou depuis le dernier appui sur le bouton (suppressions petit à petit).
-    var dernier = zone.value, plusLong = dernier.length, attente = null;
-    function message(html) { var m = document.getElementById("msg"); if (m.dataset.auto !== html || !m.innerHTML) { m.innerHTML = html; m.dataset.auto = html; } }
-    function sauverSeul() {
-      clearTimeout(attente);
-      var v = zone.value;
-      if (v === dernier) return;
-      var pourquoi = E.lireBrouillon(cleScore) !== dernier ? "Le brouillon a changé dans un autre onglet."
-        : !v.trim() ? "La zone de texte est vide."
-        : v.length < plusLong / 2 ? "Votre texte est beaucoup plus court que le brouillon." : "";
-      if (pourquoi) return message('<span class="ko">' + pourquoi + " L'ancien brouillon est gardé. Pour le remplacer, touchez « Sauvegarder le brouillon ».</span>");
-      E.garderBrouillon(cleScore, v);
-      if (E.lireBrouillon(cleScore) !== v) return message('<span class="ko">La sauvegarde automatique ne marche pas sur cet appareil. Copiez votre texte ailleurs pour ne pas le perdre.</span>');
-      dernier = v;
-      plusLong = Math.max(plusLong, v.length);
-      message('<span class="ok">✔ ' + E.bilingue("sauve") + "</span>");
-    }
-    if (R.documents) {
-      zone.addEventListener("input", function () { clearTimeout(attente); attente = setTimeout(sauverSeul, 1000); });
-      window.addEventListener("pagehide", sauverSeul);
-      document.addEventListener("visibilitychange", function () { if (document.hidden) sauverSeul(); });
-    }
+    brancherBrouillon(zone, cleScore, document.getElementById("sauver"), document.getElementById("msg"), !!R.documents);
 
     // ----- Correction par une IA (même mécanisme que l'examen blanc : on copie une consigne) -----
-    function nbMots() { return zone.value.split(/\s+/).filter(function (w) { return /[0-9A-Za-zÀ-ÿœŒ]/.test(w); }).length; }
+    function nbMots() { return compterMots(zone.value); }
     function prompt() {
       var nom = NOMS_LANGUES[E.langue()];
       var valeurs = {
@@ -377,6 +383,112 @@
       else secours();
     });
     document.querySelector(".voir-prompt").addEventListener("toggle", function () { voir.value = prompt(); });
+  }
+
+  // ---------- Production écrite C1 : synthèse, puis essai argumenté ----------
+  // Deux zones, deux brouillons : « <série>-synthese » et « <série>-essai » (dans la clé « delf-entrainement »).
+  // Les repères de correction (reperes) vont seulement dans le texte pour l'IA : jamais affichés, sauf si la copie automatique échoue.
+  function consigneLignes(c) {
+    var lignes = {}, html = "", enListe = false;
+    Object.keys(c).forEach(function (l) { lignes[l] = c[l].split("\n"); });
+    lignes.fr.forEach(function (ligne, i) {
+      var point = ligne.indexOf("- ") === 0, t = {};
+      Object.keys(lignes).forEach(function (l) { t[l] = (lignes[l][i] || "").replace(/^- /, ""); });
+      if (point !== enListe) { html += point ? "<ul>" : "</ul>"; enListe = point; }
+      html += (point ? "<li>" : "<p>") + esc(t.fr) + " " + E.spanTraduction(t) + (point ? "</li>" : "</p>");
+    });
+    return html + (enListe ? "</ul>" : "");
+  }
+  function redactionDouble(S) {
+    var R = S.redactionDouble, NOMS = ["synthese", "essai"], zones = {};
+    app.innerHTML = entete(S) +
+      (R.problematique ? '<h2>Problématique</h2><div class="carte"><p>' + esc(R.problematique) + "</p></div>" : "") + dossierHtml(R) +
+      NOMS.map(function (n) {
+        return '<h2 id="partie-' + n + '">' + E.bilingue(n) + '</h2><div class="carte">' + consigneLignes(R[n].consigne) + "</div>" +
+          '<div class="carte redaction"><textarea id="texte-' + n + '" rows="16" aria-label="' + esc(E.TEXTES[n].fr) + '" placeholder="Écrivez votre texte ici…"></textarea>' +
+          '<p class="compteur-entr" id="compteur-' + n + '"></p>' +
+          '<div class="actions"><button type="button" id="sauver-' + n + '">' + E.bilingue("sauver") + '</button></div><p id="msg-' + n + '" aria-live="polite"></p></div>';
+      }).join("") +
+      '<h2>' + E.bilingue("corrigerTitres") + '</h2><div class="carte"><ol class="etapes">' +
+      "<li>Cliquez sur « Faire corriger par une IA » : le site copie une consigne toute prête, avec les documents et vos deux textes. Si vous avez écrit un seul texte, l'IA corrige seulement ce texte.</li>" +
+      "<li>Ouvrez l'IA de votre choix (Claude, ChatGPT…), collez le texte et envoyez-le.</li>" +
+      "<li>L'IA corrige vos erreurs, donne une note d'entraînement par critère (non officielle), une version améliorée et 3 conseils.</li></ol>" +
+      '<p class="aide">' + (NOMS_LANGUES[E.langue()]
+        ? "L'IA donnera aussi ses explications en <b>" + NOMS_LANGUES[E.langue()] + "</b>. Pour changer de langue, allez sur l'accueil."
+        : "Vous pouvez choisir sur l'accueil une langue (anglais, chinois, vietnamien) : l'IA donnera aussi ses explications dans cette langue.") + "</p>" +
+      '<p><button type="button" id="copier">' + E.bilingue("corrigerIA") + '</button></p><p id="copie" aria-live="polite"></p>' +
+      '<textarea id="texte-prompt" readonly rows="14" aria-label="Texte à copier" hidden></textarea></div>' +
+      points(R.points) + '<p class="actions">' + boutonRetour(S) + "</p>";
+    brancherTraduction();
+    NOMS.forEach(function (n) {
+      var P = R[n], zone = zones[n] = document.getElementById("texte-" + n), compteur = document.getElementById("compteur-" + n), cle = cleScore + "-" + n;
+      zone.value = E.lireBrouillon(cle);
+      function compter() {
+        var m = compterMots(zone.value), bon = m >= P.minimum && (!P.maximum || m <= P.maximum);
+        compteur.className = "compteur-entr" + (bon ? " assez" : "");
+        compteur.textContent = m + " " + E.TEXTES.mots.fr + (bon ? " ✔" : P.long && m >= P.long ? " (trop long : " + P.maximum + " maximum)"
+          : P.maximum ? " (entre " + P.minimum + " et " + P.maximum + ")" : " (" + P.minimum + " minimum)");
+      }
+      zone.addEventListener("input", compter);
+      compter();
+      brancherBrouillon(zone, cle, document.getElementById("sauver-" + n), document.getElementById("msg-" + n), true);
+    });
+
+    // envoi = { synthese: true, essai: true } : les parties assez longues. Les blocs [[…]] des autres parties sont retirés.
+    function prompt(envoi) {
+      var texte = window.PROMPT_REDACTION_ENTR_C1, nom = NOMS_LANGUES[E.langue()];
+      if (niveau !== "c1" || typeof texte !== "string" || !texte) return "";
+      var garder = { SYNTHESE: envoi.synthese, ESSAI: envoi.essai, DEUX: envoi.synthese && envoi.essai };
+      Object.keys(garder).forEach(function (b) {
+        texte = texte.replace(new RegExp("\\[\\[" + b + "\\]\\]([\\s\\S]*?)\\[\\[/" + b + "\\]\\]", "g"), garder[b] ? "$1" : "");
+      });
+      var m = compterMots(zones.synthese.value), Y = R.synthese;
+      var valeurs = {
+        DOCUMENTS: (R.problematique ? "Problématique : " + R.problematique + "\n\n" : "") +
+          R.documents.map(function (d, i) { return "Document " + (i + 1) + " : " + d.titre + "\n" + d.auteur + "\n" + d.texte; }).join("\n\n"),
+        CONSIGNE_SYNTHESE: E.fr(Y.consigne), CONSIGNE_ESSAI: E.fr(R.essai.consigne),
+        REPERES_SYNTHESE: Y.reperes, REPERES_ESSAI: R.essai.reperes,
+        MOTS_SYNTHESE: String(m), MOTS_ESSAI: String(compterMots(zones.essai.value)),
+        LONGUEUR: m >= Y.minimum && m <= Y.maximum ? "0,5 sur 0,5 (" + m + " mots, entre " + Y.minimum + " et " + Y.maximum + ")."
+          : "0 sur 0,5 (" + m + " mots au lieu de " + Y.minimum + " à " + Y.maximum + ")." + (m >= Y.long ? " Dis clairement que la synthèse est trop longue (" + Y.long + " mots ou plus) et montre quoi raccourcir. Note quand même les autres critères." : ""),
+        SYNTHESE: zones.synthese.value.trim(), ESSAI: zones.essai.value.trim(),
+        LANGUE: nom ? " Pour chaque explication (corrections, notes et conseils), écris d'abord en français, puis donne la même explication en " + nom + ", pour que je comprenne bien." : ""
+      };
+      // Un seul passage : le texte de l'élève est recopié tel quel, même avec « $ » ou « {{…}} ».
+      return texte.replace(/\{\{([A-Z_]+)\}\}/g, function (tout, cle) { return Object.prototype.hasOwnProperty.call(valeurs, cle) ? valeurs[cle] : tout; });
+    }
+    var copie = document.getElementById("copie"), voir = document.getElementById("texte-prompt");
+    document.getElementById("copier").addEventListener("click", function () {
+      var envoi = {}, infos = [], noms = { synthese: "synthèse", essai: "essai" };
+      voir.hidden = true; voir.value = "";
+      NOMS.forEach(function (n) {
+        var P = R[n], m = compterMots(zones[n].value), le = n === "essai" ? "Votre essai" : "Votre synthèse", vide = !zones[n].value.trim();
+        envoi[n] = m >= P.zero;
+        if (vide) infos.push(le + " est vide : l'IA ne " + (n === "essai" ? "le" : "la") + " corrigera pas.");
+        else if (!envoi[n]) infos.push(le + " a moins de " + P.zero + " mots (" + m + ") : la note serait zéro. " + (n === "essai" ? "Il n'est pas envoyé" : "Elle n'est pas envoyée") + " à l'IA.");
+        else if (P.long && m >= P.long) infos.push(le + " est trop longue (" + m + " mots, " + P.maximum + " maximum). L'IA vous le dira.");
+        else if (m < P.minimum || (P.maximum && m > P.maximum)) infos.push("Attention : " + le.toLowerCase() + " a " + m + " mots (" + (P.maximum ? "entre " + P.minimum + " et " + P.maximum + " demandés" : P.minimum + " minimum") + ").");
+      });
+      var alerte = infos.map(function (t) { return '<br><span class="ko">' + esc(t) + "</span>"; }).join("");
+      if (!envoi.synthese && !envoi.essai) {
+        copie.innerHTML = '<span class="ko">Rien n\'a été copié : ' + (zones.synthese.value.trim() || zones.essai.value.trim() ? "vos textes sont trop courts." : "écrivez d'abord vos textes.") + "</span>" + alerte;
+        return;
+      }
+      var texte = prompt(envoi);
+      if (!texte) { copie.innerHTML = '<span class="ko">Erreur : la consigne de correction de ce niveau est introuvable. Rien n\'a été copié.</span>'; return; }
+      var quoi = envoi.synthese && envoi.essai ? "la synthèse et l'essai" : envoi.synthese ? "la " + noms.synthese + " seulement, sur 12,5" : "l'" + noms.essai + " seulement, sur 12,5";
+      function ok() { copie.innerHTML = '<span class="ok">✔ Consigne copiée (' + quoi + ") !</span> Collez-la maintenant dans l'IA de votre choix." + alerte; }
+      function secours() {
+        voir.value = texte; voir.hidden = false;
+        voir.focus(); voir.select();
+        var reussi = false;
+        try { reussi = document.execCommand("copy"); } catch (e) {}
+        if (reussi) { voir.hidden = true; voir.value = ""; ok(); }
+        else copie.innerHTML = '<span class="ko">La copie automatique ne marche pas ici.</span> Le texte est sélectionné ci-dessous : copiez-le à la main.' + alerte;
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(texte).then(ok, secours);
+      else secours();
+    });
   }
 
   // ---------- Écouter et lire ----------

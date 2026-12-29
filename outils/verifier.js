@@ -225,6 +225,7 @@
     if (typeof S.consigne === "string") { if (vide(S.consigne)) erreur(ou, "consigne vide"); }
     else traductions(S.consigne, ou, "consigne");
     if (S.redaction) return redaction(S, ou);
+    if (S.redactionDouble) return redactionDouble(S.redactionDouble, ou);
     if (S.parole) {
       traductions(S.parole.situation, ou, "situation");
       (S.parole.points || []).forEach(function (p, i) { traductions(p, ou, "point à vérifier n° " + (i + 1)); });
@@ -300,6 +301,27 @@
     if (!pm.length) avert(ou, "aucun point « au moins " + min + " mots »");
     pm.forEach(function (x) { if (+x[1] !== min) avert(ou, "minimum différent : " + x[1] + " mots dans les points à vérifier, " + min + " dans le réglage"); });
   }
+  // C1 : synthèse et essai. Réglages, consignes (même nombre de lignes dans chaque langue), documents, repères et points.
+  function redactionDouble(D, ou) {
+    sansVide(D, ou, "redactionDouble");
+    if ((D.documents || []).length !== 2) erreur(ou, "il faut 2 documents");
+    (D.documents || []).forEach(function (d, i) { ["titre", "auteur", "texte"].forEach(function (c) { if (vide(d[c])) erreur(ou, "document n° " + (i + 1) + " : " + c + " absent"); }); });
+    ["synthese", "essai"].forEach(function (n) {
+      var P = D[n];
+      if (!P) { erreur(ou, "partie absente : " + n); return; }
+      if (!(P.zero > 0 && P.minimum > P.zero)) erreur(ou, n + " : réglages du nombre de mots absents ou faux");
+      if (n === "synthese" && !(P.maximum > P.minimum && P.long > P.maximum)) erreur(ou, n + " : maximum de mots absent ou faux");
+      if (vide(P.reperes)) erreur(ou, n + " : repères de correction absents");
+      traductions(P.consigne, ou, "consigne (" + n + ")");
+      var lignes = Object.keys(P.consigne || {}).map(function (l) { return String(P.consigne[l]).split("\n").length; });
+      if (lignes.some(function (x) { return x !== lignes[0]; })) erreur(ou, n + " : la consigne n'a pas le même nombre de lignes dans chaque langue");
+    });
+    if (!(D.points || []).length) erreur(ou, "aucun point à vérifier");
+    (D.points || []).forEach(function (p, i) { traductions(p, ou, "point à vérifier n° " + (i + 1)); });
+    var tout = (D.points || []).map(function (p) { return p.fr; }).join(" ");
+    if (D.synthese && tout.indexOf("entre " + D.synthese.minimum + " et " + D.synthese.maximum + " mots") < 0) avert(ou, "points à vérifier : longueur de la synthèse absente ou différente");
+    if (D.essai && tout.indexOf("au moins " + D.essai.minimum + " mots") < 0) avert(ou, "points à vérifier : longueur de l'essai absente ou différente");
+  }
 
   // ---------- Déroulement ----------
   async function examens() {
@@ -370,6 +392,7 @@
     prompt(await charger("data/entrainement/a2/prompt_redaction.js", "PROMPT_REDACTION_ENTR"), "Entraînement A2 · prompt production écrite", cases("CONSIGNE LANGUE MINIMUM MOTS TEXTE"));
     prompt(await charger("data/entrainement/a1/prompt_redaction.js", "PROMPT_REDACTION_ENTR_A1"), "Entraînement A1 · prompt production écrite", cases("CONSIGNE LANGUE MINIMUM MOTS TEXTE"));
     prompt(await charger("data/entrainement/b1/prompt_redaction.js", "PROMPT_REDACTION_ENTR_B1"), "Entraînement B1 · prompt production écrite", cases("CONSIGNE LANGUE MINIMUM MOTS TEXTE"));
+    prompt(await charger("data/entrainement/c1/prompt_redaction.js", "PROMPT_REDACTION_ENTR_C1"), "Entraînement C1 · prompt production écrite", cases("CONSIGNE_ESSAI CONSIGNE_SYNTHESE DOCUMENTS ESSAI LANGUE LONGUEUR MOTS_ESSAI MOTS_SYNTHESE REPERES_ESSAI REPERES_SYNTHESE SYNTHESE"));
     prompt(await charger("data/entrainement/c2/prompt_redaction.js", "PROMPT_REDACTION_ENTR_C2"), "Entraînement C2 · prompt production écrite", cases("CONSIGNE DOCUMENTS LANGUE MINIMUM MOTS TEXTE"));
     prompt(await charger("data/entrainement/a2/prompt_parler.js", "PROMPT_PARLER_ENTR_A2_MONOLOGUE"), "Entraînement A2 · prompt monologue (production orale)", cases("LANGUE SITUATION TITRE"));
     prompt(await charger("data/entrainement/a2/prompt_parler.js", "PROMPT_PARLER_ENTR_A2_JEU"), "Entraînement A2 · prompt jeu de rôle (production orale)", cases("INFOS LANGUE OBJECTIFS OBTENIR ROLE_ELEVE ROLE_IA SITUATION TITRE"));
