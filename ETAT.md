@@ -1,4 +1,4 @@
-# État du projet — mis à jour le 29/12/2026
+# État du projet — mis à jour le 30/12/2026
 
 ## En ligne (branche main)
 ### Accueil
@@ -14,7 +14,7 @@
 |---|---|---|---|---|
 | A1 | 3 sujets (24 audios) | 3 sujets | 5 sujets | 5 sujets |
 | A2 | 2 sujets | 9 sujets | 10 sujets | 10 sujets |
-| B1 | 1 sujet (5 audios) | 1 sujet | 5 sujets | 5 sujets |
+| B1 | 2 sujets (8 audios) | 1 sujet | 5 sujets | 5 sujets |
 | B2 | 1 sujet (5 audios) | 5 sujets | 3 sujets | 5 sujets |
 
 Les productions écrites et orales se corrigent avec une IA (bouton « Copier le prompt »).
@@ -24,8 +24,10 @@ delf-progression « a1-oral ».
 
 Production écrite A1 : 5 sujets d'examen blanc (a1/production-ecrite.html), en ligne depuis le 20/12/2026. 30 minutes, 2 exercices : une fiche de 10 cases (10 points, « Nom » déjà rempli) et un message de 40 mots minimum (15 points). Correction par IA (bouton « Copier le prompt », explications aussi dans la langue choisie, comme en A2). Note en 2 champs (exercice 1 sur 10, exercice 2 sur 15), total calculé par la page, enregistré dans delf-a1 partie « ecrite ». L'exemple de réponse et les éléments attendus s'affichent seulement après la note. Barème d'entraînement de l'exercice 2, non officiel, inspiré de la grille officielle. Les 4 épreuves A1 sont maintenant en examen blanc (compréhension de l'oral, compréhension des écrits, production écrite, production orale).
 
-Compréhension de l'oral B1 : 1 examen blanc (b1/comprehension-oral.html), scores dans
-delf-progression « b1-oral ».
+Compréhension de l'oral B1 : 2 examens blancs (b1/comprehension-oral.html), scores dans
+delf-progression « b1-oral » (rangés par numéro de sujet : ne jamais donner le numéro 1 à un autre sujet).
+Sujet 2, en ligne depuis le 30/12/2026 : 3 exercices (conversation, interview, émission de radio), 3 audios de 1 min 30 à 2 min 10 (audio/b1_oral02_…), 20 questions, 25 points (7 + 9 + 9), 2 écoutes. Temps d'attente non officiels : 60 s de lecture, 30 s entre les écoutes, 60 s à la fin. Texte du propriétaire recopié par script, avec 9 petites corrections validées par lui (liste en haut de data/b1/comprehension_oral_02.js).
+Prévu plus tard, à part et avec l'accord écrit du propriétaire : retirer le sujet 1 (5 audios courts) de l'examen blanc et mettre ses audios dans l'entraînement. Il faudra modifier js/b1/comprehension-oral.js : la liste affiche les sujets de 1 à n, elle ne sait pas encore sauter le sujet 1.
 
 Compréhension des écrits B1 : 1 examen blanc (b1/comprehension-ecrits.html), nouvelle version du 26/12/2026 : 45 minutes, 3 exercices, 25 points (8 + 8 + 9). Exercice 1 : 4 annonces et 4 critères, tableau OUI / NON, 16 réponses à 0,5 point. Exercices 2 et 3 : un article, 7 questions chacun (3 choix ou Vrai / Faux, 1 ou 1,5 point). Correction : bonne réponse, preuve surlignée et bouton « Voir dans le texte ». Scores dans delf-progression « b1-ecrits » : clé inchangée, les anciennes notes sur 25 viennent de l'ancienne version.
 
@@ -128,6 +130,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Relecture des traductions anglais, chinois, vietnamien par des locuteurs ; traductions de « Reprendre » (en, zh, vi) à faire relire.
 - Relire les traductions de la production écrite A1 (entraînement, 5 sujets).
 - Relire les traductions et le prompt de la production écrite B1 (entraînement, 5 sujets). En priorité, les nouvelles traductions du sujet 3 (data/entrainement/b1/ecrire-03.js : consigne et points sur la raison, l'expérience et les deux questions), écrites par l'IA.
+- Faire relire par un professeur de français les 3 textes et les 20 questions de la compréhension de l'oral B1, sujet 2 (examen blanc, data/b1/comprehension_oral_02.js).
 - Relire les traductions de la production orale B1 (entraînement, 5 sujets : consigne, situations et points).
 - Relire les traductions des consignes de la compréhension orale A1 (entraînement, 2 consignes).
 - Relire les consignes et traductions déjà signalées « à relire » (commentaires des fichiers), y compris celles reprises dans l'entraînement B1.
