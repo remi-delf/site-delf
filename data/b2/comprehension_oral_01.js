@@ -2,6 +2,8 @@
 // Généré par script (co_b2_gen.py) à partir du fichier du propriétaire « sujet_b2_co_1.txt » :
 // consignes, transcriptions, questions, choix (dans l'ordre du fichier), réponses et points recopiés tels quels.
 // Le 29/12/2026, le texte des 20 bonnes réponses a été reformulé (elles reprenaient les mots de l'audio) ; tout le reste est inchangé.
+// Le 30/12/2026, les 60 choix ont été raccourcis (textes du propriétaire, avec des corrections validées par lui aux questions 5, 8, 13, 14, 18 et 19,
+// numérotées de 1 à 20) ; tout le reste est inchangé.
 // Seul ajout : <span data-s="a">…</span> autour de la justification de chaque réponse, surlignée à la correction.
 // (Exercice 2, question 1 : la justification commence par « Certains » ; dans la transcription, « D'abord, certains » :
 // c'est le passage de la transcription qui est surligné, le texte n'est pas changé.)
@@ -42,9 +44,9 @@ window.SUJET_B2_COMPREHENSION_ORAL = {
      "s": "a",
      "q": "Qui est souvent à l'origine de la création d'un jardin partagé ?",
      "choix": [
-      "Des riverains qui veulent redonner vie à un espace laissé à l'abandon.",
-      "Des associations sportives qui cherchent un lieu pour leurs entraînements.",
-      "Des entreprises qui recherchent un espace pour produire des légumes."
+      "Des riverains qui veulent réhabiliter un terrain.",
+      "Des clubs sportifs qui cherchent un terrain.",
+      "Des entreprises qui veulent produire des légumes."
      ],
      "r": 0,
      "p": 1
@@ -54,9 +56,9 @@ window.SUJET_B2_COMPREHENSION_ORAL = {
      "s": "b",
      "q": "Que peuvent faire les personnes qui n'ont jamais jardiné ?",
      "choix": [
-      "Recevoir une parcelle individuelle pour commencer à jardiner à leur rythme.",
-      "Se faire aider par ceux qui ont déjà une bonne pratique du jardinage.",
-      "Obtenir gratuitement des outils personnels pour jardiner chez elles."
+      "Recevoir une parcelle individuelle.",
+      "Être guidées par des jardiniers confirmés.",
+      "Obtenir des outils pour jardiner chez elles."
      ],
      "r": 1,
      "p": 0.5
@@ -66,9 +68,9 @@ window.SUJET_B2_COMPREHENSION_ORAL = {
      "s": "c",
      "q": "Quel effet le jardin partagé peut-il avoir sur les relations entre voisins ?",
      "choix": [
-      "Il permet aux habitants de mieux défendre leurs intérêts auprès des commerces locaux.",
-      "Il aide les participants à trouver des activités professionnelles communes.",
-      "Il amène des gens presque inconnus les uns aux autres à agir ensemble."
+      "Défendre ensemble les commerces locaux.",
+      "Trouver ensemble une activité professionnelle.",
+      "Rapprocher des gens qui se connaissent peu."
      ],
      "r": 2,
      "p": 2
@@ -78,9 +80,9 @@ window.SUJET_B2_COMPREHENSION_ORAL = {
      "s": "d",
      "q": "Quelle difficulté la coordinatrice rencontre-t-elle régulièrement dans les jardins partagés ?",
      "choix": [
-      "L'engagement de quelques membres baisse et l'effort retombe sur le reste du groupe.",
-      "Les nouveaux membres ne savent pas choisir les légumes adaptés au terrain.",
-      "Les habitants ont du mal à obtenir les autorisations nécessaires pour vendre leurs récoltes."
+      "Certains s'investissent moins au fil du temps.",
+      "Les nouveaux choisissent mal leurs légumes.",
+      "La mairie interdit de vendre les récoltes."
      ],
      "r": 0,
      "p": 1.5
@@ -90,9 +92,9 @@ window.SUJET_B2_COMPREHENSION_ORAL = {
      "s": "e",
      "q": "Sur quel critère certains groupes répartissent-ils les légumes récoltés ?",
      "choix": [
-      "La quantité de légumes que chaque personne consomme habituellement.",
-      "Le nombre de personnes vivant dans chaque foyer.",
-      "Le nombre d'heures que chacun a passées à s'occuper des plantations."
+      "La consommation habituelle de chacun.",
+      "La taille de chaque foyer.",
+      "Les heures passées à jardiner."
      ],
      "r": 2,
      "p": 0.5
@@ -102,9 +104,9 @@ window.SUJET_B2_COMPREHENSION_ORAL = {
      "s": "f",
      "q": "Pourquoi la coordinatrice conseille-t-elle de définir les règles de partage avant les premières récoltes ?",
      "choix": [
-      "Pour garantir que les légumes soient distribués selon les besoins alimentaires de chaque famille.",
-      "Pour éviter que des disputes n'éclatent quand on se distribue ce qui a poussé.",
-      "Pour permettre aux responsables de contrôler la quantité récoltée par chaque participant."
+      "Pour répondre aux besoins de chaque famille.",
+      "Pour prévenir les conflits entre participants.",
+      "Pour contrôler la récolte de chacun."
      ],
      "r": 1,
      "p": 2.5
@@ -114,9 +116,9 @@ window.SUJET_B2_COMPREHENSION_ORAL = {
      "s": "g",
      "q": "Quelle limite la coordinatrice reconnaît-elle à ces projets ?",
      "choix": [
-      "Ils font du bien au quartier, mais ne peuvent pas répondre à eux seuls à l'ensemble de ses besoins.",
-      "Ils mobilisent des volontaires, mais ne sont accessibles qu'aux personnes qui jardinent déjà.",
-      "Ils rendent les quartiers plus agréables, mais produisent trop peu de légumes pour être utiles."
+      "Ils ne résolvent pas tous les problèmes.",
+      "Ils sont réservés aux jardiniers confirmés.",
+      "Ils produisent trop peu pour être utiles."
      ],
      "r": 0,
      "p": 1
@@ -145,9 +147,9 @@ window.SUJET_B2_COMPREHENSION_ORAL = {
      "s": "a",
      "q": "Pourquoi l'accès à certaines réparations est-il compliqué ?",
      "choix": [
-      "Les consommateurs doivent obtenir une autorisation avant de démonter leurs appareils.",
-      "Les objets se démontent parfois mal et il arrive qu'aucun élément neuf ne soit en vente.",
-      "Les outils nécessaires sont réservés aux professionnels dans la plupart des ateliers."
+      "Il faut une autorisation pour démonter l'appareil.",
+      "Le démontage est difficile ou des pièces manquent.",
+      "Les outils sont réservés aux professionnels."
      ],
      "r": 1,
      "p": 0.5
@@ -157,9 +159,9 @@ window.SUJET_B2_COMPREHENSION_ORAL = {
      "s": "b",
      "q": "Quel est le rôle du bénévole pendant une séance ?",
      "choix": [
-      "Commander les composants nécessaires auprès du fabricant avant chaque séance.",
-      "Guider la personne pour qu'elle effectue elle-même une partie du travail.",
-      "Réaliser toute l'intervention à la place du propriétaire pendant qu'il observe."
+      "Commander les pièces avant la séance.",
+      "Accompagner la personne dans sa réparation.",
+      "Réparer pendant que la personne observe."
      ],
      "r": 1,
      "p": 1
@@ -169,9 +171,9 @@ window.SUJET_B2_COMPREHENSION_ORAL = {
      "s": "c",
      "q": "Que conseille l'invité avant de décider de réparer un objet ?",
      "choix": [
-      "Attendre que l'appareil ne fonctionne plus du tout avant de demander conseil.",
-      "Acheter directement les pièces qui semblent nécessaires au remplacement.",
-      "Chercher d'abord ce qui ne marche pas et combien la remise en état coûterait."
+      "Attendre que l'appareil ne marche plus.",
+      "Acheter d'abord les pièces nécessaires.",
+      "Identifier la panne et estimer le coût."
      ],
      "r": 2,
      "p": 1
@@ -181,9 +183,9 @@ window.SUJET_B2_COMPREHENSION_ORAL = {
      "s": "d",
      "q": "Quel avantage écologique de la réparation l'invité souligne-t-il ?",
      "choix": [
-      "Elle empêche les fabricants de produire des appareils qui deviennent rapidement inutilisables.",
-      "Elle réduit principalement les déplacements des consommateurs vers les magasins.",
-      "Elle permet d'économiser une partie des ressources nécessaires pour produire du neuf."
+      "Elle oblige les fabricants à changer.",
+      "Elle réduit les trajets vers les magasins.",
+      "Elle préserve des ressources naturelles."
      ],
      "r": 2,
      "p": 1.5
@@ -193,9 +195,9 @@ window.SUJET_B2_COMPREHENSION_ORAL = {
      "s": "e",
      "q": "Comment l'invité encourage-t-il les personnes qui ne savent pas bricoler ?",
      "choix": [
-      "En leur recommandant d'acheter des outils spécialisés pour chaque type de réparation.",
-      "En leur expliquant qu'on peut débuter par de petites tâches sans jamais rester seul.",
-      "En leur demandant de s'entraîner d'abord sur des appareils qui ne fonctionnent plus."
+      "Il recommande des outils spécialisés.",
+      "Il propose de débuter simplement, avec de l'aide.",
+      "Il conseille de s'exercer sur de vieux appareils."
      ],
      "r": 1,
      "p": 1.5
@@ -205,9 +207,9 @@ window.SUJET_B2_COMPREHENSION_ORAL = {
      "s": "f",
      "q": "Quelle responsabilité l'invité attribue-t-il aux fabricants ?",
      "choix": [
-      "Fabriquer des produits que l'on puisse démonter sans grande difficulté.",
-      "Organiser des formations gratuites pour les personnes qui souhaitent apprendre à bricoler.",
-      "Récupérer directement les objets usagés auprès des consommateurs."
+      "Fabriquer des produits faciles à démonter.",
+      "Proposer des cours de bricolage.",
+      "Reprendre les objets usagés."
      ],
      "r": 0,
      "p": 1
@@ -217,9 +219,9 @@ window.SUJET_B2_COMPREHENSION_ORAL = {
      "s": "g",
      "q": "Quelle évolution des habitudes d'achat l'invité souhaite-t-il encourager ?",
      "choix": [
-      "Vérifier, avant de payer, qu'on pourra remettre l'article en état en cas de panne.",
-      "Privilégier les objets d'occasion, même lorsque leur état général est incertain.",
-      "Choisir les produits les moins chers afin de pouvoir les remplacer plus facilement."
+      "Penser à la réparation dès l'achat.",
+      "Préférer les objets d'occasion.",
+      "Choisir des produits bon marché."
      ],
      "r": 0,
      "p": 2.5
@@ -259,9 +261,9 @@ window.SUJET_B2_COMPREHENSION_ORAL = {
      "s": "a",
      "q": "Quel est le principe d'une boîte à livres ?",
      "choix": [
-      "Recevoir des ouvrages sélectionnés par une association locale.",
-      "Échanger librement des lectures sans avoir à payer.",
-      "Emprunter un livre pour une durée fixée par une bibliothèque."
+      "Recevoir des livres choisis par une association.",
+      "Échanger des livres gratuitement.",
+      "Emprunter un livre pour une durée fixe."
      ],
      "r": 1,
      "p": 0.5
@@ -271,9 +273,9 @@ window.SUJET_B2_COMPREHENSION_ORAL = {
      "s": "b",
      "q": "De quoi dépend le bon fonctionnement de ces installations ?",
      "choix": [
-      "Du soin que des voisins apportent régulièrement à leur contenu.",
-      "De l'organisation de rencontres littéraires dans le quartier.",
-      "De la présence d'un employé chargé d'accueillir les lecteurs."
+      "De l'entretien assuré par des voisins.",
+      "De l'organisation de rencontres littéraires.",
+      "De la présence d'un employé."
      ],
      "r": 0,
      "p": 1
@@ -283,9 +285,9 @@ window.SUJET_B2_COMPREHENSION_ORAL = {
      "s": "c",
      "q": "Quel intérêt de l'alternance l'invité met-il en avant ?",
      "choix": [
-      "Elle offre la possibilité de découvrir plusieurs métiers avant de choisir une formation.",
-      "Elle permet de passer de la théorie à la pratique sur un vrai lieu de travail.",
-      "Elle permet d'obtenir un emploi sans avoir à passer d'évaluations."
+      "On découvre plusieurs métiers avant de choisir.",
+      "On applique ses cours en situation réelle.",
+      "On est embauché sans passer d'examen."
      ],
      "r": 1,
      "p": 1.5
@@ -295,9 +297,9 @@ window.SUJET_B2_COMPREHENSION_ORAL = {
      "s": "d",
      "q": "Pourquoi les apprentis ont-ils besoin de temps avant de devenir autonomes ?",
      "choix": [
-      "Ils doivent suivre plusieurs formations théoriques avant de commencer à travailler en entreprise.",
-      "Ils doivent attendre que leur entreprise leur confie des missions plus longues.",
-      "Ils doivent acquérir des savoir-faire qui demandent une longue pratique."
+      "La formation théorique dure longtemps.",
+      "Les missions confiées sont trop courtes.",
+      "La maîtrise du métier exige une longue pratique."
      ],
      "r": 2,
      "p": 2
@@ -307,9 +309,9 @@ window.SUJET_B2_COMPREHENSION_ORAL = {
      "s": "e",
      "q": "Quel avantage pratique de la marche est présenté dans le document ?",
      "choix": [
-      "Elle aide à faire de l'exercice en allant simplement là où l'on doit se rendre.",
-      "Elle évite d'organiser ses déplacements en fonction des transports publics.",
-      "Elle permet de rencontrer plus facilement de nouveaux voisins."
+      "Faire de l'exercice pendant ses trajets.",
+      "Ne plus dépendre des transports publics.",
+      "Rencontrer plus facilement ses voisins."
      ],
      "r": 0,
      "p": 1.5
@@ -319,9 +321,9 @@ window.SUJET_B2_COMPREHENSION_ORAL = {
      "s": "f",
      "q": "Que devraient améliorer les villes pour encourager les déplacements à pied ?",
      "choix": [
-      "Le nombre de commerces et de restaurants dans les quartiers.",
-      "La fréquence des transports publics dans les zones résidentielles.",
-      "Le confort et la protection des marcheurs sur la voie publique."
+      "Le nombre de commerces.",
+      "La fréquence des bus.",
+      "La sécurité et le confort des piétons."
      ],
      "r": 2,
      "p": 0.5
