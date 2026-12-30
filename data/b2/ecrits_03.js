@@ -1,8 +1,12 @@
 // DELF B2 – Compréhension des écrits – Sujet 3.
 // Généré par script à partir du fichier de Rémi (textes, questions et corrigé recopiés tels quels).
 // Ne pas retaper à la main : modifier le fichier source puis relancer le script.
+// Le 30/12/2026, les 7 questions de l'exercice 3 ont été remplacées par 6 phrases « Qui pense cela ? » (type « qui »), validées par le propriétaire.
+// Les textes et les exercices 1 et 2 n'ont pas changé. Les explications de l'exercice 3 sont des citations du texte.
+// version : à augmenter si les questions changent encore (js/b2/ecrits.js protège alors l'ancien score).
 window.SUJET_B2 = {
  "numero": 3,
+ "version": 2,
  "entete": [
   "B2_CE_examen_sujet03.txt",
   "DELF B2 – COMPRÉHENSION DES ÉCRITS",
@@ -289,7 +293,7 @@ window.SUJET_B2 = {
    "numero": 3,
    "points": 7,
    "titre": "Exercice 3",
-   "consigne": "Lisez les trois témoignages puis répondez aux questions.",
+   "consigne": "Qui pense cela ? Pour chaque phrase, choisissez Nadia, Loïc ou Farah. Une même personne peut être choisie plusieurs fois.",
    "document": {
     "titre": "FORUM : LES CONSULTATIONS MÉDICALES À DISTANCE SONT-ELLES UNE BONNE SOLUTION ?",
     "temoignages": [
@@ -322,90 +326,51 @@ window.SUJET_B2 = {
    "questions": [
     {
      "n": 1,
-     "enonce": "Pourquoi Nadia utilise-t-elle les consultations à distance ?",
-     "options": {
-      "A": "Elles lui permettent de consulter des spécialistes dans tout le pays.",
-      "B": "Elles lui garantissent un rendez-vous rapide avec son médecin habituel.",
-      "C": "Elles lui évitent des trajets et facilitent un premier avis."
-     },
+     "enonce": "Une consultation à distance aide à savoir s’il faut aller voir un médecin en cabinet.",
      "points": 1,
-     "type": "qcm",
-     "reponse": "C",
-     "explication": "Nadia explique que ce système lui évite parfois un long déplacement et facilite l’obtention d’un premier avis."
+     "type": "qui",
+     "reponse": "Nadia",
+     "explication": "« Je trouve aussi plus facile d’obtenir un premier avis lorsque je ne sais pas si mon problème nécessite une consultation en personne. »"
     },
     {
      "n": 2,
-     "enonce": "Quel problème Loïc rencontre-t-il dans son cabinet ?",
-     "options": {
-      "A": "Des patients rencontrent des difficultés pour rejoindre la consultation vidéo.",
-      "B": "Les médecins ne peuvent pas suivre les patients déjà connus à distance.",
-      "C": "Les rendez-vous vidéo sont réservés aux situations d’urgence médicale."
-     },
-     "points": 1,
-     "type": "qcm",
-     "reponse": "A",
-     "explication": "Loïc explique que certains patients ont du mal à se connecter et que son équipe doit parfois les aider."
+     "enonce": "La consultation à distance ne doit pas servir de prétexte pour supprimer des services de santé.",
+     "points": 1.5,
+     "type": "qui",
+     "reponse": "Farah",
+     "explication": "« il ne faudrait pas que les autorités utilisent cet outil pour justifier la fermeture de cabinets ou la diminution des permanences médicales. »"
     },
     {
      "n": 3,
-     "enonce": "Quel avantage Farah souligne-t-elle pour les habitants de son village ?",
-     "options": {
-      "A": "Ils disposent de plusieurs cabinets médicaux dans leur village.",
-      "B": "Ils peuvent obtenir leurs médicaments sans passer par une pharmacie.",
-      "C": "Les habitants peuvent parler à un professionnel sans prévoir un long trajet."
-     },
+     "enonce": "Les problèmes techniques peuvent raccourcir le temps consacré au patient.",
      "points": 1,
-     "type": "qcm",
-     "reponse": "C",
-     "explication": "Farah explique que les habitants peuvent consulter à distance sans organiser un déplacement de plusieurs kilomètres."
+     "type": "qui",
+     "reponse": "Loïc",
+     "explication": "« Nous consacrons parfois beaucoup de temps à aider les patients à se connecter, ce qui réduit le temps disponible pour l’échange médical. »"
     },
     {
      "n": 4,
-     "enonce": "Vrai ou faux ? Nadia souhaite que les consultations à distance remplacent les rendez-vous médicaux classiques.",
-     "aides": [
-      "Justifiez votre réponse."
-     ],
+     "enonce": "La consultation à distance aide beaucoup les gens qui ne sont pas à l’aise au volant.",
      "points": 1,
-     "type": "vf",
-     "reponse": "Faux",
-     "explication": "« À mon avis, la consultation à distance doit compléter les rendez-vous classiques, pas les remplacer. »"
+     "type": "qui",
+     "reponse": "Farah",
+     "explication": "« Pour les personnes qui conduisent difficilement, pouvoir parler à un professionnel sans organiser tout un déplacement représente un réel progrès. »"
     },
     {
      "n": 5,
-     "enonce": "Vrai ou faux ? Loïc considère que la téléconsultation fonctionne automatiquement de la même manière pour tous les patients.",
-     "aides": [
-      "Justifiez votre réponse."
-     ],
-     "points": 1,
-     "type": "vf",
-     "reponse": "Faux",
-     "explication": "« Il serait donc injuste de considérer la téléconsultation comme une solution moins coûteuse qui fonctionnerait automatiquement partout. »"
+     "enonce": "Sans être face au médecin, il n’est pas toujours simple de décrire ce qu’on ressent.",
+     "points": 1.5,
+     "type": "qui",
+     "reponse": "Nadia",
+     "explication": "« certaines personnes ont du mal à expliquer leurs symptômes par écran interposé. »"
     },
     {
      "n": 6,
-     "enonce": "Quelle idée générale ressort des trois témoignages ?",
-     "options": {
-      "A": "La téléconsultation devrait devenir la méthode habituelle de soins.",
-      "B": "La téléconsultation est utile dans certains cas, avec des limites.",
-      "C": "La téléconsultation peut tenir lieu de cabinet en zone rurale."
-     },
+     "enonce": "Il ne faut pas croire que ce service coûte forcément moins cher.",
      "points": 1,
-     "type": "qcm",
-     "reponse": "B",
-     "explication": "Les trois témoignages reconnaissent l’utilité possible des consultations à distance, tout en soulignant leurs limites et la nécessité de conditions adaptées."
-    },
-    {
-     "n": 7,
-     "enonce": "Quelle personne met en garde contre le risque de fermeture de cabinets médicaux au nom du développement du numérique ?",
-     "options": {
-      "A": "Farah.",
-      "B": "Nadia.",
-      "C": "Loïc."
-     },
-     "points": 1,
-     "type": "qcm",
-     "reponse": "A",
-     "explication": "Farah avertit que les autorités ne doivent pas utiliser le numérique pour justifier la fermeture de cabinets ou la diminution des permanences médicales."
+     "type": "qui",
+     "reponse": "Loïc",
+     "explication": "« Il serait donc injuste de considérer la téléconsultation comme une solution moins coûteuse qui fonctionnerait automatiquement partout. »"
     }
    ],
    "total": "Total exercice 3 : 7 points"

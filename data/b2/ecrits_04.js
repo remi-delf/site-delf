@@ -1,8 +1,12 @@
 // DELF B2 – Compréhension des écrits – Sujet 4.
 // Généré par script à partir du fichier de Rémi (textes, questions et corrigé recopiés tels quels).
 // Ne pas retaper à la main : modifier le fichier source puis relancer le script.
+// Le 30/12/2026, les 7 questions de l'exercice 3 ont été remplacées par 6 phrases « Qui pense cela ? » (type « qui »), validées par le propriétaire.
+// Les textes et les exercices 1 et 2 n'ont pas changé. Les explications de l'exercice 3 sont des citations du texte.
+// version : à augmenter si les questions changent encore (js/b2/ecrits.js protège alors l'ancien score).
 window.SUJET_B2 = {
  "numero": 4,
+ "version": 2,
  "entete": [
   "B2_CE_examen_sujet04.txt",
   "DELF B2 – COMPRÉHENSION DES ÉCRITS",
@@ -289,7 +293,7 @@ window.SUJET_B2 = {
    "numero": 3,
    "points": 7,
    "titre": "Exercice 3",
-   "consigne": "Lisez les trois témoignages puis répondez aux questions.",
+   "consigne": "Qui pense cela ? Pour chaque phrase, choisissez Camille, Julien ou Salomé. Une même personne peut être choisie plusieurs fois.",
    "document": {
     "titre": "FORUM : LES VILLES DOIVENT-ELLES DÉVELOPPER LES JARDINS PARTAGÉS ?",
     "temoignages": [
@@ -322,90 +326,51 @@ window.SUJET_B2 = {
    "questions": [
     {
      "n": 1,
-     "enonce": "Pourquoi Camille a-t-elle rejoint un jardin partagé au départ ?",
-     "options": {
-      "A": "Elle cherchait à obtenir un emploi dans une ferme.",
-      "B": "Elle voulait apprendre à faire pousser ses propres légumes.",
-      "C": "Elle souhaitait louer une parcelle pour construire un abri."
-     },
+     "enonce": "Un jardin partagé permet de faire la connaissance de gens de tous horizons.",
      "points": 1,
-     "type": "qcm",
-     "reponse": "B",
-     "explication": "Camille explique : « Au départ, je voulais simplement apprendre à cultiver quelques légumes »."
+     "type": "qui",
+     "reponse": "Camille",
+     "explication": "« J’ai découvert que le projet permettait aussi de rencontrer des personnes très différentes. »"
     },
     {
      "n": 2,
-     "enonce": "Quelle difficulté Julien a-t-il observée dans son quartier ?",
-     "options": {
-      "A": "Des participants ont cessé de venir après quelques mois.",
-      "B": "La municipalité a retiré le terrain aux jardiniers.",
-      "C": "Les récoltes ont été détruites par des animaux sauvages."
-     },
-     "points": 1,
-     "type": "qcm",
-     "reponse": "A",
-     "explication": "Julien raconte que « plusieurs participants ont cessé de venir après quelques mois »."
+     "enonce": "La ville doit aussi offrir des endroits pour se détendre sans rien devoir faire.",
+     "points": 1.5,
+     "type": "qui",
+     "reponse": "Salomé",
+     "explication": "« des lieux de repos, des aires de jeux et des espaces naturels ouverts sans obligation de participer à une activité. »"
     },
     {
      "n": 3,
-     "enonce": "Quelle limite Salomé souligne-t-elle concernant les jardins partagés ?",
-     "options": {
-      "A": "Ils entraînent des dépenses élevées pour les associations locales.",
-      "B": "Ils empêchent les riverains de profiter des aires de jeux.",
-      "C": "Ils ne remplacent pas les parcs accessibles aux habitants."
-     },
+     "enonce": "La motivation du début ne dure pas toujours.",
      "points": 1,
-     "type": "qcm",
-     "reponse": "C",
-     "explication": "Salomé affirme : « Un terrain cultivé par quelques habitants ne remplace pas un parc accessible à tous. »"
+     "type": "qui",
+     "reponse": "Julien",
+     "explication": "« un terrain a été aménagé avec beaucoup d’enthousiasme, puis plusieurs participants ont cessé de venir après quelques mois. »"
     },
     {
      "n": 4,
-     "enonce": "Vrai ou faux ? Camille considère que les jardins partagés servent uniquement à produire des légumes.",
-     "aides": [
-      "Justifiez votre réponse."
-     ],
+     "enonce": "Avant de lancer d’autres jardins, les mairies devraient s’assurer que des gens auront le temps d’y travailler.",
      "points": 1,
-     "type": "vf",
-     "reponse": "Faux",
-     "explication": "Camille explique que le jardin permet aussi de rencontrer des personnes différentes et de construire un projet collectif."
+     "type": "qui",
+     "reponse": "Julien",
+     "explication": "« Avant de multiplier ces projets, les municipalités devraient donc prévoir un accompagnement et réfléchir à la disponibilité des habitants. »"
     },
     {
      "n": 5,
-     "enonce": "Vrai ou faux ? Julien estime qu’un jardin partagé peut fonctionner durablement sans engagement régulier des participants.",
-     "aides": [
-      "Justifiez votre réponse."
-     ],
-     "points": 1,
-     "type": "vf",
-     "reponse": "Faux",
-     "explication": "Julien souligne qu’un jardin nécessite un engagement régulier, notamment pendant les périodes chaudes."
+     "enonce": "Dans un jardin partagé, on réalise quelque chose ensemble, ce qu’un parc ordinaire ne permet pas toujours.",
+     "points": 1.5,
+     "type": "qui",
+     "reponse": "Camille",
+     "explication": "« ces espaces apportent quelque chose que les parcs traditionnels ne proposent pas toujours : la possibilité de construire un projet collectif. »"
     },
     {
      "n": 6,
-     "enonce": "Quelle opinion les trois personnes partagent-elles implicitement ?",
-     "options": {
-      "A": "Les jardins doivent prendre la place des parcs de quartier.",
-      "B": "Ces initiatives demandent une organisation adaptée à la ville.",
-      "C": "La culture des légumes devrait concerner les familles avec enfants."
-     },
+     "enonce": "Tout le monde n’a pas envie de pratiquer une activité en groupe.",
      "points": 1,
-     "type": "qcm",
-     "reponse": "B",
-     "explication": "Les témoignages présentent les intérêts des jardins, mais aussi des limites concernant leur fonctionnement et leur place dans la ville."
-    },
-    {
-     "n": 7,
-     "enonce": "Quelle personne insiste sur la nécessité de proposer plusieurs types d’espaces publics ?",
-     "options": {
-      "A": "Salomé, qui défend une offre variée d’espaces publics.",
-      "B": "Camille, qui privilégie les activités collectives au jardin.",
-      "C": "Julien, qui insiste sur l’entretien régulier des plantations."
-     },
-     "points": 1,
-     "type": "qcm",
-     "reponse": "A",
-     "explication": "Salomé propose « des jardins pour ceux qui veulent cultiver, mais aussi des lieux de repos, des aires de jeux et des espaces naturels »."
+     "type": "qui",
+     "reponse": "Salomé",
+     "explication": "« certaines personnes ne souhaitent pas participer à des activités collectives »"
     }
    ],
    "total": "Total exercice 3 : 7 points"

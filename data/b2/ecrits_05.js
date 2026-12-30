@@ -1,8 +1,12 @@
 // DELF B2 – Compréhension des écrits – Sujet 5.
 // Généré par script à partir du fichier de Rémi (textes, questions et corrigé recopiés tels quels).
 // Ne pas retaper à la main : modifier le fichier source puis relancer le script.
+// Le 30/12/2026, les 7 questions de l'exercice 3 ont été remplacées par 6 phrases « Qui pense cela ? » (type « qui »), validées par le propriétaire.
+// Les textes et les exercices 1 et 2 n'ont pas changé. Les explications de l'exercice 3 sont des citations du texte.
+// version : à augmenter si les questions changent encore (js/b2/ecrits.js protège alors l'ancien score).
 window.SUJET_B2 = {
  "numero": 5,
+ "version": 2,
  "entete": [
   "B2_CE_examen_sujet05.txt",
   "DELF B2 – COMPRÉHENSION DES ÉCRITS",
@@ -294,7 +298,7 @@ window.SUJET_B2 = {
    "numero": 3,
    "points": 7,
    "titre": "Exercice 3",
-   "consigne": "Lisez les trois témoignages puis répondez aux questions.",
+   "consigne": "Qui pense cela ? Pour chaque phrase, choisissez Maëlle, Romain ou Yasmine. Une même personne peut être choisie plusieurs fois.",
    "document": {
     "titre": "FORUM : FAUT-IL INSTALLER DES CASIERS AUTOMATIQUES POUR LES LIVRAISONS PARTOUT EN VILLE ?",
     "temoignages": [
@@ -327,90 +331,51 @@ window.SUJET_B2 = {
    "questions": [
     {
      "n": 1,
-     "enonce": "Quel avantage Maëlle trouve-t-elle particulièrement utile ?",
-     "options": {
-      "A": "Elle récupère ses colis après la fermeture des commerces.",
-      "B": "Elle reçoit ses colis directement à son domicile.",
-      "C": "Elle bénéficie de tarifs réduits sur ses commandes."
-     },
+     "enonce": "Pouvoir retirer un achat en soirée est très commode.",
      "points": 1,
-     "type": "qcm",
-     "reponse": "A",
-     "explication": "Maëlle explique : « Ils me permettent de récupérer un colis après mon travail, même lorsque les commerces sont fermés. »"
+     "type": "qui",
+     "reponse": "Maëlle",
+     "explication": "« Ils me permettent de récupérer un colis après mon travail, même lorsque les commerces sont fermés. »"
     },
     {
      "n": 2,
-     "enonce": "Quelle réserve Romain exprime-t-il concernant l’installation de nouveaux casiers ?",
-     "options": {
-      "A": "Les commerces ne proposent pas de services de retrait.",
-      "B": "Les casiers entraînent des retards dans les livraisons.",
-      "C": "Leur multiplication mérite une étude des besoins locaux."
-     },
-     "points": 1,
-     "type": "qcm",
-     "reponse": "C",
-     "explication": "Romain estime qu’« Il faudrait d’abord étudier les besoins des habitants et les solutions existantes. »"
+     "enonce": "L’effet positif des casiers sur la nature n’est pas garanti.",
+     "points": 1.5,
+     "type": "qui",
+     "reponse": "Romain",
+     "explication": "« Leur intérêt environnemental dépend donc aussi de la manière dont les entreprises organisent les tournées et remplissent les compartiments. »"
     },
     {
      "n": 3,
-     "enonce": "Pourquoi Yasmine souhaite-t-elle conserver plusieurs possibilités de livraison ?",
-     "options": {
-      "A": "Certains habitants ont des besoins et des habitudes différents.",
-      "B": "Les casiers entraînent des frais supplémentaires pour les commerçants.",
-      "C": "Les livreurs n’ont pas accès aux quartiers résidentiels."
-     },
+     "enonce": "Les casiers ne sont pas faciles à utiliser pour tout le monde.",
      "points": 1,
-     "type": "qcm",
-     "reponse": "A",
-     "explication": "Yasmine explique que « Certaines personnes âgées ou peu à l’aise avec les outils numériques préfèrent échanger directement avec un commerçant ou un livreur. »"
+     "type": "qui",
+     "reponse": "Yasmine",
+     "explication": "« Certaines personnes âgées ou peu à l’aise avec les outils numériques préfèrent échanger directement avec un commerçant ou un livreur. »"
     },
     {
      "n": 4,
-     "enonce": "Vrai ou faux ? Maëlle considère que l’emplacement des casiers automatiques n’a aucune importance.",
-     "aides": [
-      "Justifiez votre réponse."
-     ],
+     "enonce": "Avant d’ajouter des casiers, il faut vérifier qu’on en a réellement besoin.",
      "points": 1,
-     "type": "vf",
-     "reponse": "Faux",
-     "explication": "Maëlle explique que les casiers ne doivent pas être installés sur des trottoirs étroits où ils gêneraient les déplacements."
+     "type": "qui",
+     "reponse": "Romain",
+     "explication": "« Il faudrait d’abord étudier les besoins des habitants et les solutions existantes. »"
     },
     {
      "n": 5,
-     "enonce": "Vrai ou faux ? Romain estime que l’intérêt environnemental des casiers dépend notamment de l’organisation des livraisons.",
-     "aides": [
-      "Justifiez votre réponse."
-     ],
-     "points": 1,
-     "type": "vf",
-     "reponse": "Vrai",
-     "explication": "Romain indique que leur intérêt environnemental dépend notamment de l’organisation des tournées et du remplissage des compartiments."
+     "enonce": "Il faut veiller à ce que les casiers ne bloquent pas le passage.",
+     "points": 1.5,
+     "type": "qui",
+     "reponse": "Maëlle",
+     "explication": "« Si les casiers sont installés sur des trottoirs déjà étroits, ils peuvent gêner les piétons et les personnes qui se déplacent en fauteuil roulant. »"
     },
     {
      "n": 6,
-     "enonce": "Quelle idée générale ressort des trois témoignages ?",
-     "options": {
-      "A": "Les casiers doivent être installés près des commerces existants.",
-      "B": "Les casiers sont utiles s’ils répondent aux besoins locaux.",
-      "C": "Les livraisons à domicile posent plus de difficultés."
-     },
+     "enonce": "Les habitants doivent garder le choix entre différentes façons de recevoir leurs colis.",
      "points": 1,
-     "type": "qcm",
-     "reponse": "B",
-     "explication": "Les témoignages présentent des avantages, mais aussi des conditions d’utilisation et d’installation à prendre en compte."
-    },
-    {
-     "n": 7,
-     "enonce": "Quelle personne insiste particulièrement sur l’accessibilité des équipements pour les piétons et les personnes en fauteuil roulant ?",
-     "options": {
-      "A": "Romain, qui évoque les besoins des habitants.",
-      "B": "Yasmine, qui défend plusieurs modes de livraison.",
-      "C": "Maëlle, qui insiste sur l’accès aux trottoirs."
-     },
-     "points": 1,
-     "type": "qcm",
-     "reponse": "C",
-     "explication": "Maëlle explique que les casiers doivent être placés « dans des endroits accessibles, sans réduire la place réservée aux déplacements »."
+     "type": "qui",
+     "reponse": "Yasmine",
+     "explication": "« Une ville doit proposer plusieurs possibilités afin de tenir compte des situations et des habitudes de chacun. »"
     }
    ],
    "total": "Total exercice 3 : 7 points"
