@@ -2,11 +2,14 @@
 // Généré par script à partir du fichier de Rémi (textes, questions et corrigé recopiés tels quels).
 // Ne pas retaper à la main : modifier le fichier source puis relancer le script.
 // Le 30/12/2026, les 7 questions de l'exercice 3 ont été remplacées par 6 phrases « Qui pense cela ? » (type « qui »), validées par le propriétaire.
-// Les textes et les exercices 1 et 2 n'ont pas changé. Les explications de l'exercice 3 sont des citations du texte.
+// 30/12/2026 : exercices 1 et 2 réduits à 7 questions chacun, à choix courts (textes du propriétaire, avec des corrections validées par lui).
+// Anciennes questions retirées : 5 et 8 (exercice 1), 4 et 9 (exercice 2). Les textes n'ont pas changé.
+// cle : repère des réponses enregistrées d'un exercice (« 1-v3-1 »…). À changer si ses questions sont renumérotées.
+// Les explications de l'exercice 3 sont des citations du texte.
 // version : à augmenter si les questions changent encore (js/b2/ecrits.js protège alors l'ancien score).
 window.SUJET_B2 = {
  "numero": 1,
- "version": 2,
+ "version": 3,
  "entete": [
   "B2_CE_examen_sujet01.txt",
   "DELF B2 – COMPRÉHENSION DES ÉCRITS",
@@ -17,6 +20,7 @@ window.SUJET_B2 = {
  "exercices": [
   {
    "numero": 1,
+   "cle": "v3",
    "points": 9,
    "titre": "Exercice 1",
    "consigne": "Lisez le document puis répondez aux questions.",
@@ -41,9 +45,9 @@ window.SUJET_B2 = {
      "n": 1,
      "enonce": "Pourquoi certaines bibliothèques proposent-elles des espaces de travail ?",
      "options": {
-      "A": "Pour accueillir les équipes d’entreprises qui cherchent des salles de réunion.",
-      "B": "Pour répondre à l’évolution des habitudes professionnelles.",
-      "C": "Pour réduire les activités culturelles et libérer des salles."
+      "A": "Pour louer des salles aux entreprises.",
+      "B": "Pour s’adapter aux nouvelles façons de travailler.",
+      "C": "Pour remplacer les activités culturelles."
      },
      "points": 1,
      "type": "qcm",
@@ -54,9 +58,9 @@ window.SUJET_B2 = {
      "n": 2,
      "enonce": "Quelle installation permet de téléphoner sans déranger les autres visiteurs ?",
      "options": {
-      "A": "Une salle de réunion collective proche des espaces de lecture.",
-      "B": "Un bureau réservé aux travailleurs indépendants.",
-      "C": "Une petite cabine aménagée pour les appels téléphoniques."
+      "A": "Une salle de réunion.",
+      "B": "Un bureau réservé.",
+      "C": "Un petit espace fermé."
      },
      "points": 1,
      "type": "qcm",
@@ -67,9 +71,9 @@ window.SUJET_B2 = {
      "n": 3,
      "enonce": "Quelle était la principale inquiétude de certains habitués ?",
      "options": {
-      "A": "Que l’atmosphère calme de la bibliothèque soit moins préservée.",
-      "B": "Que les activités numériques deviennent moins accessibles aux visiteurs.",
-      "C": "Que les horaires d’ouverture soient réduits pendant les travaux."
+      "A": "Perdre le calme du lieu.",
+      "B": "Perdre l’accès aux ordinateurs.",
+      "C": "Avoir des horaires réduits."
      },
      "points": 1,
      "type": "qcm",
@@ -80,74 +84,50 @@ window.SUJET_B2 = {
      "n": 4,
      "enonce": "Comment la bibliothèque a-t-elle essayé d’éviter les conflits entre les usagers ?",
      "options": {
-      "A": "En organisant les espaces selon les différentes activités pratiquées.",
-      "B": "En réservant les zones de travail aux personnes inscrites à une formation.",
-      "C": "En demandant aux visiteurs de réserver leurs places à l’avance."
+      "A": "En créant des zones selon les activités.",
+      "B": "En gardant des places pour les étudiants.",
+      "C": "En rendant la réservation obligatoire."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "A",
      "explication": "La direction a séparé les espaces en fonction de leurs usages."
     },
     {
      "n": 5,
-     "enonce": "Vrai ou faux ? La mairie a augmenté les tarifs d’accès aux nouveaux espaces.",
-     "aides": [
-      "Justifiez votre réponse avec une phrase du texte."
-     ],
-     "points": 1,
-     "type": "vf",
-     "reponse": "Faux",
-     "explication": "« La mairie n’a cependant pas augmenté les tarifs, car l’accès aux espaces demeure gratuit. »"
-    },
-    {
-     "n": 6,
      "enonce": "Quel problème concernant les places proches des prises a été constaté ?",
      "options": {
-      "A": "Les prises électriques tombent régulièrement en panne.",
-      "B": "Ces tables sont réservées aux étudiants pendant les heures de cours.",
-      "C": "Certaines personnes occupent ces places pendant de longues périodes."
+      "A": "Les prises sont souvent en panne.",
+      "B": "Ces places sont réservées aux étudiants.",
+      "C": "Certaines personnes y restent trop longtemps."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "C",
      "explication": "Les mêmes personnes occupent parfois les places proches des prises toute la journée."
     },
     {
-     "n": 7,
+     "n": 6,
      "enonce": "Quel résultat positif n’était pas prévu initialement ?",
      "options": {
-      "A": "Les travailleurs indépendants ont proposé de nouveaux ateliers aux habitués.",
-      "B": "Des échanges se développent entre des visiteurs qui ne se connaissaient pas.",
-      "C": "Les ateliers numériques ont attiré davantage de personnes âgées."
+      "A": "Des ateliers créés par les visiteurs.",
+      "B": "Des rencontres entre inconnus.",
+      "C": "Un public plus âgé."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "B",
      "explication": "Le projet favorise des rencontres entre des publics qui ne se connaissaient pas."
     },
     {
-     "n": 8,
-     "enonce": "Pourquoi d’autres bibliothèques de la région observent-elles cette expérience ?",
-     "options": {
-      "A": "Elles ont déjà adopté cette organisation dans leurs établissements.",
-      "B": "Elles souhaitent confier leur gestion à la même équipe.",
-      "C": "Elles pourraient envisager de s’inspirer de cette expérience."
-     },
-     "points": 1,
-     "type": "qcm",
-     "reponse": "C",
-     "explication": "Elles suivent l’expérience avec intérêt avant de décider éventuellement de l’adopter."
-    },
-    {
-     "n": 9,
+     "n": 7,
      "enonce": "Quelle idée résume le mieux le projet présenté dans le texte ?",
      "options": {
-      "A": "Les bibliothèques peuvent évoluer tout en conservant leur fonction culturelle.",
-      "B": "Les bibliothèques doivent devenir des lieux de formation pour les adultes en reconversion.",
-      "C": "Les bibliothèques devraient réserver leurs services aux personnes qui travaillent sur place."
+      "A": "Se moderniser en gardant son rôle culturel.",
+      "B": "Devenir un centre de formation.",
+      "C": "Réserver le lieu aux travailleurs."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "A",
      "explication": "Le projet cherche à faire évoluer la bibliothèque tout en préservant son identité et sa mission culturelle."
@@ -157,6 +137,7 @@ window.SUJET_B2 = {
   },
   {
    "numero": 2,
+   "cle": "v3",
    "points": 9,
    "titre": "Exercice 2",
    "consigne": "Lisez le document puis répondez aux questions.",
@@ -182,9 +163,9 @@ window.SUJET_B2 = {
      "n": 1,
      "enonce": "Quelle était l’image traditionnelle des vêtements d’occasion ?",
      "options": {
-      "A": "Ils étaient principalement recherchés pour leur originalité.",
-      "B": "Ils étaient surtout associés à la volonté de dépenser moins.",
-      "C": "Ils étaient principalement destinés aux achats des collectivités."
+      "A": "Des habits originaux.",
+      "B": "Un moyen d’économiser.",
+      "C": "Des achats pour les collectivités."
      },
      "points": 1,
      "type": "qcm",
@@ -195,11 +176,11 @@ window.SUJET_B2 = {
      "n": 2,
      "enonce": "Quel est l’un des objectifs sociaux de la boutique de Nantes ?",
      "options": {
-      "A": "Financer des formations diplômantes dans les métiers de la mode.",
-      "B": "Accompagner des personnes qui rencontrent des difficultés pour trouver un emploi.",
-      "C": "Fournir des tenues professionnelles aux salariés des entreprises partenaires."
+      "A": "Former aux métiers de la mode.",
+      "B": "Aider des gens à trouver un travail.",
+      "C": "Habiller des salariés."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "B",
      "explication": "Une partie des recettes finance des actions destinées à accompagner des personnes éloignées de l’emploi."
@@ -208,33 +189,22 @@ window.SUJET_B2 = {
      "n": 3,
      "enonce": "Pourquoi les bénévoles doivent-ils effectuer un tri important ?",
      "options": {
-      "A": "Certains articles déposés ne répondent pas aux conditions nécessaires à leur vente.",
-      "B": "Les vêtements doivent être séparés selon leur prix d’achat initial.",
-      "C": "La boutique reçoit de nombreux vêtements de marque qu’il faut authentifier."
+      "A": "Tout n’est pas vendable.",
+      "B": "Les prix d’origine diffèrent.",
+      "C": "Il faut classer les articles par taille."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "A",
      "explication": "Tous les articles déposés ne peuvent pas être vendus, notamment à cause de leur état ou de leur origine."
     },
     {
      "n": 4,
-     "enonce": "Vrai ou faux ? L’association accepte tous les vêtements qui lui sont apportés.",
-     "aides": [
-      "Justifiez votre réponse avec une phrase du texte."
-     ],
-     "points": 1,
-     "type": "vf",
-     "reponse": "Faux",
-     "explication": "« L’association refuse également les articles dont l’origine ou l’état pose problème. »"
-    },
-    {
-     "n": 5,
      "enonce": "Quel public apprécie particulièrement les ateliers proposés par l’association ?",
      "options": {
-      "A": "Les retraités qui souhaitent apprendre à réparer leurs vêtements.",
-      "B": "Les professionnels de la mode qui préparent leurs collections.",
-      "C": "Les jeunes adultes intéressés par les activités pratiques."
+      "A": "Les retraités.",
+      "B": "Les professionnels de la mode.",
+      "C": "Les jeunes adultes."
      },
      "points": 1,
      "type": "qcm",
@@ -242,56 +212,43 @@ window.SUJET_B2 = {
      "explication": "Les ateliers rencontrent un succès particulier auprès des jeunes adultes."
     },
     {
-     "n": 6,
+     "n": 5,
      "enonce": "Pourquoi la seconde main ne remplacera-t-elle probablement pas complètement les magasins traditionnels ?",
      "options": {
-      "A": "Certains clients souhaitent essayer plusieurs tailles et trouver rapidement un article précis.",
-      "B": "Les boutiques d’occasion ne permettent pas aux clients d’examiner les vêtements avant l’achat.",
-      "C": "Les magasins traditionnels proposent des garanties que les boutiques solidaires ne peuvent pas offrir."
+      "A": "Certains veulent davantage de choix.",
+      "B": "On ne peut pas examiner les articles d’occasion.",
+      "C": "Le neuf offre de meilleures garanties."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "A",
-     "explication": "Certains consommateurs apprécient de pouvoir essayer plusieurs tailles et trouver rapidement un vêtement précis."
+     "explication": "« Certaines personnes préfèrent essayer plusieurs tailles, bénéficier d’un large choix […] »"
     },
     {
-     "n": 7,
+     "n": 6,
      "enonce": "Selon la responsable de l’association, que faut-il faire en plus d’acheter d’occasion ?",
      "options": {
-      "A": "Renouveler régulièrement sa garde-robe pour soutenir les commerces locaux.",
-      "B": "Acheter moins souvent et conserver ses vêtements plus longtemps.",
-      "C": "Privilégier les collections récentes pour suivre les tendances vestimentaires."
+      "A": "Renouveler souvent ses vêtements.",
+      "B": "Acheter moins et garder plus longtemps.",
+      "C": "Suivre les nouvelles tendances."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "B",
      "explication": "La responsable recommande notamment d’acheter moins souvent et de garder ses vêtements plus longtemps."
     },
     {
-     "n": 8,
+     "n": 7,
      "enonce": "Quel projet l’association envisage-t-elle pour développer la collecte ?",
      "options": {
-      "A": "Ouvrir des ateliers de réparation dans les entreprises partenaires.",
-      "B": "Confier la collecte des vêtements à des magasins spécialisés.",
-      "C": "Collaborer avec des entreprises qui renouvellent les tenues professionnelles."
+      "A": "Ouvrir des ateliers en entreprise.",
+      "B": "Confier la collecte à des magasins.",
+      "C": "Récupérer des tenues de travail."
      },
      "points": 1,
      "type": "qcm",
      "reponse": "C",
      "explication": "L’association souhaite travailler avec des entreprises qui changent régulièrement les vêtements professionnels de leurs salariés."
-    },
-    {
-     "n": 9,
-     "enonce": "Quel nouveau service l’équipe envisage-t-elle de proposer ?",
-     "options": {
-      "A": "Un service de retouche gratuit pour les vêtements achetés en boutique.",
-      "B": "Des rendez-vous individuels avec des stylistes professionnels.",
-      "C": "Des fiches pratiques donnant des conseils pour entretenir les vêtements."
-     },
-     "points": 1,
-     "type": "qcm",
-     "reponse": "C",
-     "explication": "L’équipe envisage de créer des fiches pratiques sur l’entretien et la durée de vie des vêtements."
     }
    ],
    "total": "Total exercice 2 : 9 points"

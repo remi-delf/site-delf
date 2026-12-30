@@ -14,6 +14,9 @@
 // Si les questions d'un sujet changent : augmenter « version » dans son fichier (1 si absent). Un sujet corrigé dans une
 // ancienne version s'ouvre alors non corrigé : l'ancien score reste jusqu'à la prochaine correction, aucune réponse n'est effacée.
 //
+// Si les questions d'un exercice sont renumérotées : lui donner aussi un nouveau « cle » (exemple : « v3 »). Ses réponses sont
+// alors gardées sous « 1-v3-1 »… : une ancienne réponse ne peut pas passer sur une autre question.
+//
 // Stockage : une seule clé, « delf-b2 » (aucune autre clé n'est lue ni écrite, sauf
 // delf-langue, lue par js/langues.js pour le pied de page).
 
@@ -89,7 +92,7 @@
     document.title = "DELF B2 – Compréhension des écrits – Sujet " + S.numero;
     var questions = [];
     S.exercices.forEach(function (e) { e.questions.forEach(function (q) {
-      q.id = e.numero + (q.type === "qui" ? "-qui-" : "-") + q.n;
+      q.id = e.numero + (e.cle ? "-" + e.cle : "") + (q.type === "qui" ? "-qui-" : "-") + q.n;
       if (q.type === "qui") q.noms = e.document.temoignages.map(function (t) { return t.nom; });
       questions.push(q);
     }); });
@@ -184,7 +187,7 @@
       resultat.textContent = "Votre score : " + fmt(s) + " / " + MAX;
       var courtes = questions.filter(function (q) { return q.type === "courte"; }).length;
       conseil.textContent = (courtes ? "Pour la question à réponse courte, comparez votre réponse avec la réponse attendue et cochez la case si elle est juste : le score se met à jour. " : "") +
-        "Pour les vrai/faux, le point compte seulement pour « Vrai » ou « Faux » : comparez vous-même votre justification avec celle du corrigé.";
+        (questions.some(function (q) { return q.type === "vf"; }) ? "Pour les vrai/faux, le point compte seulement pour « Vrai » ou « Faux » : comparez vous-même votre justification avec celle du corrigé." : "");
     }
 
     function corriger() {
