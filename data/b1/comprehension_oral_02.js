@@ -2,6 +2,8 @@
 // Généré par script à partir du fichier du propriétaire (« B1 oral sujet 2 ») : consignes, textes, questions,
 // choix, réponses, points et preuves recopiés tels quels, avec 9 petites corrections validées par le propriétaire :
 // questions 7 et 20 ; choix des questions 3 (C), 6 (C), 10 (B), 12 (B), 13 (A) et 19 (C) ; preuve de la question 18 (une phrase de plus).
+// Le 30/12/2026, les 60 choix ont été raccourcis (textes du propriétaire, avec des corrections validées par lui aux questions 1, 4, 5, 8 et 17),
+// et la question 9 commence par « Où » au lieu de « Comment ». Le reste est inchangé.
 // Dans ce commentaire, les questions sont numérotées de 1 à 20 ; sur la page, la numérotation recommence à chaque exercice.
 // Seul ajout : <span data-s="a">…</span> autour de la preuve de chaque réponse, surlignée à la correction.
 // Pas d'explication à la correction : transcription et preuve surlignée.
@@ -31,9 +33,9 @@ window.SUJET_B1_COMPREHENSION_ORAL = {
      "s": "a",
      "q": "Pourquoi Mathis souhaite-t-il apprendre l'italien ?",
      "choix": [
-      "Il prévoit de travailler dans un restaurant italien.",
-      "Il aimerait communiquer avec la famille de sa compagne.",
-      "Il prépare un voyage professionnel dans une ville italienne."
+      "Pour travailler dans un restaurant italien.",
+      "Pour communiquer avec les proches de sa compagne.",
+      "Pour préparer un voyage professionnel."
      ],
      "r": 1,
      "p": 1
@@ -43,9 +45,9 @@ window.SUJET_B1_COMPREHENSION_ORAL = {
      "s": "b",
      "q": "Pourquoi Mathis préfère-t-il suivre des cours avec un professeur ?",
      "choix": [
-      "Il pense qu'un horaire fixe l'empêchera d'abandonner.",
-      "Il trouve les applications trop compliquées à utiliser.",
-      "Il souhaite recevoir des exercices à faire chaque matin."
+      "Il risquera moins d'abandonner.",
+      "Les applications sont trop compliquées.",
+      "Il veut des exercices chaque jour."
      ],
      "r": 0,
      "p": 1.5
@@ -55,9 +57,9 @@ window.SUJET_B1_COMPREHENSION_ORAL = {
      "s": "c",
      "q": "Qu'est-ce qui motive Romane à apprendre la photographie ?",
      "choix": [
-      "Elle voudrait acheter un appareil plus performant.",
-      "Elle espère pouvoir en faire bientôt son métier.",
-      "Elle voudrait réussir ses photos lors de ses sorties."
+      "Acheter un meilleur appareil.",
+      "En faire son métier.",
+      "Faire de belles photos en promenade."
      ],
      "r": 2,
      "p": 1
@@ -67,9 +69,9 @@ window.SUJET_B1_COMPREHENSION_ORAL = {
      "s": "d",
      "q": "Quel problème Mathis rencontre-t-il avec les horaires proposés ?",
      "choix": [
-      "Il doit accompagner sa copine à ses cours le jeudi.",
-      "Son emploi le retient tard l'un des deux soirs.",
-      "Il travaille systématiquement le soir toute la semaine."
+      "Il voit sa compagne le jeudi.",
+      "Un des soirs, il travaille tard.",
+      "Il travaille tous les soirs."
      ],
      "r": 1,
      "p": 1.5
@@ -79,9 +81,9 @@ window.SUJET_B1_COMPREHENSION_ORAL = {
      "s": "e",
      "q": "Quelle information Romane donne-t-elle sur le cours de photographie ?",
      "choix": [
-      "Le prix comprend l'achat d'un appareil personnel.",
-      "Les participants doivent apporter leur propre matériel.",
-      "On peut commencer sans avoir son propre équipement."
+      "Le prix comprend un appareil.",
+      "Il faut venir avec son appareil dès le début.",
+      "On peut commencer sans avoir d'appareil."
      ],
      "r": 2,
      "p": 1
@@ -91,9 +93,9 @@ window.SUJET_B1_COMPREHENSION_ORAL = {
      "s": "f",
      "q": "Que décident finalement les deux amis ?",
      "choix": [
-      "Ils vont assister à une rencontre pour obtenir des renseignements.",
-      "Ils vont s'inscrire tout de suite aux deux formations proposées.",
-      "Ils vont attendre l'année prochaine pour choisir un cours."
+      "Se renseigner avant de choisir.",
+      "S'inscrire tout de suite aux deux cours.",
+      "Attendre l'année prochaine."
      ],
      "r": 0,
      "p": 1
@@ -121,9 +123,9 @@ window.SUJET_B1_COMPREHENSION_ORAL = {
      "s": "a",
      "q": "Pourquoi l'association Roue Libre propose-t-elle des cours de vélo ?",
      "choix": [
-      "Pour entraîner les habitants à de longues sorties sportives.",
-      "Pour réduire le nombre de voitures dans le centre de la ville.",
-      "Pour répondre au besoin de gens peu habitués à ce transport."
+      "Pour préparer des courses sportives.",
+      "Pour réduire la circulation en ville.",
+      "Pour aider des adultes à s'y mettre."
      ],
      "r": 2,
      "p": 1
@@ -133,9 +135,9 @@ window.SUJET_B1_COMPREHENSION_ORAL = {
      "s": "b",
      "q": "À quels adultes les cours sont-ils également destinés ?",
      "choix": [
-      "À ceux qui tiennent sur deux roues sans se sentir à l'aise.",
-      "À ceux qui conduisent souvent près de nombreux cyclistes.",
-      "À ceux qui roulent vite et veulent aller beaucoup plus loin."
+      "À ceux qui ne sont pas à l'aise.",
+      "À ceux qui veulent réparer leur vélo.",
+      "À ceux qui veulent rouler plus vite."
      ],
      "r": 0,
      "p": 1
@@ -143,11 +145,11 @@ window.SUJET_B1_COMPREHENSION_ORAL = {
     {
      "doc": "d1",
      "s": "c",
-     "q": "Comment se déroulent les premières séances ?",
+     "q": "Où se déroulent les premières séances ?",
      "choix": [
-      "Les participants roulent tout de suite dans un parc de la ville.",
-      "Les débutants s'exercent là où aucun véhicule ne passe.",
-      "Les participants suivent un moniteur dans des rues calmes."
+      "Dans un parc de la ville.",
+      "Dans un endroit sans voitures.",
+      "Dans des rues calmes."
      ],
      "r": 1,
      "p": 1
@@ -157,9 +159,9 @@ window.SUJET_B1_COMPREHENSION_ORAL = {
      "s": "d",
      "q": "Quel est l'objectif principal des cours selon Nora ?",
      "choix": [
-      "Apprendre à parcourir de longues distances rapidement.",
-      "Préparer les participants à des compétitions.",
-      "Permettre à chacun de faire ses trajets sans inquiétude."
+      "Rouler vite et longtemps.",
+      "Participer à des compétitions.",
+      "Se déplacer sans inquiétude."
      ],
      "r": 2,
      "p": 1.5
@@ -169,9 +171,9 @@ window.SUJET_B1_COMPREHENSION_ORAL = {
      "s": "e",
      "q": "Que propose l'association aux personnes qui ont peu de moyens ?",
      "choix": [
-      "Six premières séances gratuites, puis un abonnement.",
-      "La possibilité de payer après la toute dernière séance.",
-      "Un tarif plus avantageux, sans équipement à acheter."
+      "Des séances gratuites.",
+      "Un paiement à la fin.",
+      "Un tarif moins élevé."
      ],
      "r": 2,
      "p": 1.5
@@ -181,9 +183,9 @@ window.SUJET_B1_COMPREHENSION_ORAL = {
      "s": "f",
      "q": "Comment se déroule l'inscription à l'association ?",
      "choix": [
-      "Les candidats envoient un dossier, puis attendent une réponse.",
-      "Les intéressés se font connaître, puis parlent de leurs besoins.",
-      "Ils choisissent un groupe pendant une sortie du dimanche."
+      "On envoie un dossier écrit.",
+      "On parle d'abord de ses besoins.",
+      "On s'inscrit pendant une sortie."
      ],
      "r": 1,
      "p": 1.5
@@ -193,9 +195,9 @@ window.SUJET_B1_COMPREHENSION_ORAL = {
      "s": "g",
      "q": "Quel changement Nora observe-t-elle chez certains participants ?",
      "choix": [
-      "Ils se servent désormais du vélo dans leur vie de tous les jours.",
-      "Ils renoncent peu à peu à tous leurs déplacements à pied.",
-      "Ils deviennent à leur tour des moniteurs de l'association."
+      "Le vélo fait partie de leur quotidien.",
+      "Ils ne se déplacent plus à pied.",
+      "Ils deviennent moniteurs à leur tour."
      ],
      "r": 0,
      "p": 1.5
@@ -223,9 +225,9 @@ window.SUJET_B1_COMPREHENSION_ORAL = {
      "s": "a",
      "q": "Qu'est-ce qui a donné à Quentin l'idée de créer son entreprise ?",
      "choix": [
-      "Il souhaitait ouvrir une nouvelle boulangerie dans sa région.",
-      "Il refusait que de bons aliments soient mis aux ordures.",
-      "Il cherchait un moyen de vendre du pain à prix réduit."
+      "L'envie d'ouvrir une boulangerie.",
+      "Le refus de voir jeter du bon pain.",
+      "L'envie de vendre du pain moins cher."
      ],
      "r": 1,
      "p": 1.5
@@ -235,9 +237,9 @@ window.SUJET_B1_COMPREHENSION_ORAL = {
      "s": "b",
      "q": "Comment les invendus arrivent-ils à l'atelier ?",
      "choix": [
-      "Les boulangers les apportent eux-mêmes le lendemain matin.",
-      "Des associations les déposent après leurs distributions.",
-      "Des employés vont les chercher une fois les magasins fermés."
+      "Les boulangers les apportent.",
+      "Des associations les déposent.",
+      "Des employés vont les chercher."
      ],
      "r": 2,
      "p": 1
@@ -247,9 +249,9 @@ window.SUJET_B1_COMPREHENSION_ORAL = {
      "s": "c",
      "q": "Que devient une partie du pain récupéré ?",
      "choix": [
-      "Elle est transformée en produits qui peuvent accompagner des repas.",
-      "Elle est congelée pour être revendue dans les magasins plusieurs semaines après.",
-      "Elle est utilisée uniquement pour nourrir des animaux."
+      "De nouveaux aliments.",
+      "Des produits congelés.",
+      "De la nourriture pour animaux."
      ],
      "r": 0,
      "p": 1
@@ -259,9 +261,9 @@ window.SUJET_B1_COMPREHENSION_ORAL = {
      "s": "d",
      "q": "Que devient le pain encore assez frais ?",
      "choix": [
-      "Il est revendu moins cher le lendemain dans les magasins.",
-      "Il est servi aux clients lors des dégustations sur les marchés.",
-      "Il est offert à des groupes qui aident à nourrir les gens."
+      "Il est revendu moins cher.",
+      "Il sert à des dégustations.",
+      "Il est donné à des gens dans le besoin."
      ],
      "r": 2,
      "p": 1
@@ -271,9 +273,9 @@ window.SUJET_B1_COMPREHENSION_ORAL = {
      "s": "e",
      "q": "Quelle difficulté l'entreprise a-t-elle rencontrée au début ?",
      "choix": [
-      "Les associations refusaient de recevoir les produits récupérés.",
-      "Des vendeurs avaient peur pour leur image ou leur temps.",
-      "Les clients demandaient uniquement du pain fabriqué le matin."
+      "Le refus des associations.",
+      "Les craintes de certains commerçants.",
+      "Le manque de personnel."
      ],
      "r": 1,
      "p": 1.5
@@ -283,9 +285,9 @@ window.SUJET_B1_COMPREHENSION_ORAL = {
      "s": "f",
      "q": "Comment Quentin a-t-il réussi à rassurer les consommateurs ?",
      "choix": [
-      "En les invitant à goûter et à s'informer sur sa démarche.",
-      "En distribuant gratuitement tous les produits dans les boulangeries.",
-      "En expliquant que les produits étaient fabriqués avec du pain frais."
+      "En faisant goûter ses produits.",
+      "En baissant ses prix.",
+      "En utilisant du pain frais."
      ],
      "r": 0,
      "p": 1.5
@@ -295,9 +297,9 @@ window.SUJET_B1_COMPREHENSION_ORAL = {
      "s": "g",
      "q": "Que souhaite faire Quentin dans les prochaines années ?",
      "choix": [
-      "Récupérer la totalité des invendus alimentaires de la région.",
-      "Grandir peu à peu en continuant à bien travailler.",
-      "Remplacer progressivement les boulangeries partenaires."
+      "Récupérer tous les invendus.",
+      "Se développer petit à petit.",
+      "Remplacer des boulangeries."
      ],
      "r": 1,
      "p": 1.5
