@@ -1,8 +1,12 @@
 // DELF B2 – Compréhension des écrits – Sujet 2.
 // Généré par script à partir du fichier de Rémi (textes, questions et corrigé recopiés tels quels).
 // Ne pas retaper à la main : modifier le fichier source puis relancer le script.
+// Le 30/12/2026, les 7 questions de l'exercice 3 ont été remplacées par 6 phrases « Qui pense cela ? » (type « qui »), validées par le propriétaire.
+// Les textes et les exercices 1 et 2 n'ont pas changé. Les explications de l'exercice 3 sont des citations du texte.
+// version : à augmenter si les questions changent encore (js/b2/ecrits.js protège alors l'ancien score).
 window.SUJET_B2 = {
  "numero": 2,
+ "version": 2,
  "entete": [
   "B2_CE_examen_sujet02.txt",
   "DELF B2 – COMPRÉHENSION DES ÉCRITS",
@@ -292,7 +296,7 @@ window.SUJET_B2 = {
    "numero": 3,
    "points": 7,
    "titre": "Exercice 3",
-   "consigne": "Lisez les trois témoignages puis répondez aux questions.",
+   "consigne": "Qui pense cela ? Pour chaque phrase, choisissez Élodie, Sami ou Victor. Une même personne peut être choisie plusieurs fois.",
    "document": {
     "titre": "FORUM : LES MAGASINS SANS EMBALLAGE SONT-ILS UNE BONNE SOLUTION ?",
     "temoignages": [
@@ -322,92 +326,51 @@ window.SUJET_B2 = {
    "questions": [
     {
      "n": 1,
-     "enonce": "Quel avantage Élodie a-t-elle découvert en plus de la réduction des déchets ?",
-     "options": {
-      "A": "Elle paie moins cher ses produits qu’auparavant.",
-      "B": "Elle achète la quantité qui correspond à ses besoins.",
-      "C": "Elle prépare ses courses sans apporter de contenants."
-     },
+     "enonce": "Pouvoir acheter juste la quantité nécessaire est un vrai avantage.",
      "points": 1,
-     "type": "qcm",
-     "reponse": "B",
-     "explication": "Élodie explique qu’elle peut acheter exactement la quantité dont elle a besoin."
+     "type": "qui",
+     "reponse": "Élodie",
+     "explication": "« je peux acheter exactement la quantité dont j’ai besoin »"
     },
     {
      "n": 2,
-     "enonce": "Quel est le principal reproche de Sami concernant les commerces spécialisés ?",
-     "options": {
-      "A": "Ils proposent peu de produits alimentaires aux clients.",
-      "B": "Ils obligent les familles à acheter de grands paquets.",
-      "C": "Ils sont éloignés et certains produits coûtent davantage."
-     },
-     "points": 1,
-     "type": "qcm",
-     "reponse": "C",
-     "explication": "Sami souligne que l’épicerie est assez loin de son domicile et que certains produits sont plus chers qu’en supermarché."
+     "enonce": "Acheter sans emballage n’est qu’une manière parmi d’autres de consommer de façon responsable.",
+     "points": 1.5,
+     "type": "qui",
+     "reponse": "Victor",
+     "explication": "« il constitue une possibilité intéressante parmi plusieurs façons de consommer plus raisonnablement. »"
     },
     {
      "n": 3,
-     "enonce": "Quel problème Victor doit-il particulièrement gérer dans son magasin ?",
-     "options": {
-      "A": "Le nombre de clients diminue pendant les week-ends.",
-      "B": "La propreté des contenants et le suivi des stocks.",
-      "C": "La recherche de fournisseurs installés à l’étranger."
-     },
+     "enonce": "La vente sans emballage devrait être proposée dans les magasins habituels.",
      "points": 1,
-     "type": "qcm",
-     "reponse": "B",
-     "explication": "Victor présente l’hygiène et la gestion des stocks comme les principaux défis de son activité."
+     "type": "qui",
+     "reponse": "Sami",
+     "explication": "« Je préférerais que les grandes surfaces développent davantage les rayons en vrac »"
     },
     {
      "n": 4,
-     "enonce": "Vrai ou faux ? Élodie trouve que faire ses courses sans emballage ne demande aucune préparation.",
-     "aides": [
-      "Justifiez votre réponse."
-     ],
+     "enonce": "La propreté exige une attention particulière.",
      "points": 1,
-     "type": "vf",
-     "reponse": "Faux",
-     "explication": "Élodie explique qu’il faut penser à apporter ses contenants et prévoir du temps pour remplir les récipients."
+     "type": "qui",
+     "reponse": "Victor",
+     "explication": "« Le principal défi concerne l’hygiène et la gestion des stocks. Les contenants doivent être propres et les produits correctement protégés. »"
     },
     {
      "n": 5,
-     "enonce": "Quelle évolution Sami souhaite-t-il voir dans les grandes surfaces ?",
-     "options": {
-      "A": "Développer les rayons de produits vendus en vrac.",
-      "B": "Retirer des rayons les produits en petites quantités.",
-      "C": "Fermer les commerces spécialisés dans la vente en vrac."
-     },
-     "points": 1,
-     "type": "qcm",
-     "reponse": "A",
-     "explication": "Sami préférerait que les grandes surfaces développent davantage les rayons en vrac."
+     "enonce": "Cette façon d’acheter coûte parfois trop cher pour certains ménages.",
+     "points": 1.5,
+     "type": "qui",
+     "reponse": "Sami",
+     "explication": "« les prix de certains produits sont plus élevés que dans les supermarchés. Pour une famille qui dispose d’un budget limité, la différence peut compter. »"
     },
     {
      "n": 6,
-     "enonce": "Quelle opinion les trois témoignages partagent-ils ?",
-     "options": {
-      "A": "Le vrac devrait prendre la place des supermarchés.",
-      "B": "Le vrac coûte moins cher que les supermarchés.",
-      "C": "Le vrac a des avantages, mais aussi des limites."
-     },
+     "enonce": "Après une longue journée, ce mode d’achat n’est pas très commode.",
      "points": 1,
-     "type": "qcm",
-     "reponse": "C",
-     "explication": "Les témoignages présentent des avantages, mais évoquent aussi des contraintes pratiques et des limites."
-    },
-    {
-     "n": 7,
-     "enonce": "Quelle personne insiste sur le fait que le vrac n’est pas une solution parfaite ?",
-     "options": {
-      "A": "Victor.",
-      "B": "Élodie.",
-      "C": "Sami."
-     },
-     "points": 1,
-     "type": "qcm",
-     "reponse": "A",
-     "explication": "Victor précise qu’il ne faut pas présenter le vrac comme une solution parfaite."
+     "type": "qui",
+     "reponse": "Élodie",
+     "explication": "« Ce n’est donc pas toujours pratique lorsque je rentre tard du travail. »"
     }
    ],
    "total": "Total exercice 3 : 7 points"
