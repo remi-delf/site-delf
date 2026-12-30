@@ -1,8 +1,12 @@
 // DELF B2 – Compréhension des écrits – Sujet 1.
 // Généré par script à partir du fichier de Rémi (textes, questions et corrigé recopiés tels quels).
 // Ne pas retaper à la main : modifier le fichier source puis relancer le script.
+// Le 30/12/2026, les 7 questions de l'exercice 3 ont été remplacées par 6 phrases « Qui pense cela ? » (type « qui »), validées par le propriétaire.
+// Les textes et les exercices 1 et 2 n'ont pas changé. Les explications de l'exercice 3 sont des citations du texte.
+// version : à augmenter si les questions changent encore (js/b2/ecrits.js protège alors l'ancien score).
 window.SUJET_B2 = {
  "numero": 1,
+ "version": 2,
  "entete": [
   "B2_CE_examen_sujet01.txt",
   "DELF B2 – COMPRÉHENSION DES ÉCRITS",
@@ -296,7 +300,7 @@ window.SUJET_B2 = {
    "numero": 3,
    "points": 7,
    "titre": "Exercice 3",
-   "consigne": "Lisez les trois témoignages puis répondez aux questions.",
+   "consigne": "Qui pense cela ? Pour chaque phrase, choisissez Maya, Thomas ou Inès. Une même personne peut être choisie plusieurs fois.",
    "document": {
     "titre": "FORUM : FAUT-IL RÉDUIRE LA SEMAINE DE TRAVAIL ?",
     "temoignages": [
@@ -326,90 +330,51 @@ window.SUJET_B2 = {
    "questions": [
     {
      "n": 1,
-     "enonce": "Pourquoi Maya considère-t-elle l’expérience de manière plutôt positive ?",
-     "options": {
-      "A": "Elle a obtenu une augmentation de salaire après la période d’essai.",
-      "B": "Elle apprécie une meilleure organisation et dispose d’une journée supplémentaire.",
-      "C": "Elle bénéficie désormais de journées de travail plus courtes."
-     },
+     "enonce": "Des journées de travail plus longues peuvent fatiguer les salariés.",
      "points": 1,
-     "type": "qcm",
-     "reponse": "B",
-     "explication": "Maya apprécie la meilleure organisation du travail et la journée supplémentaire dont elle dispose."
+     "type": "qui",
+     "reponse": "Thomas",
+     "explication": "« Certains collègues trouvent ce rythme fatigant et préfèrent finalement travailler cinq jours avec des journées moins longues. »"
     },
     {
      "n": 2,
-     "enonce": "Quel problème Thomas rencontre-t-il dans son entreprise ?",
-     "options": {
-      "A": "Les demandes urgentes compliquent parfois le suivi des clients.",
-      "B": "Les demandes des clients ont fortement diminué depuis le changement.",
-      "C": "Les salariés manquent de temps pour planifier leurs tâches à l’avance."
-     },
-     "points": 1,
-     "type": "qcm",
-     "reponse": "A",
-     "explication": "Thomas explique que les demandes urgentes rendent parfois difficile la réponse aux clients pendant les journées libres de ses collègues."
+     "enonce": "Après des doutes au départ, l’essai s’est révélé encourageant.",
+     "points": 1.5,
+     "type": "qui",
+     "reponse": "Maya",
+     "explication": "« J’étais assez sceptique au début » ; « Pourtant, l’expérience a été plutôt positive. »"
     },
     {
      "n": 3,
-     "enonce": "Selon Inès, quelle question est plus importante que le nombre de jours travaillés ?",
-     "options": {
-      "A": "Le nombre de jours de congé accordés aux salariés.",
-      "B": "La manière dont le temps de travail est réellement utilisé.",
-      "C": "La possibilité d’adopter le même rythme dans les différentes équipes."
-     },
+     "enonce": "On peut être plus efficace sans supprimer un jour de travail.",
      "points": 1,
-     "type": "qcm",
-     "reponse": "B",
-     "explication": "Inès estime qu’il faut surtout réfléchir à l’efficacité réelle du temps passé au travail."
+     "type": "qui",
+     "reponse": "Inès",
+     "explication": "« nous avons gagné du temps sans modifier le nombre de jours travaillés. »"
     },
     {
      "n": 4,
-     "enonce": "Vrai ou faux ? Maya pense qu’une semaine de quatre jours doit être organisée exactement de la même façon dans tous les métiers.",
-     "aides": [
-      "Justifiez votre réponse."
-     ],
+     "enonce": "Répondre vite aux clients devient difficile quand quelqu’un est en repos.",
      "points": 1,
-     "type": "vf",
-     "reponse": "Faux",
-     "explication": "Maya précise qu’il faut trouver une organisation adaptée à chaque métier."
+     "type": "qui",
+     "reponse": "Thomas",
+     "explication": "« les demandes urgentes sont fréquentes et il devient parfois difficile de trouver quelqu’un pour répondre à un client pendant la journée libre d’un collègue. »"
     },
     {
      "n": 5,
-     "enonce": "Vrai ou faux ? Thomas estime que certains salariés peuvent trouver les quatre journées de travail trop longues.",
-     "aides": [
-      "Justifiez votre réponse."
-     ],
-     "points": 1,
-     "type": "vf",
-     "reponse": "Vrai",
-     "explication": "Thomas explique que certains collègues trouvent le rythme des quatre journées trop fatigant."
+     "enonce": "Avant de réduire le nombre de jours, il faut examiner la façon de travailler.",
+     "points": 1.5,
+     "type": "qui",
+     "reponse": "Inès",
+     "explication": "« une semaine de quatre jours peut être intéressante, mais seulement si l’entreprise analyse d’abord son fonctionnement. »"
     },
     {
      "n": 6,
-     "enonce": "Quelle opinion les trois témoignages ont-ils en commun ?",
-     "options": {
-      "A": "L’organisation doit tenir compte des contraintes propres aux activités professionnelles.",
-      "B": "Les salariés devraient pouvoir choisir librement leurs jours de présence.",
-      "C": "Une semaine de quatre jours donne de bons résultats dans la plupart des entreprises."
-     },
+     "enonce": "Un jour libre en plus facilite la vie personnelle.",
      "points": 1,
-     "type": "qcm",
-     "reponse": "A",
-     "explication": "Les trois témoignages soulignent l’importance d’adapter l’organisation aux réalités professionnelles."
-    },
-    {
-     "n": 7,
-     "enonce": "Quelle personne considère que réduire les réunions peut améliorer l’efficacité sans réduire le nombre de jours travaillés ?",
-     "options": {
-      "A": "Thomas, qui explique les difficultés liées aux demandes urgentes.",
-      "B": "Maya, dont l’équipe a maintenu cinq jours de travail après avoir supprimé les réunions.",
-      "C": "Inès, qui décrit les changements réalisés dans son service."
-     },
-     "points": 1,
-     "type": "qcm",
-     "reponse": "C",
-     "explication": "Inès explique que son service a supprimé plusieurs réunions inutiles et gagné du temps sans modifier le nombre de jours travaillés."
+     "type": "qui",
+     "reponse": "Maya",
+     "explication": "« j’ai surtout apprécié de disposer d’une journée supplémentaire pour mes démarches administratives et mes activités personnelles. »"
     }
    ],
    "total": "Total exercice 3 : 7 points"

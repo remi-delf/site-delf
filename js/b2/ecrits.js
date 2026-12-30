@@ -3,11 +3,16 @@
 // Avec ?sujet=1, ?sujet=2… : charge data/b2/ecrits_01.js… (window.SUJET_B2).
 // Ajouter un sujet = ajouter un fichier de données et une ligne dans data/b2/liste.js : le code ne change pas.
 //
-// Notation : 1 point par question.
+// Notation : points indiqués pour chaque question dans le fichier du sujet (1 ou 1,5).
 // - QCM (A, B, C) : corrigé automatiquement.
 // - Vrai / faux : point donné sur « Vrai » ou « Faux » seulement ; la justification attendue
 //   s'affiche pour que l'élève compare lui-même.
+// - Qui pense cela (« qui ») : un bouton par personne (noms des témoignages du document), corrigé automatiquement.
+//   « reponse » = le nom. Ces réponses sont gardées sous « 3-qui-1 », « 3-qui-2 »… : jamais mélangées avec d'anciennes réponses.
 // - Réponse courte : la réponse attendue s'affiche ; l'élève coche « J'ai la bonne réponse ».
+//
+// Si les questions d'un sujet changent : augmenter « version » dans son fichier (1 si absent). Un sujet corrigé dans une
+// ancienne version s'ouvre alors non corrigé : l'ancien score reste jusqu'à la prochaine correction, aucune réponse n'est effacée.
 //
 // Stockage : une seule clé, « delf-b2 » (aucune autre clé n'est lue ni écrite, sauf
 // delf-langue, lue par js/langues.js pour le pied de page).
@@ -83,7 +88,11 @@
   function demarrer(S) {
     document.title = "DELF B2 – Compréhension des écrits – Sujet " + S.numero;
     var questions = [];
-    S.exercices.forEach(function (e) { e.questions.forEach(function (q) { q.id = e.numero + "-" + q.n; questions.push(q); }); });
+    S.exercices.forEach(function (e) { e.questions.forEach(function (q) {
+      q.id = e.numero + (q.type === "qui" ? "-qui-" : "-") + q.n;
+      if (q.type === "qui") q.noms = e.document.temoignages.map(function (t) { return t.nom; });
+      questions.push(q);
+    }); });
     var MAX = questions.reduce(function (a, q) { return a + q.points; }, 0);
     document.getElementById("sous-titre").textContent = "Sujet " + S.numero + " · 1 heure · " + MAX + " points";
 
@@ -113,10 +122,14 @@
 
     function questionHtml(q) {
       var id = "q" + q.id, h = '<div class="q" id="' + id + '"><b>' + q.n + ". " + esc(q.enonce) +
-        ' <span class="pts">' + q.points + " point" + (q.points > 1 ? "s" : "") + "</span></b>";
+        ' <span class="pts">' + fmt(q.points) + " point" + (q.points > 1 ? "s" : "") + "</span></b>";
       if (q.type === "qcm") {
         h += '<div class="choix">' + Object.keys(q.options).map(function (L) {
           return '<label><input type="radio" name="' + id + '" value="' + L + '"> <span><b>' + L + ".</b> " + esc(q.options[L]) + "</span></label>";
+        }).join("") + "</div>";
+      } else if (q.type === "qui") {
+        h += '<div class="choix compacts qui">' + q.noms.map(function (nom) {
+          return '<label><input type="radio" name="' + id + '" value="' + esc(nom) + '"> ' + esc(nom) + "</label>";
         }).join("") + "</div>";
       } else if (q.type === "vf") {
         h += '<div class="choix compacts vf">' + ["Vrai", "Faux"].map(function (v) {
@@ -135,6 +148,7 @@
 
     // ----- Brouillon : réponses gardées à chaque changement -----
     var etat = lireSujet(n);
+    if ((etat.version || 1) !== (S.version || 1)) { etat.corrige = false; etat.version = S.version || 1; }
     if (!etat.reponses || typeof etat.reponses !== "object") etat.reponses = {};
     if (!etat.textes || typeof etat.textes !== "object") etat.textes = {};
     if (!etat.coches || typeof etat.coches !== "object") etat.coches = {};
@@ -179,22 +193,24 @@
         var bloc = document.getElementById("q" + q.id), fb = bloc.querySelector(".fb");
         bloc.querySelectorAll("input, textarea").forEach(function (x) { x.disabled = true; });
         var rep = etat.reponses[q.id];
-        if (q.type === "qcm" || q.type === "vf") {
+        if (q.type !== "courte") {
           bloc.querySelectorAll(".choix label").forEach(function (l) {
             var v = l.querySelector("input").value;
             if (v === q.reponse) l.classList.add("good");
             else if (v === rep) l.classList.add("bad");
           });
           var juste = rep === q.reponse;
-          fb.innerHTML = (juste ? '<p class="ok">✔ Bonne réponse (+' + q.points + ")</p>"
+          fb.innerHTML = (juste ? '<p class="ok">✔ Bonne réponse (+' + fmt(q.points) + ")</p>"
                                 : '<p class="ko">✘ ' + (rep ? "Réponse fausse" : "Pas de réponse") + "</p>") +
-            (q.type === "qcm"
+            (q.type === "qui"
+              ? "<p><b>Réponse : " + esc(q.reponse) + ".</b></p><p>" + esc(q.explication) + "</p>"
+              : q.type === "qcm"
               ? "<p><b>Réponse : " + q.reponse + ".</b> " + esc(q.options[q.reponse]) + "</p><p>" + esc(q.explication) + "</p>"
               : "<p><b>Réponse : " + q.reponse + ".</b></p><p><b>Justification attendue :</b> " + esc(q.explication) + "</p>" +
                 '<p class="aide">Comparez avec votre justification.</p>');
         } else {
           fb.innerHTML = "<p><b>Réponse attendue :</b> " + esc(q.reponse) + "</p>" +
-            '<label class="coche-b2"><input type="checkbox"' + (etat.coches[q.id] ? " checked" : "") + "> J'ai la bonne réponse (+" + q.points + " point)</label>";
+            '<label class="coche-b2"><input type="checkbox"' + (etat.coches[q.id] ? " checked" : "") + "> J'ai la bonne réponse (+" + fmt(q.points) + " point)</label>";
           fb.querySelector("input").addEventListener("change", function () {
             etat.coches[q.id] = this.checked; majScore();
           });

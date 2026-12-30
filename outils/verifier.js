@@ -196,6 +196,12 @@
           if (choixOk(cles.map(function (k) { return q.options[k]; }), oq) && cles.indexOf(q.reponse) < 0)
             erreur(oq, "la bonne réponse « " + q.reponse + " » n'existe pas parmi les choix " + cles.join(", "));
         } else if (type === "vf") { if (q.reponse !== "Vrai" && q.reponse !== "Faux") erreur(oq, "réponse vrai/faux invalide : « " + q.reponse + " »"); }
+        else if (type === "qui") {
+          var noms = ((ex.document || {}).temoignages || []).map(function (t) { return t.nom; });
+          if (noms.length < 2) erreur(oq, "type « qui » sans témoignages");
+          else if (noms.indexOf(q.reponse) < 0) erreur(oq, "la réponse « " + q.reponse + " » n'est pas une personne du document (" + noms.join(", ") + ")");
+          if (vide(q.explication)) erreur(oq, "explication vide");
+        }
         else if (type === "courte") { if (vide(q.reponse)) erreur(oq, "réponse attendue vide"); }
         else erreur(oq, "type de question inconnu : « " + type + " »");
         if (b2 && type !== "courte") { if (vide(q.explication)) avert(oq, "explication vide"); else citations(q.explication, doc, oq); }
