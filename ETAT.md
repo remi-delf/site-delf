@@ -183,7 +183,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
   (à ajouter si les explications sont fournies).
 - Explications A2 (examens, compréhension des écrits) : 3 citations résumées, pas exactes
   (sujet 1 ex. 1 q. 4, sujet 2 ex. 1 q. 1, sujet 8 ex. 1 q. 2) : à rendre exactes ou à laisser.
-- Prénom encore présent dans les commentaires de 116 fichiers (data/) : à retirer ou à laisser.
+- Prénom retiré des commentaires des fichiers (data/) le 31/12/2026, remplacé par « le propriétaire » : ne plus jamais l'écrire dans le dépôt. L'adresse du site, l'historique et les anciennes branches n'ont pas été touchés (choix du propriétaire). À décider plus tard : 3 numéros de téléphone dans les sujets (data/a1/ecrits_02.js, data/a2/ecrits_02.js, data/a2/oral_01.js), sans doute inventés, à vérifier.
 
 ## Contenus prêts hors du dépôt (déclarés par le propriétaire, non vérifiés par Claude)
 - Production orale B2 : 5 sujets d'examen blanc, en ligne depuis le 19/12/2026 (b2/production-orale.html).
@@ -195,4 +195,4 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 À corriger avec l'étape 2 : petit défaut rare dans « Écouter et lire ». Si on appuie sur une phrase puis qu'on déplace le curseur tout de suite, pendant que la page défile encore, la nouvelle phrase est bien surlignée mais peut être coupée en bas de l'écran. L'audio et le surlignage restent justes. Cause : dans js/entrainement/serie.js (fonction suivre), la position de la phrase est mesurée avant la fin du défilement précédent.
 Les 3 étapes de la nouvelle apparence sont en ligne. À décider plus tard : surligner aussi la phrase dans les examens blancs de compréhension des écrits A1 et B2 (les autres examens de compréhension l'ont déjà ; le corrigé A1 n'a pas d'explications).
 Plus tard : informations légales.
-Prochain choix : examens blancs C1 et C2, étape 2 des repères (réécouter une phrase en compréhension orale), et contrôle du résumé B1 par rapport à la grille officielle. Plus tard : enlever le prénom du dépôt public, relire les traductions.
+Prochain choix : examens blancs C1 et C2, étape 2 des repères (réécouter une phrase en compréhension orale), et contrôle du résumé B1 par rapport à la grille officielle. Plus tard : relire les traductions.
