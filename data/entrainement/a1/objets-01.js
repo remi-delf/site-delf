@@ -1,6 +1,7 @@
 // Compréhension orale A1, objets cités 1 (comme l'exercice 5 de l'examen).
 // Généré par script : texte de l'audio (PDF), objets, réponses et explications (TXT), recopiés tels quels.
-// Consigne : texte du propriétaire. Traduction de la consigne : par l'IA, à faire relire.
+// Consigne du haut : la même que ecoute-02. consigneQuestions : encadré affiché après l'audio (texte validé par le propriétaire).
+// Traductions des deux consignes : par l'IA, à faire relire.
 // Audio du propriétaire (a1_entr_oral_objets01.mp3), remplacé le 31/12/2026.
 // « ?v=2 » : oblige les téléphones à charger le nouvel audio. À augmenter (v=3…) si le fichier est encore remplacé.
 window.SERIE = {
@@ -12,10 +13,10 @@ window.SERIE = {
  },
  "titre": "Objets cités : Cours de yoga",
  "consigne": {
-  "fr": "Écoutez autant de fois que vous voulez. Pour chaque objet, répondez Oui s'il faut l'apporter, Non sinon.",
-  "en": "Listen as many times as you like. For each item, answer Oui (yes) if you must bring it, Non (no) if not.",
-  "zh": "你可以随意多听几遍。对于每样物品，如果需要带上，就回答 Oui（是）；如果不需要，就回答 Non（否）。",
-  "vi": "Bạn có thể nghe bao nhiêu lần tùy thích. Với mỗi đồ vật, hãy trả lời Oui (có) nếu cần mang theo, Non (không) nếu không cần."
+  "fr": "Écoutez l'audio, puis répondez. Vous pouvez réécouter autant de fois que vous voulez.",
+  "en": "Listen to the audio, then answer. You can listen again as many times as you like.",
+  "zh": "听录音，然后回答。你可以随意重复收听。",
+  "vi": "Nghe đoạn ghi âm, sau đó trả lời. Bạn có thể nghe lại bao nhiêu lần tùy thích."
  },
  "audio": {
   "titre": "Audio",
@@ -23,6 +24,12 @@ window.SERIE = {
   "script": [
    "Bonjour, c'est Kenza. Mercredi, le cours de yoga commence à dix-huit heures. Apportez un tapis et une petite serviette. Il y a de l'eau dans la salle. Apportez un vêtement confortable. N'apportez pas de chaussures, on reste pieds nus. Le cours dure une heure. À mercredi !"
   ]
+ },
+ "consigneQuestions": {
+  "fr": "Pour chaque objet, dites s'il faut l'apporter : oui ou non.",
+  "en": "For each item, say whether you need to bring it: Oui (yes) or Non (no).",
+  "zh": "对于每样物品，请回答是否需要带上：Oui（是）或 Non（否）。",
+  "vi": "Với mỗi đồ vật, hãy cho biết có cần mang theo không: Oui (có) hoặc Non (không)."
  },
  "items": [
   {

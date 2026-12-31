@@ -101,7 +101,9 @@
       var it = items[n], type = E.types[it.type];
       var numero = " " + (n + 1) + " / " + items.length, etiquette = E.bilingue("exercice");
       etiquette = etiquette.indexOf("<span") >= 0 ? etiquette.replace("<span", numero + "<span") : etiquette + numero;
-      zone.innerHTML = '<div class="progres">' + etiquette +
+      // consigneQuestions (facultatif) : deuxième encadré, entre l'audio (ou le texte) et les exercices. Sans ce champ, rien ne change.
+      zone.innerHTML = (S.consigneQuestions ? '<div class="encadre consigne-serie"><p>' + esc(E.fr(S.consigneQuestions)) + "</p>" + E.spanTraduction(S.consigneQuestions) + "</div>" : "") +
+        '<div class="progres">' + etiquette +
         '<div class="barre"><span style="width:' + Math.round(100 * n / items.length) + '%"></span></div></div>' +
         '<div class="exercice">' +
         (it.question ? '<p class="question">' + esc(it.question) + "</p>" : "") +

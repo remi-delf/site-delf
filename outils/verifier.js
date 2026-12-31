@@ -230,6 +230,7 @@
     traductions(S.rubrique, ou, "nom de la rubrique");
     if (typeof S.consigne === "string") { if (vide(S.consigne)) erreur(ou, "consigne vide"); }
     else traductions(S.consigne, ou, "consigne");
+    if (S.consigneQuestions) traductions(S.consigneQuestions, ou, "consigne des questions");
     if (S.redaction) return redaction(S, ou);
     if (S.redactionDouble) return redactionDouble(S.redactionDouble, ou);
     if (S.parole) {
