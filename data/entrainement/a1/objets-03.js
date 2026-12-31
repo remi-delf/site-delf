@@ -1,7 +1,8 @@
 // Compréhension orale A1, objets cités 3 (comme l'exercice 5 de l'examen).
 // Généré par script : texte de l'audio (PDF), objets, réponses et explications (TXT), recopiés tels quels.
 // Consigne : texte du propriétaire. Traduction de la consigne : par l'IA, à faire relire.
-// Audio du propriétaire (a1_entr_oral_objets03.mp3).
+// Audio du propriétaire (a1_entr_oral_objets03.mp3), remplacé le 31/12/2026.
+// « ?v=2 » : oblige les téléphones à charger le nouvel audio. À augmenter (v=3…) si le fichier est encore remplacé.
 window.SERIE = {
  "rubrique": {
   "fr": "Compréhension orale",
@@ -18,7 +19,7 @@ window.SERIE = {
  },
  "audio": {
   "titre": "Audio",
-  "fichier": "a1_entr_oral_objets03.mp3",
+  "fichier": "a1_entr_oral_objets03.mp3?v=2",
   "script": [
    "Bonjour, c'est Zoé. Vendredi, on fait une soirée crêpes chez moi. Je prépare les crêpes. Apportez du jus de fruits et du chocolat. Tom apporte la confiture. Les assiettes sont chez moi, mais apportez une chaise, car nous sommes douze. La fête commence à dix-neuf heures. À vendredi !"
   ]
