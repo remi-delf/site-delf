@@ -1,5 +1,5 @@
 // DELF A2 – Production orale – Sujet 1
-// Réécrit au même format que les sujets 2 à 5 (thèmes inchangés), à la demande de Rémi.
+// Réécrit au même format que les sujets 2 à 5 (thèmes inchangés), à la demande du propriétaire.
 // Comme à l'examen, l'élève choisit 1 sujet sur 2 pour le monologue
 // et 1 sujet sur 2 pour l'exercice en interaction.
 // L'entretien dirigé est le même pour tous (questions sur soi).

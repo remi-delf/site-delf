@@ -1,4 +1,4 @@
-// Contenu écrit par ChatGPT, corrigé et validé par Rémi (65 mots).
+// Contenu écrit par ChatGPT, corrigé et validé par le propriétaire (65 mots).
 // Traduction de la consigne : par l'IA, à faire relire.
 window.SERIE = {
   rubrique: { fr: "Compréhension écrite", en: "Reading", zh: "阅读理解", vi: "Đọc hiểu" },

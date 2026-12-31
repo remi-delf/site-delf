@@ -1,5 +1,5 @@
 // DELF A2 – Production écrite – Sujet 4
-// Textes originaux (proposés avec l'aide de ChatGPT, corrigés et validés par Rémi).
+// Textes originaux (proposés avec l'aide de ChatGPT, corrigés et validés par le propriétaire).
 // 2 exercices, 60 mots minimum chacun.
 // Exercice 1 : raconter, décrire un événement ou une expérience personnelle.
 // Exercice 2 : répondre à un message.

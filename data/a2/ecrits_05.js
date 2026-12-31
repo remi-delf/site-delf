@@ -1,6 +1,6 @@
 // DELF A2 – Compréhension des écrits – Sujet 5
-// Textes originaux (proposés avec l'aide de ChatGPT, corrigés et validés par Rémi).
-// Corrections de Rémi : exercice 1, personne H remplacée par Caroline (annonce 2) ;
+// Textes originaux (proposés avec l'aide de ChatGPT, corrigés et validés par le propriétaire).
+// Corrections du propriétaire : exercice 1, personne H remplacée par Caroline (annonce 2) ;
 // exercice 3, document 1 : « inscrivez-vous à l'accueil au plus tard jeudi ».
 // Exercice 1 : ordre des personnes mélangé (les réponses ne suivent pas l'ordre des annonces).
 // Ne jamais copier les vrais sujets.

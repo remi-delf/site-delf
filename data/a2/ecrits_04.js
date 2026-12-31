@@ -1,6 +1,6 @@
 // DELF A2 – Compréhension des écrits – Sujet 4
-// Textes originaux (proposés avec l'aide de ChatGPT, corrigés et validés par Rémi).
-// Correction de Rémi : exercice 1, personne C (« Maria aimerait adopter un chat. »).
+// Textes originaux (proposés avec l'aide de ChatGPT, corrigés et validés par le propriétaire).
+// Correction du propriétaire : exercice 1, personne C (« Maria aimerait adopter un chat. »).
 // Ne jamais copier les vrais sujets.
 //
 // Même rangement que ecrits_01.js :

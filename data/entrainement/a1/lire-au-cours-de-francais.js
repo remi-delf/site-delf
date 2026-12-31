@@ -1,5 +1,5 @@
-// « Écouter et lire » (A1) : texte de Rémi, découpé en phrases par script (mots recopiés tels quels).
-// Audio de Rémi : audio/entrainement/a1_lire_au_cours_de_francais.mp3 (64 kbit/s, mono).
+// « Écouter et lire » (A1) : texte du propriétaire, découpé en phrases par script (mots recopiés tels quels).
+// Audio du propriétaire : audio/entrainement/a1_lire_au_cours_de_francais.mp3 (64 kbit/s, mono).
 // « paragraphe: true » : cette phrase commence un nouveau paragraphe.
 // Défilement : calculé sur la durée de l'audio, selon la longueur de chaque phrase.
 // Pour caler une phrase plus précisément, ajouter un repère de temps en secondes : { t: "…", debut: 6.5 }.

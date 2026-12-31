@@ -1,6 +1,6 @@
-// Série 5 de orthographe A1. Contenu validé par Rémi.
-// Généré par script à partir du fichier de Rémi (questions et explications recopiées telles quelles).
-// Consigne choisie par Rémi (traduction par l'IA, à faire relire).
+// Série 5 de orthographe A1. Contenu validé par le propriétaire.
+// Généré par script à partir du fichier du propriétaire (questions et explications recopiées telles quelles).
+// Consigne choisie par le propriétaire (traduction par l'IA, à faire relire).
 window.SERIE = {
   rubrique: { fr: "Orthographe", en: "Spelling", zh: "拼写", vi: "Chính tả" },
   titre: "Ou / où, son / sont et les majuscules",

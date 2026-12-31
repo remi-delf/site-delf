@@ -1,6 +1,6 @@
 // DELF A2 – Compréhension des écrits – Sujet 3
-// Textes originaux (proposés avec l'aide de ChatGPT, corrigés et validés par Rémi).
-// Corrections de Rémi : exercice 4 (« Certains demandent aussi plus de stations »,
+// Textes originaux (proposés avec l'aide de ChatGPT, corrigés et validés par le propriétaire).
+// Corrections du propriétaire : exercice 4 (« Certains demandent aussi plus de stations »,
 // question 5 reformulée) ; exercice 3, questions 4 et 5 : bonnes réponses reformulées.
 // Ne jamais copier les vrais sujets.
 //

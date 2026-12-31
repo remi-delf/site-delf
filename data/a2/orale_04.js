@@ -1,6 +1,6 @@
 // DELF A2 – Production orale – Sujet 4
-// Textes originaux (proposés avec l'aide de ChatGPT, corrigés et validés par Rémi).
-// Corrections de Rémi : situation A, « vous êtes l'ami de l'élève » ;
+// Textes originaux (proposés avec l'aide de ChatGPT, corrigés et validés par le propriétaire).
+// Corrections du propriétaire : situation A, « vous êtes l'ami de l'élève » ;
 // monologue A, « Pourquoi déménagez-vous, ou pourquoi avez-vous déménagé ? ».
 // Comme à l'examen, l'élève choisit 1 sujet sur 2 pour le monologue
 // et 1 sujet sur 2 pour l'exercice en interaction.

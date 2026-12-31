@@ -1,8 +1,8 @@
 // DELF A2 – Compréhension de l'oral – Sujet 2
-// Textes originaux (proposés avec l'aide de ChatGPT, corrigés et validés par Rémi).
-// Corrections de Rémi : exercice 2, document 1 (photographe des paysages au lever du soleil,
+// Textes originaux (proposés avec l'aide de ChatGPT, corrigés et validés par le propriétaire).
+// Corrections du propriétaire : exercice 2, document 1 (photographe des paysages au lever du soleil,
 // question 1 réponse C) ; exercice 1, document 6 (« mairie »).
-// Audios créés par Rémi (Google AI Studio), à ranger dans audio/ : oral02_ex1_doc1.mp3, etc.
+// Audios créés par le propriétaire (Google AI Studio), à ranger dans audio/ : oral02_ex1_doc1.mp3, etc.
 //
 // Même rangement que oral_01.js :
 // - audio: "" = audio pas encore reçu : la page affiche « Audio bientôt disponible » ;

@@ -1,6 +1,6 @@
 // « Apprendre et s'entraîner », niveau A2 : les rubriques et leurs séries.
 // Pour ajouter une série : créer data/entrainement/a2/<id>.js, puis l'ajouter ici.
-// Toutes les séries listées ici sont validées par Rémi (28/11/2026).
+// Toutes les séries listées ici sont validées par le propriétaire (28/11/2026).
 // Production orale : 5 monologues et 5 jeux de rôle (« groupe » = petit titre dans la liste).
 // Traductions des titres faites par l'IA : à faire relire.
 window.LISTE_ENTRAINEMENT = {

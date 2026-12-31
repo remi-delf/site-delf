@@ -1,5 +1,5 @@
 // DELF B2 – Compréhension des écrits – Sujet 2.
-// Généré par script à partir du fichier de Rémi (textes, questions et corrigé recopiés tels quels).
+// Généré par script à partir du fichier du propriétaire (textes, questions et corrigé recopiés tels quels).
 // Ne pas retaper à la main : modifier le fichier source puis relancer le script.
 // Le 30/12/2026, les 7 questions de l'exercice 3 ont été remplacées par 6 phrases « Qui pense cela ? » (type « qui »), validées par le propriétaire.
 // Le 31/12/2026, les exercices 1 et 2 ont été réduits à 7 questions chacun, à choix courts (textes du propriétaire, avec des corrections validées par lui).

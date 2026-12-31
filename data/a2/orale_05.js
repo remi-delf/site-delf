@@ -1,6 +1,6 @@
 // DELF A2 – Production orale – Sujet 5
-// Textes originaux (proposés avec l'aide de ChatGPT, corrigés et validés par Rémi).
-// Correction de Rémi : situation B, « vous êtes l'ami de l'élève ».
+// Textes originaux (proposés avec l'aide de ChatGPT, corrigés et validés par le propriétaire).
+// Correction du propriétaire : situation B, « vous êtes l'ami de l'élève ».
 // Comme à l'examen, l'élève choisit 1 sujet sur 2 pour le monologue
 // et 1 sujet sur 2 pour l'exercice en interaction.
 // L'entretien dirigé est le même pour tous (questions sur soi).

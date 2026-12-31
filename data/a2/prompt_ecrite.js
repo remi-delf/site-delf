@@ -1,5 +1,5 @@
-// Texte du prompt copié par l'élève pour la production écrite (validé par Rémi).
-// Rémi peut le modifier ici librement.
+// Texte du prompt copié par l'élève pour la production écrite (validé par le propriétaire).
+// Le propriétaire peut le modifier ici librement.
 // Remplacés automatiquement par la page :
 //   {{SUJET1}} {{MOTS1}} {{TEXTE1}} {{SUJET2}} {{MOTS2}} {{TEXTE2}}
 //   {{GRILLE}} = le barème d'entraînement de data/a2/grilles.js (s'il est introuvable,

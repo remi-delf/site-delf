@@ -1,5 +1,5 @@
 // Texte du prompt copié par l'élève pour la production écrite B1 (examen blanc).
-// Écrit par l'IA, à faire valider par Rémi. Rémi peut le modifier ici librement.
+// Écrit par l'IA, à faire valider par le propriétaire. Le propriétaire peut le modifier ici librement.
 // Remplacés automatiquement par la page :
 //   {{INTRO}}     = « Vous recevez ce mail de …, un(e) ami(e) français(e) : »
 //   {{OBJET}}     = l'objet du courriel

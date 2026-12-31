@@ -1,5 +1,5 @@
 // Texte du prompt copié par l'élève pour la production orale.
-// Rémi peut le modifier ici librement.
+// Le propriétaire peut le modifier ici librement.
 // {{MONOLOGUE}} et {{INTERACTION}} sont remplacés par les sujets choisis.
 // {{GRILLE}} = le barème d'entraînement de data/a2/grilles.js (s'il est introuvable,
 //              une phrase demande à l'IA une note d'entraînement sur 25)

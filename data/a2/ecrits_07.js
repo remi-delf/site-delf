@@ -1,6 +1,6 @@
 // DELF A2 – Compréhension des écrits – Sujet 7
-// Textes originaux (proposés avec l'aide de ChatGPT, corrigés et validés par Rémi).
-// Corrections de Rémi (exercice 1) : Inès « peut payer cinq euros » ;
+// Textes originaux (proposés avec l'aide de ChatGPT, corrigés et validés par le propriétaire).
+// Corrections du propriétaire (exercice 1) : Inès « peut payer cinq euros » ;
 // annonce 3 : « Réservé aux adultes. La séance coûte quatre euros. » ;
 // ordre des personnes mélangé pour que les réponses ne suivent pas l'ordre des annonces.
 // Ne jamais copier les vrais sujets.

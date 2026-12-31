@@ -10,7 +10,7 @@ sans compte ni serveur. La progression est gardée dans le navigateur (localStor
   en une phrase simple, et la mettre à jour seulement avec son accord écrit.
 
 ## Comment travailler avec le propriétaire du site
-- Il est débutant en informatique : français simple, phrases courtes, une étape à la fois.
+- Utiliser un français simple, des phrases courtes, une étape à la fois.
 - Une seule question à la fois, avec des choix A/B/C et une recommandation.
 - Rien n'est fait sans son accord écrit dans la conversation : pas de code, pas de fichier
   créé ou modifié, pas d'envoi sur GitHub, pas de suppression, pas d'installation.

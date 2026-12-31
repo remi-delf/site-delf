@@ -1,6 +1,6 @@
 // DELF A2 – Compréhension des écrits – Sujet 6
-// Textes originaux (proposés avec l'aide de ChatGPT, corrigés et validés par Rémi).
-// Corrections de Rémi : exercice 2, l'auteur du courriel s'appelle Nicolas ;
+// Textes originaux (proposés avec l'aide de ChatGPT, corrigés et validés par le propriétaire).
+// Corrections du propriétaire : exercice 2, l'auteur du courriel s'appelle Nicolas ;
 // exercice 3, question 4 : « De quelle heure à quelle heure… » ;
 // une phrase ajoutée dans l'exercice 2 et dans l'exercice 4 pour respecter les longueurs officielles.
 // Exercice 1 : ordre des personnes mélangé (les réponses ne suivent pas l'ordre des annonces).

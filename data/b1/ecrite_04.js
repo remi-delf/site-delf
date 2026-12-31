@@ -1,5 +1,5 @@
 // DELF B1 – Production écrite (examen blanc) – Sujet 4.
-// Généré par script à partir du fichier de Rémi (textes recopiés tels quels).
+// Généré par script à partir du fichier du propriétaire (textes recopiés tels quels).
 // Ne pas retaper à la main : modifier le fichier source puis relancer le script.
 window.SUJET_B1_ECRITE = {
  "numero": 4,

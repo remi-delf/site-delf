@@ -1,5 +1,5 @@
-// Série 9 de compréhension écrite. Contenu validé par Rémi.
-// Généré par script à partir du fichier de Rémi (textes, questions et explications recopiés tels quels).
+// Série 9 de compréhension écrite. Contenu validé par le propriétaire.
+// Généré par script à partir du fichier du propriétaire (textes, questions et explications recopiés tels quels).
 // Traduction de la consigne : par l'IA, à faire relire.
 window.SERIE = {
   rubrique: { fr: "Compréhension écrite", en: "Reading", zh: "阅读理解", vi: "Đọc hiểu" },

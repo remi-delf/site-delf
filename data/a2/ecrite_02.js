@@ -1,6 +1,6 @@
 // DELF A2 – Production écrite – Sujet 2
-// Textes originaux (proposés avec l'aide de ChatGPT, corrigés et validés par Rémi).
-// Correction de Rémi : exercice 2, nouvelle consigne (venir, manger ou boire, apporter quelque chose).
+// Textes originaux (proposés avec l'aide de ChatGPT, corrigés et validés par le propriétaire).
+// Correction du propriétaire : exercice 2, nouvelle consigne (venir, manger ou boire, apporter quelque chose).
 // 2 exercices, 60 mots minimum chacun.
 // Exercice 1 : raconter, décrire un événement ou une expérience personnelle.
 // Exercice 2 : répondre à un message.

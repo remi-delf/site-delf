@@ -1,5 +1,5 @@
 // Texte du prompt copié par l'élève pour la production orale A1 (examen blanc).
-// Écrit par l'IA, à faire valider par Rémi. Rémi peut le modifier ici librement.
+// Écrit par l'IA, à faire valider par le propriétaire. Le propriétaire peut le modifier ici librement.
 // Remplacés automatiquement par la page :
 //   {{QUESTIONS_P1}}    = les 5 questions de la partie 1 (numérotées)
 //   {{CARTES}}          = les 6 cartes tirées par l'élève (partie 2)

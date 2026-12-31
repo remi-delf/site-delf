@@ -1,5 +1,5 @@
-// Série 2 de vocabulaire A1. Contenu validé par Rémi.
-// Généré par script à partir du fichier de Rémi (questions et explications recopiées telles quelles).
+// Série 2 de vocabulaire A1. Contenu validé par le propriétaire.
+// Généré par script à partir du fichier du propriétaire (questions et explications recopiées telles quelles).
 // Consigne reprise de l'A2 (traduction par l'IA, à faire relire).
 window.SERIE = {
   rubrique: { fr: "Vocabulaire", en: "Vocabulary", zh: "词汇", vi: "Từ vựng" },

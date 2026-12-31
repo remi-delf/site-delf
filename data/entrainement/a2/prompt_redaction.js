@@ -1,6 +1,6 @@
 // Texte de la consigne copiée par l'élève pour faire corriger sa production écrite
 // d'entraînement par une IA (bouton « Faire corriger par une IA »).
-// Écrit par l'IA, à faire valider par Rémi. Rémi peut le modifier ici librement.
+// Écrit par l'IA, à faire valider par le propriétaire. Le propriétaire peut le modifier ici librement.
 // Ce n'est PAS la grille officielle : les 4 critères sont une note d'entraînement.
 // Remplacés automatiquement par la page :
 //   {{CONSIGNE}} = la consigne de l'exercice (en français)

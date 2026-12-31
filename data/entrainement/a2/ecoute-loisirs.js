@@ -1,4 +1,4 @@
-// Contenu écrit par ChatGPT, corrigé et validé par Rémi. Audio de Rémi (serie4.mp3).
+// Contenu écrit par ChatGPT, corrigé et validé par le propriétaire. Audio du propriétaire (serie4.mp3).
 // Traduction de la consigne : par l'IA, à faire relire.
 window.SERIE = {
   rubrique: { fr: "Compréhension orale", en: "Listening", zh: "听力理解", vi: "Nghe hiểu" },

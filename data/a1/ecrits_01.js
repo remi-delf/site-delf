@@ -1,5 +1,5 @@
 // DELF A1 – Compréhension des écrits (examen blanc) – Sujet 1.
-// Généré par script à partir du fichier de Rémi : textes recopiés tels quels, lignes coupées recollées.
+// Généré par script à partir du fichier du propriétaire : textes recopiés tels quels, lignes coupées recollées.
 // Le bloc « Corrigé et nombre de mots » n'est pas recopié (seules les bonnes réponses sont gardées).
 // Ne pas retaper à la main : modifier le fichier source puis relancer le script.
 window.SUJET_A1 = {

@@ -1,6 +1,6 @@
 // DELF A2 – Compréhension des écrits – Sujet 9
-// Textes originaux (proposés avec l'aide de l'IA, validés par Rémi).
-// Exercice 1 remplacé par Rémi (fête des voisins, surf, patinoire, baby-sitting, natation, kermesse).
+// Textes originaux (proposés avec l'aide de l'IA, validés par le propriétaire).
+// Exercice 1 remplacé par le propriétaire (fête des voisins, surf, patinoire, baby-sitting, natation, kermesse).
 // Présentation du site : annonces numérotées 1 à 6 (A à F dans le document),
 // personnes A à H dans le même ordre. Points de l'exercice 1 par annonce.
 // Ne jamais copier les vrais sujets.

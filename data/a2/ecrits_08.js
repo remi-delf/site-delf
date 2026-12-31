@@ -1,6 +1,6 @@
 // DELF A2 – Compréhension des écrits – Sujet 8
-// (appelé « Sujet 9 » dans le document de Rémi ; numéroté 8 sur le site pour éviter un trou)
-// Textes originaux (proposés avec l'aide de l'IA, corrigés et validés par Rémi) :
+// (appelé « Sujet 9 » dans le document du propriétaire ; numéroté 8 sur le site pour éviter un trou)
+// Textes originaux (proposés avec l'aide de l'IA, corrigés et validés par le propriétaire) :
 // exercice 4 version « zoo » ; exercice 2, questions 1 et 2 échangées ; explication de Sarah.
 // Présentation du site : annonces numérotées 1 à 6 (A à F dans le document),
 // personnes nommées A à H (1 à 8 dans le document), dans le même ordre.

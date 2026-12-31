@@ -1,6 +1,6 @@
 // DELF A2 – Production orale – Sujet 3
-// Textes originaux (proposés avec l'aide de ChatGPT, corrigés et validés par Rémi).
-// Correction de Rémi : situation B remplacée par « Acheter un abonnement de bus ».
+// Textes originaux (proposés avec l'aide de ChatGPT, corrigés et validés par le propriétaire).
+// Correction du propriétaire : situation B remplacée par « Acheter un abonnement de bus ».
 // Comme à l'examen, l'élève choisit 1 sujet sur 2 pour le monologue
 // et 1 sujet sur 2 pour l'exercice en interaction.
 // L'entretien dirigé est le même pour tous (questions sur soi).

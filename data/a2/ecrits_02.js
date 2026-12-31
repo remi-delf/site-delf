@@ -1,7 +1,7 @@
 // DELF A2 – Compréhension des écrits – Sujet 2
-// Textes originaux (document de Rémi « DELF A2 – Compréhension des écrits – Sujet 2 »),
+// Textes originaux (document du propriétaire « DELF A2 – Compréhension des écrits – Sujet 2 »),
 // avec trois phrases ajoutées pour respecter les longueurs officielles
-// et la question 2 de l'exercice 3 transformée en QCM (validé par Rémi).
+// et la question 2 de l'exercice 3 transformée en QCM (validé par le propriétaire).
 // Ne jamais copier les vrais sujets.
 //
 // Même rangement que ecrits_01.js :

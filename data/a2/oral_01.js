@@ -1,6 +1,6 @@
 // DELF A2 – Compréhension de l'oral – Sujet 1
-// Textes originaux (document de Rémi « DELF A2 – Compréhension de l'oral – Sujet 1 »).
-// Audios créés par Rémi (Google AI Studio), convertis en MP3, rangés dans audio/.
+// Textes originaux (document du propriétaire « DELF A2 – Compréhension de l'oral – Sujet 1 »).
+// Audios créés par le propriétaire (Google AI Studio), convertis en MP3, rangés dans audio/.
 //
 // Comme pour la compréhension des écrits :
 // - chaque document a un fichier audio et sa transcription ;

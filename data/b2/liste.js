@@ -1,6 +1,6 @@
 // DELF B2 – liste des sujets de compréhension des écrits.
 // Pour ajouter un sujet : créer data/b2/ecrits_06.js (même format), puis l'ajouter ici.
-// Les thèmes sont recopiés de la ligne « Thèmes : » de chaque fichier de Rémi.
+// Les thèmes sont recopiés de la ligne « Thèmes : » de chaque fichier du propriétaire.
 window.LISTE_B2 = { ecrits: [
   {
     "numero": 1,

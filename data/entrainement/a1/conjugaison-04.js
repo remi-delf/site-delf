@@ -1,5 +1,5 @@
-// Série 4 de conjugaison A1. Contenu validé par Rémi.
-// Généré par script à partir du fichier de Rémi (questions et explications recopiées telles quelles).
+// Série 4 de conjugaison A1. Contenu validé par le propriétaire.
+// Généré par script à partir du fichier du propriétaire (questions et explications recopiées telles quelles).
 // Consigne reprise de l'A2 (traduction par l'IA, à faire relire).
 window.SERIE = {
   rubrique: { fr: "Conjugaison", en: "Verb conjugation", zh: "动词变位", vi: "Chia động từ" },
