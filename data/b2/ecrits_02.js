@@ -2,11 +2,14 @@
 // Généré par script à partir du fichier de Rémi (textes, questions et corrigé recopiés tels quels).
 // Ne pas retaper à la main : modifier le fichier source puis relancer le script.
 // Le 30/12/2026, les 7 questions de l'exercice 3 ont été remplacées par 6 phrases « Qui pense cela ? » (type « qui »), validées par le propriétaire.
-// Les textes et les exercices 1 et 2 n'ont pas changé. Les explications de l'exercice 3 sont des citations du texte.
+// Le 31/12/2026, les exercices 1 et 2 ont été réduits à 7 questions chacun, à choix courts (textes du propriétaire, avec des corrections validées par lui).
+// Anciennes questions retirées : 4 et 5 (exercice 1), 3 et 4 (exercice 2). Les textes n'ont pas changé.
+// cle : repère des réponses enregistrées d'un exercice (« 1-v3-1 »…). À changer si ses questions sont renumérotées.
+// Les explications de l'exercice 3 sont des citations du texte.
 // version : à augmenter si les questions changent encore (js/b2/ecrits.js protège alors l'ancien score).
 window.SUJET_B2 = {
  "numero": 2,
- "version": 2,
+ "version": 3,
  "entete": [
   "B2_CE_examen_sujet02.txt",
   "DELF B2 – COMPRÉHENSION DES ÉCRITS",
@@ -17,6 +20,7 @@ window.SUJET_B2 = {
  "exercices": [
   {
    "numero": 1,
+   "cle": "v3",
    "points": 9,
    "titre": "Exercice 1",
    "consigne": "Lisez le document puis répondez aux questions.",
@@ -41,9 +45,9 @@ window.SUJET_B2 = {
      "n": 1,
      "enonce": "Pourquoi certaines villes avaient-elles délaissé leurs cours d’eau ?",
      "options": {
-      "A": "Pour aménager des espaces de loisirs au bord de l’eau.",
-      "B": "Pour attirer de nouveaux commerces dans le centre-ville.",
-      "C": "Pour limiter les crues et faciliter les déplacements."
+      "A": "Pour créer des lieux de loisirs.",
+      "B": "Pour attirer de nouveaux commerces.",
+      "C": "Pour se protéger de l’eau et mieux circuler."
      },
      "points": 1,
      "type": "qcm",
@@ -54,9 +58,9 @@ window.SUJET_B2 = {
      "n": 2,
      "enonce": "Quel est l’un des objectifs du réaménagement des quais à Strasbourg ?",
      "options": {
-      "A": "Favoriser les trajets à pied et à vélo.",
-      "B": "Créer davantage de places pour les voitures.",
-      "C": "Développer les activités commerciales sur les quais."
+      "A": "Réduire l’usage de la voiture.",
+      "B": "Augmenter le nombre de parkings.",
+      "C": "Installer de nouveaux magasins."
      },
      "points": 1,
      "type": "qcm",
@@ -67,9 +71,9 @@ window.SUJET_B2 = {
      "n": 3,
      "enonce": "Pourquoi la municipalité ne tire-t-elle pas encore de conclusion définitive sur les effets du projet pour les commerces ?",
      "options": {
-      "A": "Parce que les commerçants ne communiquent pas leurs chiffres.",
-      "B": "Parce que les habitudes peuvent évoluer au fil des saisons.",
-      "C": "Parce que les travaux doivent encore commencer."
+      "A": "Parce que les commerçants refusent de répondre.",
+      "B": "Parce qu’il faut observer plus longtemps.",
+      "C": "Parce que les travaux restent à faire."
      },
      "points": 1,
      "type": "qcm",
@@ -78,73 +82,52 @@ window.SUJET_B2 = {
     },
     {
      "n": 4,
-     "enonce": "Quel rôle les zones végétalisées peuvent-elles jouer lors de fortes pluies ?",
-     "aides": [
-      "Répondez en une phrase."
-     ],
-     "points": 1,
-     "type": "courte",
-     "reponse": "Elles peuvent ralentir l’écoulement de l’eau lors de fortes pluies."
-    },
-    {
-     "n": 5,
-     "enonce": "Vrai ou faux ? La municipalité considère que les associations locales doivent remplacer les équipes publiques pour assurer l’entretien des berges.",
-     "aides": [
-      "Justifiez votre réponse avec une phrase du texte."
-     ],
-     "points": 1,
-     "type": "vf",
-     "reponse": "Faux",
-     "explication": "« Les responsables rappellent que l’entretien régulier reste une responsabilité publique. »"
-    },
-    {
-     "n": 6,
      "enonce": "Selon les spécialistes, comment faut-il aménager les rivières urbaines ?",
      "options": {
-      "A": "En appliquant le même modèle d’une ville à l’autre.",
-      "B": "En tenant compte des particularités de chaque secteur.",
-      "C": "En donnant la priorité aux loisirs sur les berges."
+      "A": "En appliquant un même modèle partout.",
+      "B": "En s’adaptant à chaque lieu.",
+      "C": "En privilégiant les loisirs."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "B",
      "explication": "Les spécialistes recommandent de s’appuyer sur des observations locales plutôt que sur un modèle unique."
     },
     {
-     "n": 7,
+     "n": 5,
      "enonce": "Quel effet positif du projet certains habitants ont-ils découvert ?",
      "options": {
-      "A": "Ils se rendent de nouveau au bord de la rivière.",
-      "B": "Ils peuvent stationner gratuitement près des berges.",
-      "C": "Ils profitent de nouveaux commerces installés sur les quais."
+      "A": "Ils profitent de nouveau de la rivière.",
+      "B": "Ils se garent gratuitement.",
+      "C": "Ils ont de nouveaux commerces."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "A",
      "explication": "Le texte indique que certains habitants viennent marcher au bord de l’eau ou s’y arrêter pendant leur trajet."
     },
     {
-     "n": 8,
+     "n": 6,
      "enonce": "Quels éléments seront notamment pris en compte lors de la prochaine évaluation ?",
      "options": {
-      "A": "Les prix des logements et le nombre de restaurants.",
-      "B": "Les recettes des commerces et les frais de transport.",
-      "C": "La fréquentation des quais, l’eau et la biodiversité."
+      "A": "Le prix des logements du quartier.",
+      "B": "Les frais de transport.",
+      "C": "Les visiteurs et la nature."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "C",
      "explication": "Les responsables compareront la fréquentation des quais, la qualité de l’eau et l’évolution de la biodiversité."
     },
     {
-     "n": 9,
+     "n": 7,
      "enonce": "Quelle idée principale défend le dernier paragraphe ?",
      "options": {
-      "A": "Faire de la fréquentation le principal critère de réussite.",
-      "B": "Maintenir un équilibre entre usages, sécurité et nature.",
-      "C": "Écarter les activités quotidiennes des berges aménagées."
+      "A": "Attirer le plus de visiteurs possible.",
+      "B": "Concilier les usages et la nature.",
+      "C": "Interdire les activités sur les berges."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "B",
      "explication": "Le dernier paragraphe présente la recherche d’un équilibre entre les usages quotidiens, la sécurité et la protection du milieu naturel."
@@ -154,6 +137,7 @@ window.SUJET_B2 = {
   },
   {
    "numero": 2,
+   "cle": "v3",
    "points": 9,
    "titre": "Exercice 2",
    "consigne": "Lisez le document puis répondez aux questions.",
@@ -178,9 +162,9 @@ window.SUJET_B2 = {
      "n": 1,
      "enonce": "Quelles préoccupations expliquent le regain d’intérêt pour la réparation ?",
      "options": {
-      "A": "La recherche d’appareils récents et plus performants.",
-      "B": "Le coût quotidien, les déchets et les ressources disponibles.",
-      "C": "La volonté de réduire les échanges entre consommateurs."
+      "A": "La recherche d’appareils performants.",
+      "B": "L’argent et l’environnement.",
+      "C": "Le manque de magasins."
      },
      "points": 1,
      "type": "qcm",
@@ -191,9 +175,9 @@ window.SUJET_B2 = {
      "n": 2,
      "enonce": "Quel est l’objectif principal de l’atelier de Lille ?",
      "options": {
-      "A": "Réparer gratuitement les objets apportés par les habitants.",
-      "B": "Former des techniciens destinés aux entreprises spécialisées.",
-      "C": "Aider les habitants à comprendre les pannes."
+      "A": "Réparer à la place des habitants.",
+      "B": "Former de futurs techniciens.",
+      "C": "Rendre les habitants plus autonomes."
      },
      "points": 1,
      "type": "qcm",
@@ -202,61 +186,37 @@ window.SUJET_B2 = {
     },
     {
      "n": 3,
-     "enonce": "Que deviennent les appareils présentant un risque électrique important ?",
-     "options": {
-      "A": "Ils sont confiés à des réparateurs professionnels.",
-      "B": "Les bénévoles les démontent après un diagnostic.",
-      "C": "Ils restent dans l’atelier en attendant un remplacement."
-     },
-     "points": 1,
-     "type": "qcm",
-     "reponse": "A",
-     "explication": "Le texte indique que les appareils présentant un risque électrique important sont orientés vers des professionnels."
-    },
-    {
-     "n": 4,
-     "enonce": "Vrai ou faux ? Les visiteurs viennent uniquement à l’atelier pour économiser de l’argent.",
-     "aides": [
-      "Justifiez votre réponse avec une phrase du texte."
-     ],
-     "points": 1,
-     "type": "vf",
-     "reponse": "Faux",
-     "explication": "« Les responsables ont rapidement constaté que les visiteurs ne recherchaient pas seulement une économie financière. »"
-    },
-    {
-     "n": 5,
      "enonce": "Quel obstacle certains fabricants créent-ils pour les réparateurs ?",
      "options": {
-      "A": "Ils empêchent la vente des outils de réparation.",
-      "B": "Ils imposent l’achat d’appareils de seconde main.",
-      "C": "Ils compliquent l’accès aux pièces et aux notices techniques."
+      "A": "Ils interdisent certains outils.",
+      "B": "Ils imposent des appareils d’occasion.",
+      "C": "Ils compliquent la réparation de leurs objets."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "C",
      "explication": "Certains fabricants limitent l’accès aux informations techniques ou utilisent des composants difficiles à remplacer."
     },
     {
-     "n": 6,
+     "n": 4,
      "enonce": "Pourquoi les aides financières publiques ne bénéficient-elles pas à tous les consommateurs ?",
      "options": {
-      "A": "Elles couvrent certains produits et restent peu connues.",
-      "B": "Elles sont réservées aux personnes qui dirigent une entreprise.",
-      "C": "Elles servent à financer l’achat d’appareils neufs."
+      "A": "Elles sont limitées et mal connues.",
+      "B": "Elles sont réservées aux entreprises.",
+      "C": "Elles servent à acheter du neuf."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "A",
      "explication": "Le texte précise que ces aides ne concernent pas tous les produits et que les habitants ne savent pas toujours qu’elles existent."
     },
     {
-     "n": 7,
+     "n": 5,
      "enonce": "Selon la coordinatrice, comment faut-il mesurer le succès de l’atelier ?",
      "options": {
-      "A": "En comptant les visiteurs accueillis chaque semaine.",
-      "B": "En observant aussi les changements d’habitudes des participants.",
-      "C": "En additionnant les ventes de pièces détachées."
+      "A": "En comptant les visiteurs.",
+      "B": "En regardant aussi les comportements.",
+      "C": "En calculant les ventes de pièces."
      },
      "points": 1,
      "type": "qcm",
@@ -264,27 +224,27 @@ window.SUJET_B2 = {
      "explication": "La coordinatrice souhaite observer les habitudes qui évoluent, par exemple l’entretien des vélos ou le remplacement de pièces."
     },
     {
-     "n": 8,
+     "n": 6,
      "enonce": "Dans quel cas le remplacement d’un appareil peut-il être justifié ?",
      "options": {
-      "A": "Quand il est ancien, énergivore ou dangereux.",
-      "B": "Quand plusieurs personnes s’en sont déjà servies.",
-      "C": "Quand sa réparation demande moins d’une heure."
+      "A": "Quand il consomme trop ou n’est plus sûr.",
+      "B": "Quand il a eu plusieurs propriétaires.",
+      "C": "Quand la réparation est rapide."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "A",
      "explication": "Le texte indique que certains appareils anciens consomment beaucoup d’énergie ou ne répondent plus aux normes de sécurité."
     },
     {
-     "n": 9,
+     "n": 7,
      "enonce": "Quel est le projet futur de l’association ?",
      "options": {
-      "A": "Ouvrir un commerce de vente d’appareils électroniques.",
-      "B": "Confier les ateliers à des techniciens salariés.",
-      "C": "Proposer des ateliers dans les écoles et centres sociaux."
+      "A": "Ouvrir un magasin d’appareils.",
+      "B": "Employer des techniciens.",
+      "C": "Intervenir dans les écoles."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "C",
      "explication": "L’association souhaite proposer des séances dans les établissements scolaires et les centres sociaux."
