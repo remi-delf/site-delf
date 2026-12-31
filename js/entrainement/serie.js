@@ -101,8 +101,8 @@
       var it = items[n], type = E.types[it.type];
       var numero = " " + (n + 1) + " / " + items.length, etiquette = E.bilingue("exercice");
       etiquette = etiquette.indexOf("<span") >= 0 ? etiquette.replace("<span", numero + "<span") : etiquette + numero;
-      // consigneQuestions (facultatif) : deuxième encadré, entre l'audio (ou le texte) et les exercices. Sans ce champ, rien ne change.
-      zone.innerHTML = (S.consigneQuestions ? '<div class="encadre consigne-serie"><p>' + esc(E.fr(S.consigneQuestions)) + "</p>" + E.spanTraduction(S.consigneQuestions) + "</div>" : "") +
+      // consigneQuestions (facultatif) : sous l'audio (ou le texte), un grand encadré avec cette consigne, la jauge et l'exercice. Sans ce champ, rien ne change.
+      zone.innerHTML = (S.consigneQuestions ? '<div class="carte-questions"><div class="encadre consigne-serie"><p>' + esc(E.fr(S.consigneQuestions)) + "</p>" + E.spanTraduction(S.consigneQuestions) + "</div>" : "") +
         '<div class="progres">' + etiquette +
         '<div class="barre"><span style="width:' + Math.round(100 * n / items.length) + '%"></span></div></div>' +
         '<div class="exercice">' +
@@ -110,7 +110,7 @@
         '<p class="type-consigne">' + esc(type.consigne.fr) + " " + E.spanTraduction(type.consigne) + "</p>" +
         '<div class="reponse"></div>' +
         '<div class="actions"><button type="button" id="verifier">' + E.bilingue("verifier") + "</button></div>" +
-        '<div class="retour-exercice" aria-live="polite"></div></div>';
+        '<div class="retour-exercice" aria-live="polite"></div></div>' + (S.consigneQuestions ? "</div>" : "");
       majTraductions();
       var controle = type.afficher(it, zone.querySelector(".reponse"), "q" + n, it.accents !== undefined ? !!it.accents : accentsSerie);
       var retour = zone.querySelector(".retour-exercice");

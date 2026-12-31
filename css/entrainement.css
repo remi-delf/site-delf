@@ -76,6 +76,16 @@ a.carte-rubrique:hover { border-color: var(--blue); background: var(--blue-soft)
 .exercice { margin-top: 8px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
 .exercice .question { margin: 0 0 6px; font-weight: bold; }
 .exercice .type-consigne { margin: 0 0 8px; color: var(--muted); font-size: 15px; }
+/* Séries avec « consigneQuestions » (objets cités A1) : consigne, jauge et exercice dans un seul grand encadré */
+.carte-questions { --encre-forte: #06122b; margin: 12px 0; padding: 14px 16px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+@media (prefers-color-scheme: dark) { .carte-questions { --encre-forte: #ffffff; } }
+.carte-questions .consigne-serie { margin: 0; padding: 12px 14px; }
+.carte-questions .consigne-serie p { margin: 0; }
+.carte-questions .consigne-serie, .carte-questions .traduction-consigne { color: var(--encre-forte); }
+.carte-questions .consigne-serie { font-weight: bold; }
+.carte-questions .exercice { margin-top: 12px; padding: 0; border: 0; background: none; }
+.carte-questions .exercice .question { font-weight: normal; }
+.carte-questions .exercice .traduction-consigne { color: var(--muted); }
 .retour-exercice { margin-top: 10px; }
 .retour-exercice p { margin: 0 0 6px; }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
