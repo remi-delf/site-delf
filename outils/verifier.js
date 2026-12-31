@@ -182,7 +182,7 @@
   function sujetOptions(S, ou, b2) {
     var somme = 0;
     (S.exercices || []).forEach(function (ex, i) {
-      var oe = ou + " · exercice " + (i + 1), p = 0;
+      var oe = ou + " · exercice " + (i + 1), p = 0, preuvesVues = {};
       var doc = textes(ex.document);
       if (vide(ex.consigne)) erreur(oe, "consigne vide");
       if (!doc.trim()) erreur(oe, "document vide");
@@ -191,6 +191,17 @@
         if (vide(q.enonce)) erreur(oq, "question vide");
         if (!(q.points > 0)) erreur(oq, "points absents"); else p += q.points;
         var type = q.type || "qcm";
+        // Phrases à surligner (B2) : chacune une seule fois dans le texte, jamais pour deux questions ; « qui » : dans le témoignage de la bonne personne.
+        if (b2 && (type === "qcm" || type === "qui")) {
+          if (!Array.isArray(q.preuve) || !q.preuve.length) erreur(oq, "phrase à surligner absente");
+          else q.preuve.forEach(function (ph) {
+            var lus = type === "qui" ? ((ex.document || {}).temoignages || []).filter(function (t) { return t.nom === q.reponse; }) : [ex.document || {}];
+            var fois = lus.reduce(function (a, d) { return a + (d.paragraphes || []).reduce(function (s, t) { return s + (vide(ph) ? 0 : t.split(ph).length - 1); }, 0); }, 0);
+            if (fois !== 1) erreur(oq, "phrase à surligner trouvée " + fois + " fois au lieu d'une : « " + ph + " »");
+            if (preuvesVues[ph]) erreur(oq, "phrase déjà surlignée pour la question " + preuvesVues[ph]);
+            preuvesVues[ph] = q.n || j + 1;
+          });
+        }
         if (type === "qcm") {
           var cles = q.options ? Object.keys(q.options) : [];
           if (choixOk(cles.map(function (k) { return q.options[k]; }), oq) && cles.indexOf(q.reponse) < 0)

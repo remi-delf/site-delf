@@ -7,6 +7,7 @@
 // cle : repère des réponses enregistrées d'un exercice (« 1-v3-1 »…). À changer si ses questions sont renumérotées.
 // Les explications de l'exercice 3 sont des citations du texte.
 // version : à augmenter si les questions changent encore (js/b2/ecrits.js protège alors l'ancien score).
+// preuve : la ou les phrases du texte qui donnent la réponse, recopiées telles quelles ; surlignées après la correction.
 window.SUJET_B2 = {
  "numero": 2,
  "version": 3,
@@ -52,7 +53,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "C",
-     "explication": "Le texte explique que les cours d’eau étaient aménagés pour limiter les risques d’inondation et faciliter la circulation."
+     "explication": "Le texte explique que les cours d’eau étaient aménagés pour limiter les risques d’inondation et faciliter la circulation.",
+     "preuve": [
+      "Pour limiter les risques d’inondation et faciliter la circulation, certains cours d’eau ont été enfermés dans des canalisations ou bordés de murs en béton."
+     ]
     },
     {
      "n": 2,
@@ -65,7 +69,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "A",
-     "explication": "La municipalité souhaite encourager les déplacements sans voiture grâce aux cheminements piétonniers et aux pistes cyclables."
+     "explication": "La municipalité souhaite encourager les déplacements sans voiture grâce aux cheminements piétonniers et aux pistes cyclables.",
+     "preuve": [
+      "La municipalité affirme que cette transformation doit améliorer le confort des habitants, mais aussi encourager les déplacements sans voiture."
+     ]
     },
     {
      "n": 3,
@@ -78,7 +85,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Le texte précise que les comportements évoluent généralement sur plusieurs saisons."
+     "explication": "Le texte précise que les comportements évoluent généralement sur plusieurs saisons.",
+     "preuve": [
+      "La municipalité estime qu’il est encore trop tôt pour tirer une conclusion définitive, car les comportements évoluent généralement sur plusieurs saisons."
+     ]
     },
     {
      "n": 4,
@@ -91,7 +101,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Les spécialistes recommandent de s’appuyer sur des observations locales plutôt que sur un modèle unique."
+     "explication": "Les spécialistes recommandent de s’appuyer sur des observations locales plutôt que sur un modèle unique.",
+     "preuve": [
+      "Les décisions doivent donc s’appuyer sur des observations locales plutôt que sur un modèle unique reproduit d’une ville à l’autre."
+     ]
     },
     {
      "n": 5,
@@ -104,7 +117,11 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "A",
-     "explication": "Le texte indique que certains habitants viennent marcher au bord de l’eau ou s’y arrêter pendant leur trajet."
+     "explication": "Le texte indique que certains habitants viennent marcher au bord de l’eau ou s’y arrêter pendant leur trajet.",
+     "preuve": [
+      "Malgré les difficultés, plusieurs habitants disent avoir redécouvert un espace qu’ils ne fréquentaient plus.",
+      "Certains viennent marcher au bord de l’eau, d’autres s’y arrêtent pendant leur trajet quotidien."
+     ]
     },
     {
      "n": 6,
@@ -117,7 +134,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "C",
-     "explication": "Les responsables compareront la fréquentation des quais, la qualité de l’eau et l’évolution de la biodiversité."
+     "explication": "Les responsables compareront la fréquentation des quais, la qualité de l’eau et l’évolution de la biodiversité.",
+     "preuve": [
+      "Les responsables compareront notamment la fréquentation des quais, la qualité de l’eau et l’évolution de la biodiversité."
+     ]
     },
     {
      "n": 7,
@@ -130,7 +150,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Le dernier paragraphe présente la recherche d’un équilibre entre les usages quotidiens, la sécurité et la protection du milieu naturel."
+     "explication": "Le dernier paragraphe présente la recherche d’un équilibre entre les usages quotidiens, la sécurité et la protection du milieu naturel.",
+     "preuve": [
+      "L’enjeu consiste plutôt à trouver un équilibre durable entre les usages quotidiens, la sécurité et la protection du milieu naturel."
+     ]
     }
    ],
    "total": "Total exercice 1 : 9 points"
@@ -169,7 +192,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Le texte cite le coût de la vie, la réduction des déchets et une meilleure utilisation des ressources."
+     "explication": "Le texte cite le coût de la vie, la réduction des déchets et une meilleure utilisation des ressources.",
+     "preuve": [
+      "Cette évolution répond à plusieurs préoccupations, notamment le coût de la vie, la réduction des déchets et la volonté de mieux utiliser les ressources disponibles."
+     ]
     },
     {
      "n": 2,
@@ -182,7 +208,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "C",
-     "explication": "L’objectif est de permettre aux habitants de comprendre les pannes et, lorsque c’est possible, de participer à la réparation."
+     "explication": "L’objectif est de permettre aux habitants de comprendre les pannes et, lorsque c’est possible, de participer à la réparation.",
+     "preuve": [
+      "Ils ne viennent pas nécessairement avec l’intention de confier entièrement le travail à quelqu’un d’autre : l’objectif est de leur permettre de comprendre la panne et, lorsque cela est possible, d’effectuer eux-mêmes une partie de la réparation."
+     ]
     },
     {
      "n": 3,
@@ -195,7 +224,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "C",
-     "explication": "Certains fabricants limitent l’accès aux informations techniques ou utilisent des composants difficiles à remplacer."
+     "explication": "Certains fabricants limitent l’accès aux informations techniques ou utilisent des composants difficiles à remplacer.",
+     "preuve": [
+      "Certains fabricants rendent les réparations difficiles en utilisant des pièces spécifiques, en limitant l’accès aux informations techniques ou en collant des composants qui devraient pouvoir être remplacés."
+     ]
     },
     {
      "n": 4,
@@ -208,7 +240,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "A",
-     "explication": "Le texte précise que ces aides ne concernent pas tous les produits et que les habitants ne savent pas toujours qu’elles existent."
+     "explication": "Le texte précise que ces aides ne concernent pas tous les produits et que les habitants ne savent pas toujours qu’elles existent.",
+     "preuve": [
+      "Mais ces aides ne concernent pas tous les produits et les habitants ne savent pas toujours qu’ils peuvent en bénéficier."
+     ]
     },
     {
      "n": 5,
@@ -221,7 +256,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "B",
-     "explication": "La coordinatrice souhaite observer les habitudes qui évoluent, par exemple l’entretien des vélos ou le remplacement de pièces."
+     "explication": "La coordinatrice souhaite observer les habitudes qui évoluent, par exemple l’entretien des vélos ou le remplacement de pièces.",
+     "preuve": [
+      "Il faut également observer les habitudes qui évoluent : une personne qui apprend à remplacer une pièce ou à entretenir son vélo peut ensuite éviter plusieurs pannes."
+     ]
     },
     {
      "n": 6,
@@ -234,7 +272,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "A",
-     "explication": "Le texte indique que certains appareils anciens consomment beaucoup d’énergie ou ne répondent plus aux normes de sécurité."
+     "explication": "Le texte indique que certains appareils anciens consomment beaucoup d’énergie ou ne répondent plus aux normes de sécurité.",
+     "preuve": [
+      "Certains appareils anciens consomment beaucoup d’énergie ou ne répondent plus aux normes de sécurité ; dans ces cas, leur remplacement peut être justifié."
+     ]
     },
     {
      "n": 7,
@@ -247,7 +288,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "C",
-     "explication": "L’association souhaite proposer des séances dans les établissements scolaires et les centres sociaux."
+     "explication": "L’association souhaite proposer des séances dans les établissements scolaires et les centres sociaux.",
+     "preuve": [
+      "L’association souhaite maintenant proposer des séances dans les établissements scolaires et les centres sociaux."
+     ]
     }
    ],
    "total": "Total exercice 2 : 9 points"
@@ -290,7 +334,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qui",
      "reponse": "Élodie",
-     "explication": "« je peux acheter exactement la quantité dont j’ai besoin »"
+     "explication": "« je peux acheter exactement la quantité dont j’ai besoin »",
+     "preuve": [
+      "J’ai finalement découvert d’autres avantages : je peux acheter exactement la quantité dont j’ai besoin et essayer de nouveaux produits sans devoir prendre un grand paquet."
+     ]
     },
     {
      "n": 2,
@@ -298,7 +345,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qui",
      "reponse": "Victor",
-     "explication": "« il constitue une possibilité intéressante parmi plusieurs façons de consommer plus raisonnablement. »"
+     "explication": "« il constitue une possibilité intéressante parmi plusieurs façons de consommer plus raisonnablement. »",
+     "preuve": [
+      "À mon avis, il ne faut pas présenter le vrac comme une solution parfaite : il constitue une possibilité intéressante parmi plusieurs façons de consommer plus raisonnablement."
+     ]
     },
     {
      "n": 3,
@@ -306,7 +356,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qui",
      "reponse": "Sami",
-     "explication": "« Je préférerais que les grandes surfaces développent davantage les rayons en vrac »"
+     "explication": "« Je préférerais que les grandes surfaces développent davantage les rayons en vrac »",
+     "preuve": [
+      "Je préférerais que les grandes surfaces développent davantage les rayons en vrac, plutôt que de laisser cette solution à quelques magasins particuliers."
+     ]
     },
     {
      "n": 4,
@@ -314,7 +367,11 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qui",
      "reponse": "Victor",
-     "explication": "« Le principal défi concerne l’hygiène et la gestion des stocks. Les contenants doivent être propres et les produits correctement protégés. »"
+     "explication": "« Le principal défi concerne l’hygiène et la gestion des stocks. Les contenants doivent être propres et les produits correctement protégés. »",
+     "preuve": [
+      "Le principal défi concerne l’hygiène et la gestion des stocks.",
+      "Les contenants doivent être propres et les produits correctement protégés."
+     ]
     },
     {
      "n": 5,
@@ -322,7 +379,11 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qui",
      "reponse": "Sami",
-     "explication": "« les prix de certains produits sont plus élevés que dans les supermarchés. Pour une famille qui dispose d’un budget limité, la différence peut compter. »"
+     "explication": "« les prix de certains produits sont plus élevés que dans les supermarchés. Pour une famille qui dispose d’un budget limité, la différence peut compter. »",
+     "preuve": [
+      "Dans ma ville, l’épicerie sans emballage se trouve assez loin de mon domicile et les prix de certains produits sont plus élevés que dans les supermarchés.",
+      "Pour une famille qui dispose d’un budget limité, la différence peut compter."
+     ]
     },
     {
      "n": 6,
@@ -330,7 +391,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qui",
      "reponse": "Élodie",
-     "explication": "« Ce n’est donc pas toujours pratique lorsque je rentre tard du travail. »"
+     "explication": "« Ce n’est donc pas toujours pratique lorsque je rentre tard du travail. »",
+     "preuve": [
+      "Ce n’est donc pas toujours pratique lorsque je rentre tard du travail."
+     ]
     }
    ],
    "total": "Total exercice 3 : 7 points"

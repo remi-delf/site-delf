@@ -7,6 +7,7 @@
 // cle : repère des réponses enregistrées d'un exercice (« 1-v3-1 »…). À changer si ses questions sont renumérotées.
 // Les explications de l'exercice 3 sont des citations du texte.
 // version : à augmenter si les questions changent encore (js/b2/ecrits.js protège alors l'ancien score).
+// preuve : la ou les phrases du texte qui donnent la réponse, recopiées telles quelles ; surlignées après la correction.
 window.SUJET_B2 = {
  "numero": 5,
  "version": 3,
@@ -53,7 +54,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Le musée souhaite « toucher des personnes qui ne franchissent pas spontanément leurs portes »."
+     "explication": "Le musée souhaite « toucher des personnes qui ne franchissent pas spontanément leurs portes ».",
+     "preuve": [
+      "Pourtant, de nombreux établissements cherchent aujourd’hui à toucher des personnes qui ne franchissent pas spontanément leurs portes."
+     ]
     },
     {
      "n": 2,
@@ -66,7 +70,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "A",
-     "explication": "Le texte indique qu’elle peut s’installer « dans une médiathèque, une maison de quartier ou un établissement scolaire »."
+     "explication": "Le texte indique qu’elle peut s’installer « dans une médiathèque, une maison de quartier ou un établissement scolaire ».",
+     "preuve": [
+      "Elle s’installe pendant quelques semaines dans une médiathèque, une maison de quartier ou un établissement scolaire."
+     ]
     },
     {
      "n": 3,
@@ -79,7 +86,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "C",
-     "explication": "Le texte explique que « certains sont fragiles ou nécessitent des conditions particulières de conservation »."
+     "explication": "Le texte explique que « certains sont fragiles ou nécessitent des conditions particulières de conservation ».",
+     "preuve": [
+      "Les documents originaux ne peuvent pas toujours être transportés, car certains sont fragiles ou nécessitent des conditions particulières de conservation."
+     ]
     },
     {
      "n": 4,
@@ -92,7 +102,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "C",
-     "explication": "Le texte indique que « certaines viennent d’abord par curiosité, puis décident de participer à une visite guidée ou à un atelier organisé dans le bâtiment principal »."
+     "explication": "Le texte indique que « certaines viennent d’abord par curiosité, puis décident de participer à une visite guidée ou à un atelier organisé dans le bâtiment principal ».",
+     "preuve": [
+      "Certaines viennent d’abord par curiosité, puis décident de participer à une visite guidée ou à un atelier organisé dans le bâtiment principal."
+     ]
     },
     {
      "n": 5,
@@ -105,7 +118,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Le musée souhaite « préserver l’indépendance scientifique de l’établissement »."
+     "explication": "Le musée souhaite « préserver l’indépendance scientifique de l’établissement ».",
+     "preuve": [
+      "Les responsables refusent toutefois de confier entièrement le contenu des expositions à des entreprises privées, car ils souhaitent préserver l’indépendance scientifique de l’établissement."
+     ]
     },
     {
      "n": 6,
@@ -118,7 +134,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "A",
-     "explication": "Le musée prévoit d’évaluer « la diversité des publics rencontrés et la qualité des échanges »."
+     "explication": "Le musée prévoit d’évaluer « la diversité des publics rencontrés et la qualité des échanges ».",
+     "preuve": [
+      "Le musée prévoit d’évaluer non seulement le nombre de visiteurs, mais aussi la diversité des publics rencontrés et la qualité des échanges."
+     ]
     },
     {
      "n": 7,
@@ -131,7 +150,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Le projet cherche à « rendre son travail plus visible » en allant à la rencontre des habitants."
+     "explication": "Le projet cherche à « rendre son travail plus visible » en allant à la rencontre des habitants.",
+     "preuve": [
+      "En allant à leur rencontre, l’établissement souhaite donc rendre son travail plus visible et montrer que l’histoire locale concerne aussi les habitants qui ne fréquentent pas habituellement les institutions culturelles."
+     ]
     }
    ],
    "total": "Total exercice 1 : 9 points"
@@ -171,7 +193,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "C",
-     "explication": "Le texte évoque « la création de liens sociaux ou la transformation d’espaces inutilisés » ainsi que la production de légumes."
+     "explication": "Le texte évoque « la création de liens sociaux ou la transformation d’espaces inutilisés » ainsi que la production de légumes.",
+     "preuve": [
+      "Certains projets cherchent à produire des légumes à proximité des consommateurs, tandis que d’autres privilégient l’éducation à l’alimentation, la création de liens sociaux ou la transformation d’espaces inutilisés."
+     ]
     },
     {
      "n": 2,
@@ -184,7 +209,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Les responsables mettent en avant « la proximité entre le lieu de production et les clients »."
+     "explication": "Les responsables mettent en avant « la proximité entre le lieu de production et les clients ».",
+     "preuve": [
+      "Les responsables mettent en avant la proximité entre le lieu de production et les clients, qui permet de réduire certains transports et de livrer des produits récoltés peu de temps avant leur vente."
+     ]
     },
     {
      "n": 3,
@@ -197,7 +225,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Le texte précise qu’il faut « vérifier la solidité des structures, l’accès à l’eau et l’exposition à la lumière »."
+     "explication": "Le texte précise qu’il faut « vérifier la solidité des structures, l’accès à l’eau et l’exposition à la lumière ».",
+     "preuve": [
+      "Avant de commencer les travaux, il faut vérifier la solidité des structures, l’accès à l’eau et l’exposition à la lumière."
+     ]
     },
     {
      "n": 4,
@@ -210,7 +241,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "A",
-     "explication": "Le texte explique que « ces projets associatifs reposent souvent sur l’engagement de quelques personnes très motivées »."
+     "explication": "Le texte explique que « ces projets associatifs reposent souvent sur l’engagement de quelques personnes très motivées ».",
+     "preuve": [
+      "Toutefois, ces projets associatifs reposent souvent sur l’engagement de quelques personnes très motivées."
+     ]
     },
     {
      "n": 5,
@@ -223,7 +257,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "C",
-     "explication": "Le texte indique qu’ils peuvent « installer des bacs de culture remplis de terre contrôlée ou choisir un autre emplacement »."
+     "explication": "Le texte indique qu’ils peuvent « installer des bacs de culture remplis de terre contrôlée ou choisir un autre emplacement ».",
+     "preuve": [
+      "Lorsque le sol présente des risques de contamination, les responsables peuvent installer des bacs de culture remplis de terre contrôlée ou choisir un autre emplacement."
+     ]
     },
     {
      "n": 6,
@@ -236,7 +273,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "A",
-     "explication": "Les spécialistes estiment que « l’agriculture urbaine doit être envisagée comme un complément »."
+     "explication": "Les spécialistes estiment que « l’agriculture urbaine doit être envisagée comme un complément ».",
+     "preuve": [
+      "Les spécialistes considèrent donc que l’agriculture urbaine doit être envisagée comme un complément plutôt que comme une solution capable de nourrir seule une métropole."
+     ]
     },
     {
      "n": 7,
@@ -249,7 +289,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Les collectivités doivent « choisir les projets en fonction des besoins locaux »."
+     "explication": "Les collectivités doivent « choisir les projets en fonction des besoins locaux ».",
+     "preuve": [
+      "Pour les collectivités, l’enjeu consiste finalement à choisir les projets en fonction des besoins locaux."
+     ]
     }
    ],
    "total": "Total exercice 2 : 9 points"
@@ -295,7 +338,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qui",
      "reponse": "Maëlle",
-     "explication": "« Ils me permettent de récupérer un colis après mon travail, même lorsque les commerces sont fermés. »"
+     "explication": "« Ils me permettent de récupérer un colis après mon travail, même lorsque les commerces sont fermés. »",
+     "preuve": [
+      "Ils me permettent de récupérer un colis après mon travail, même lorsque les commerces sont fermés."
+     ]
     },
     {
      "n": 2,
@@ -303,7 +349,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qui",
      "reponse": "Romain",
-     "explication": "« Leur intérêt environnemental dépend donc aussi de la manière dont les entreprises organisent les tournées et remplissent les compartiments. »"
+     "explication": "« Leur intérêt environnemental dépend donc aussi de la manière dont les entreprises organisent les tournées et remplissent les compartiments. »",
+     "preuve": [
+      "Leur intérêt environnemental dépend donc aussi de la manière dont les entreprises organisent les tournées et remplissent les compartiments."
+     ]
     },
     {
      "n": 3,
@@ -311,7 +360,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qui",
      "reponse": "Yasmine",
-     "explication": "« Certaines personnes âgées ou peu à l’aise avec les outils numériques préfèrent échanger directement avec un commerçant ou un livreur. »"
+     "explication": "« Certaines personnes âgées ou peu à l’aise avec les outils numériques préfèrent échanger directement avec un commerçant ou un livreur. »",
+     "preuve": [
+      "Certaines personnes âgées ou peu à l’aise avec les outils numériques préfèrent échanger directement avec un commerçant ou un livreur."
+     ]
     },
     {
      "n": 4,
@@ -319,7 +371,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qui",
      "reponse": "Romain",
-     "explication": "« Il faudrait d’abord étudier les besoins des habitants et les solutions existantes. »"
+     "explication": "« Il faudrait d’abord étudier les besoins des habitants et les solutions existantes. »",
+     "preuve": [
+      "Il faudrait d’abord étudier les besoins des habitants et les solutions existantes."
+     ]
     },
     {
      "n": 5,
@@ -327,7 +382,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qui",
      "reponse": "Maëlle",
-     "explication": "« Si les casiers sont installés sur des trottoirs déjà étroits, ils peuvent gêner les piétons et les personnes qui se déplacent en fauteuil roulant. »"
+     "explication": "« Si les casiers sont installés sur des trottoirs déjà étroits, ils peuvent gêner les piétons et les personnes qui se déplacent en fauteuil roulant. »",
+     "preuve": [
+      "Si les casiers sont installés sur des trottoirs déjà étroits, ils peuvent gêner les piétons et les personnes qui se déplacent en fauteuil roulant."
+     ]
     },
     {
      "n": 6,
@@ -335,7 +393,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qui",
      "reponse": "Yasmine",
-     "explication": "« Une ville doit proposer plusieurs possibilités afin de tenir compte des situations et des habitudes de chacun. »"
+     "explication": "« Une ville doit proposer plusieurs possibilités afin de tenir compte des situations et des habitudes de chacun. »",
+     "preuve": [
+      "Une ville doit proposer plusieurs possibilités afin de tenir compte des situations et des habitudes de chacun."
+     ]
     }
    ],
    "total": "Total exercice 3 : 7 points"

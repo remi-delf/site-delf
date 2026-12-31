@@ -7,6 +7,7 @@
 // cle : repère des réponses enregistrées d'un exercice (« 1-v3-1 »…). À changer si ses questions sont renumérotées.
 // Les explications de l'exercice 3 sont des citations du texte.
 // version : à augmenter si les questions changent encore (js/b2/ecrits.js protège alors l'ancien score).
+// preuve : la ou les phrases du texte qui donnent la réponse, recopiées telles quelles ; surlignées après la correction.
 window.SUJET_B2 = {
  "numero": 4,
  "version": 3,
@@ -52,7 +53,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "A",
-     "explication": "Le texte indique que cette stratégie pourrait « permettre de mieux répartir l’activité économique »."
+     "explication": "Le texte indique que cette stratégie pourrait « permettre de mieux répartir l’activité économique ».",
+     "preuve": [
+      "Encourager les voyages au printemps ou en automne pourrait donc permettre de mieux répartir l’activité économique et de réduire la pression exercée sur les destinations les plus fréquentées."
+     ]
     },
     {
      "n": 2,
@@ -65,7 +69,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "C",
-     "explication": "Le texte mentionne « les promenades, les activités culturelles, les produits locaux et la découverte du patrimoine »."
+     "explication": "Le texte mentionne « les promenades, les activités culturelles, les produits locaux et la découverte du patrimoine ».",
+     "preuve": [
+      "Elles mettent en avant les promenades, les activités culturelles, les produits locaux et la découverte du patrimoine."
+     ]
     },
     {
      "n": 3,
@@ -78,7 +85,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Le texte précise que « beaucoup de familles organisent leurs vacances en fonction du calendrier scolaire et des congés professionnels »."
+     "explication": "Le texte précise que « beaucoup de familles organisent leurs vacances en fonction du calendrier scolaire et des congés professionnels ».",
+     "preuve": [
+      "Beaucoup de familles organisent leurs vacances en fonction du calendrier scolaire et des congés professionnels."
+     ]
     },
     {
      "n": 4,
@@ -91,7 +101,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Le texte évoque « une augmentation des loyers, une circulation plus importante et la disparition progressive de certains commerces destinés aux résidents »."
+     "explication": "Le texte évoque « une augmentation des loyers, une circulation plus importante et la disparition progressive de certains commerces destinés aux résidents ».",
+     "preuve": [
+      "Ils redoutent notamment une augmentation des loyers, une circulation plus importante et la disparition progressive de certains commerces destinés aux résidents."
+     ]
     },
     {
      "n": 5,
@@ -104,7 +117,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "A",
-     "explication": "Le dernier paragraphe mentionne « la qualité des transports » et « la capacité des collectivités à protéger leur environnement »."
+     "explication": "Le dernier paragraphe mentionne « la qualité des transports » et « la capacité des collectivités à protéger leur environnement ».",
+     "preuve": [
+      "Son efficacité dépend de la qualité des transports, de la diversité des activités proposées et de la capacité des collectivités à protéger leur environnement."
+     ]
     },
     {
      "n": 6,
@@ -117,7 +133,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "C",
-     "explication": "Le texte explique que « les travailleurs saisonniers ont parfois la possibilité d’obtenir des contrats plus réguliers »."
+     "explication": "Le texte explique que « les travailleurs saisonniers ont parfois la possibilité d’obtenir des contrats plus réguliers ».",
+     "preuve": [
+      "Les travailleurs saisonniers ont parfois la possibilité d’obtenir des contrats plus réguliers."
+     ]
     },
     {
      "n": 7,
@@ -130,7 +149,11 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "A",
-     "explication": "Le texte défend un « modèle plus équilibré » et insiste sur un développement réfléchi « sur le long terme »."
+     "explication": "Le texte défend un « modèle plus équilibré » et insiste sur un développement réfléchi « sur le long terme ».",
+     "preuve": [
+      "Pour les spécialistes du secteur, le véritable enjeu consiste à construire un modèle plus équilibré.",
+      "Les destinations qui réussissent le mieux sont souvent celles qui réfléchissent à leur développement sur le long terme plutôt que de chercher uniquement à attirer davantage de visiteurs."
+     ]
     }
    ],
    "total": "Total exercice 1 : 9 points"
@@ -169,7 +192,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "C",
-     "explication": "Le texte explique qu’une partie de ces compétences « ne figure dans aucun manuel »."
+     "explication": "Le texte explique qu’une partie de ces compétences « ne figure dans aucun manuel ».",
+     "preuve": [
+      "Une partie de ces compétences ne figure dans aucun manuel."
+     ]
     },
     {
      "n": 2,
@@ -182,7 +208,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "A",
-     "explication": "Le texte indique que les salariés proches de la retraite travaillent « avec des collègues récemment recrutés »."
+     "explication": "Le texte indique que les salariés proches de la retraite travaillent « avec des collègues récemment recrutés ».",
+     "preuve": [
+      "Dans une entreprise industrielle située près de Dijon, les salariés proches de la retraite travaillent désormais avec des collègues récemment recrutés."
+     ]
     },
     {
      "n": 3,
@@ -195,7 +224,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "A",
-     "explication": "Le texte précise que certaines situations dépendent « du bruit d’une machine » ou « de l’apparence inhabituelle d’une pièce », difficiles à décrire avec des mots."
+     "explication": "Le texte précise que certaines situations dépendent « du bruit d’une machine » ou « de l’apparence inhabituelle d’une pièce », difficiles à décrire avec des mots.",
+     "preuve": [
+      "Certaines situations dépendent du bruit d’une machine, de l’apparence inhabituelle d’une pièce ou d’un changement difficile à décrire avec des mots."
+     ]
     },
     {
      "n": 4,
@@ -208,7 +240,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Le texte explique que certains salariés expérimentés « découvrent eux-mêmes de nouvelles méthodes en travaillant avec des collègues plus jeunes »."
+     "explication": "Le texte explique que certains salariés expérimentés « découvrent eux-mêmes de nouvelles méthodes en travaillant avec des collègues plus jeunes ».",
+     "preuve": [
+      "Certains expliquent qu’ils découvrent eux-mêmes de nouvelles méthodes en travaillant avec des collègues plus jeunes, notamment dans l’utilisation des outils numériques."
+     ]
     },
     {
      "n": 5,
@@ -221,7 +256,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Le texte précise que « certaines méthodes deviennent obsolètes en quelques années »."
+     "explication": "Le texte précise que « certaines méthodes deviennent obsolètes en quelques années ».",
+     "preuve": [
+      "Dans les métiers liés aux technologies, certaines méthodes deviennent obsolètes en quelques années."
+     ]
     },
     {
      "n": 6,
@@ -234,7 +272,11 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "C",
-     "explication": "Les spécialistes estiment que la transmission « devrait être intégrée à la gestion normale des compétences »."
+     "explication": "Les spécialistes estiment que la transmission « devrait être intégrée à la gestion normale des compétences ».",
+     "preuve": [
+      "Pour les spécialistes des ressources humaines, la transmission des savoirs devrait être intégrée à la gestion normale des compétences.",
+      "Elle ne doit pas être organisée uniquement lorsqu’un départ approche."
+     ]
     },
     {
      "n": 7,
@@ -247,7 +289,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Le texte insiste sur la nécessité d’anticiper les départs et d’organiser les échanges pour préserver les compétences."
+     "explication": "Le texte insiste sur la nécessité d’anticiper les départs et d’organiser les échanges pour préserver les compétences.",
+     "preuve": [
+      "Les responsables doivent donc anticiper les départs et commencer la transmission suffisamment tôt."
+     ]
     }
    ],
    "total": "Total exercice 2 : 9 points"
@@ -293,7 +338,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qui",
      "reponse": "Camille",
-     "explication": "« J’ai découvert que le projet permettait aussi de rencontrer des personnes très différentes. »"
+     "explication": "« J’ai découvert que le projet permettait aussi de rencontrer des personnes très différentes. »",
+     "preuve": [
+      "J’ai découvert que le projet permettait aussi de rencontrer des personnes très différentes."
+     ]
     },
     {
      "n": 2,
@@ -301,7 +349,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qui",
      "reponse": "Salomé",
-     "explication": "« des lieux de repos, des aires de jeux et des espaces naturels ouverts sans obligation de participer à une activité. »"
+     "explication": "« des lieux de repos, des aires de jeux et des espaces naturels ouverts sans obligation de participer à une activité. »",
+     "preuve": [
+      "Les villes devraient donc développer plusieurs types d’espaces : des jardins pour ceux qui veulent cultiver, mais aussi des lieux de repos, des aires de jeux et des espaces naturels ouverts sans obligation de participer à une activité."
+     ]
     },
     {
      "n": 3,
@@ -309,7 +360,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qui",
      "reponse": "Julien",
-     "explication": "« un terrain a été aménagé avec beaucoup d’enthousiasme, puis plusieurs participants ont cessé de venir après quelques mois. »"
+     "explication": "« un terrain a été aménagé avec beaucoup d’enthousiasme, puis plusieurs participants ont cessé de venir après quelques mois. »",
+     "preuve": [
+      "Dans notre quartier, un terrain a été aménagé avec beaucoup d’enthousiasme, puis plusieurs participants ont cessé de venir après quelques mois."
+     ]
     },
     {
      "n": 4,
@@ -317,7 +371,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qui",
      "reponse": "Julien",
-     "explication": "« Avant de multiplier ces projets, les municipalités devraient donc prévoir un accompagnement et réfléchir à la disponibilité des habitants. »"
+     "explication": "« Avant de multiplier ces projets, les municipalités devraient donc prévoir un accompagnement et réfléchir à la disponibilité des habitants. »",
+     "preuve": [
+      "Avant de multiplier ces projets, les municipalités devraient donc prévoir un accompagnement et réfléchir à la disponibilité des habitants."
+     ]
     },
     {
      "n": 5,
@@ -325,7 +382,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qui",
      "reponse": "Camille",
-     "explication": "« ces espaces apportent quelque chose que les parcs traditionnels ne proposent pas toujours : la possibilité de construire un projet collectif. »"
+     "explication": "« ces espaces apportent quelque chose que les parcs traditionnels ne proposent pas toujours : la possibilité de construire un projet collectif. »",
+     "preuve": [
+      "Mais je trouve que ces espaces apportent quelque chose que les parcs traditionnels ne proposent pas toujours : la possibilité de construire un projet collectif."
+     ]
     },
     {
      "n": 6,
@@ -333,7 +393,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qui",
      "reponse": "Salomé",
-     "explication": "« certaines personnes ne souhaitent pas participer à des activités collectives »"
+     "explication": "« certaines personnes ne souhaitent pas participer à des activités collectives »",
+     "preuve": [
+      "De plus, certaines personnes ne souhaitent pas participer à des activités collectives ou n’ont tout simplement pas le temps de s’en occuper."
+     ]
     }
    ],
    "total": "Total exercice 3 : 7 points"

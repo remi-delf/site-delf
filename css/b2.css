@@ -47,6 +47,8 @@
 .texte-b2 .lecture h3 { margin: 4px 0 12px; font-size: 19px; line-height: 1.35; }
 .texte-b2 .lecture p { margin: 0 0 14px; }
 .texte-b2 .lecture p:last-child { margin-bottom: 0; }
+/* Après la correction : phrase demandée avec « Voir dans le texte », entourée en bleu */
+.texte-b2 .hl.vue { outline: 2px solid var(--blue); outline-offset: 1px; }
 .temoin + .temoin { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
 .temoin h4 { margin: 0 0 6px; font-size: 17px; color: var(--blue); }
 

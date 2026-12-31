@@ -7,6 +7,7 @@
 // cle : repère des réponses enregistrées d'un exercice (« 1-v3-1 »…). À changer si ses questions sont renumérotées.
 // Les explications de l'exercice 3 sont des citations du texte.
 // version : à augmenter si les questions changent encore (js/b2/ecrits.js protège alors l'ancien score).
+// preuve : la ou les phrases du texte qui donnent la réponse, recopiées telles quelles ; surlignées après la correction.
 window.SUJET_B2 = {
  "numero": 1,
  "version": 3,
@@ -52,7 +53,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Ces espaces répondent à l’évolution des habitudes professionnelles, notamment au travail à distance et aux formations."
+     "explication": "Ces espaces répondent à l’évolution des habitudes professionnelles, notamment au travail à distance et aux formations.",
+     "preuve": [
+      "L’objectif n’est pas de transformer les bibliothèques en bureaux, mais de répondre à une évolution des habitudes professionnelles."
+     ]
     },
     {
      "n": 2,
@@ -65,7 +69,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "C",
-     "explication": "La bibliothèque a installé une petite cabine pour passer des appels sans gêner les autres visiteurs."
+     "explication": "La bibliothèque a installé une petite cabine pour passer des appels sans gêner les autres visiteurs.",
+     "preuve": [
+      "Des tables équipées de prises électriques ont été installées et une petite cabine permet désormais de passer un appel sans déranger les autres visiteurs."
+     ]
     },
     {
      "n": 3,
@@ -78,7 +85,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "A",
-     "explication": "Certains habitués craignaient de perdre l’atmosphère tranquille qu’ils appréciaient."
+     "explication": "Certains habitués craignaient de perdre l’atmosphère tranquille qu’ils appréciaient.",
+     "preuve": [
+      "Certains habitués craignaient de perdre l’atmosphère tranquille qu’ils appréciaient."
+     ]
     },
     {
      "n": 4,
@@ -91,7 +101,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "A",
-     "explication": "La direction a séparé les espaces en fonction de leurs usages."
+     "explication": "La direction a séparé les espaces en fonction de leurs usages.",
+     "preuve": [
+      "Pour éviter les conflits, la direction a séparé les espaces selon leur usage."
+     ]
     },
     {
      "n": 5,
@@ -104,7 +117,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "C",
-     "explication": "Les mêmes personnes occupent parfois les places proches des prises toute la journée."
+     "explication": "Les mêmes personnes occupent parfois les places proches des prises toute la journée.",
+     "preuve": [
+      "Par exemple, les places proches des prises sont souvent occupées toute la journée par les mêmes personnes."
+     ]
     },
     {
      "n": 6,
@@ -117,7 +133,11 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Le projet favorise des rencontres entre des publics qui ne se connaissaient pas."
+     "explication": "Le projet favorise des rencontres entre des publics qui ne se connaissaient pas.",
+     "preuve": [
+      "La bibliothèque a aussi constaté que ces nouveaux usages favorisent parfois les rencontres entre personnes qui ne se connaissaient pas.",
+      "Cette dimension sociale n’avait pas été prévue au départ, mais elle est désormais considérée comme un résultat important du projet."
+     ]
     },
     {
      "n": 7,
@@ -130,7 +150,11 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "A",
-     "explication": "Le projet cherche à faire évoluer la bibliothèque tout en préservant son identité et sa mission culturelle."
+     "explication": "Le projet cherche à faire évoluer la bibliothèque tout en préservant son identité et sa mission culturelle.",
+     "preuve": [
+      "La bibliothèque souhaite donc accueillir ces publics sans abandonner sa mission principale : donner accès aux livres, à l’information et à des activités culturelles.",
+      "Pour les responsables du projet, l’expérience montre surtout qu’une bibliothèque peut évoluer sans renoncer à son identité."
+     ]
     }
    ],
    "total": "Total exercice 1 : 9 points"
@@ -170,7 +194,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Autrefois, la seconde main était surtout associée à la volonté de dépenser moins."
+     "explication": "Autrefois, la seconde main était surtout associée à la volonté de dépenser moins.",
+     "preuve": [
+      "Pendant longtemps, acheter des vêtements d’occasion était considéré comme une solution réservée aux personnes qui souhaitaient surtout dépenser moins."
+     ]
     },
     {
      "n": 2,
@@ -183,7 +210,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Une partie des recettes finance des actions destinées à accompagner des personnes éloignées de l’emploi."
+     "explication": "Une partie des recettes finance des actions destinées à accompagner des personnes éloignées de l’emploi.",
+     "preuve": [
+      "Une partie des recettes finance des actions destinées à accompagner des personnes éloignées de l’emploi."
+     ]
     },
     {
      "n": 3,
@@ -196,7 +226,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "A",
-     "explication": "Tous les articles déposés ne peuvent pas être vendus, notamment à cause de leur état ou de leur origine."
+     "explication": "Tous les articles déposés ne peuvent pas être vendus, notamment à cause de leur état ou de leur origine.",
+     "preuve": [
+      "Les bénévoles doivent cependant effectuer un tri important, car tous les articles apportés ne peuvent pas être vendus."
+     ]
     },
     {
      "n": 4,
@@ -209,7 +242,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "C",
-     "explication": "Les ateliers rencontrent un succès particulier auprès des jeunes adultes."
+     "explication": "Les ateliers rencontrent un succès particulier auprès des jeunes adultes.",
+     "preuve": [
+      "Ces activités rencontrent un succès particulier auprès des jeunes adultes, qui apprécient le caractère pratique de l’initiative."
+     ]
     },
     {
      "n": 5,
@@ -222,7 +258,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "A",
-     "explication": "« Certaines personnes préfèrent essayer plusieurs tailles, bénéficier d’un large choix […] »"
+     "explication": "« Certaines personnes préfèrent essayer plusieurs tailles, bénéficier d’un large choix […] »",
+     "preuve": [
+      "Certaines personnes préfèrent essayer plusieurs tailles, bénéficier d’un large choix ou acheter un vêtement précis sans devoir chercher longtemps."
+     ]
     },
     {
      "n": 6,
@@ -235,7 +274,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "B",
-     "explication": "La responsable recommande notamment d’acheter moins souvent et de garder ses vêtements plus longtemps."
+     "explication": "La responsable recommande notamment d’acheter moins souvent et de garder ses vêtements plus longtemps.",
+     "preuve": [
+      "Selon elle, il faut aussi acheter moins souvent, conserver ses vêtements plus longtemps et réfléchir à leur qualité."
+     ]
     },
     {
      "n": 7,
@@ -248,7 +290,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "C",
-     "explication": "L’association souhaite travailler avec des entreprises qui changent régulièrement les vêtements professionnels de leurs salariés."
+     "explication": "L’association souhaite travailler avec des entreprises qui changent régulièrement les vêtements professionnels de leurs salariés.",
+     "preuve": [
+      "Elle souhaite notamment travailler avec des entreprises qui renouvellent régulièrement les vêtements professionnels de leurs salariés."
+     ]
     }
    ],
    "total": "Total exercice 2 : 9 points"
@@ -291,7 +336,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qui",
      "reponse": "Thomas",
-     "explication": "« Certains collègues trouvent ce rythme fatigant et préfèrent finalement travailler cinq jours avec des journées moins longues. »"
+     "explication": "« Certains collègues trouvent ce rythme fatigant et préfèrent finalement travailler cinq jours avec des journées moins longues. »",
+     "preuve": [
+      "Certains collègues trouvent ce rythme fatigant et préfèrent finalement travailler cinq jours avec des journées moins longues."
+     ]
     },
     {
      "n": 2,
@@ -299,7 +347,11 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qui",
      "reponse": "Maya",
-     "explication": "« J’étais assez sceptique au début » ; « Pourtant, l’expérience a été plutôt positive. »"
+     "explication": "« J’étais assez sceptique au début » ; « Pourtant, l’expérience a été plutôt positive. »",
+     "preuve": [
+      "J’étais assez sceptique au début, car je pensais que nous allions simplement devoir faire le même travail en moins de temps.",
+      "Pourtant, l’expérience a été plutôt positive."
+     ]
     },
     {
      "n": 3,
@@ -307,7 +359,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qui",
      "reponse": "Inès",
-     "explication": "« nous avons gagné du temps sans modifier le nombre de jours travaillés. »"
+     "explication": "« nous avons gagné du temps sans modifier le nombre de jours travaillés. »",
+     "preuve": [
+      "Résultat : nous avons gagné du temps sans modifier le nombre de jours travaillés."
+     ]
     },
     {
      "n": 4,
@@ -315,7 +370,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qui",
      "reponse": "Thomas",
-     "explication": "« les demandes urgentes sont fréquentes et il devient parfois difficile de trouver quelqu’un pour répondre à un client pendant la journée libre d’un collègue. »"
+     "explication": "« les demandes urgentes sont fréquentes et il devient parfois difficile de trouver quelqu’un pour répondre à un client pendant la journée libre d’un collègue. »",
+     "preuve": [
+      "Dans notre équipe, les demandes urgentes sont fréquentes et il devient parfois difficile de trouver quelqu’un pour répondre à un client pendant la journée libre d’un collègue."
+     ]
     },
     {
      "n": 5,
@@ -323,7 +381,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qui",
      "reponse": "Inès",
-     "explication": "« une semaine de quatre jours peut être intéressante, mais seulement si l’entreprise analyse d’abord son fonctionnement. »"
+     "explication": "« une semaine de quatre jours peut être intéressante, mais seulement si l’entreprise analyse d’abord son fonctionnement. »",
+     "preuve": [
+      "Je pense donc qu’une semaine de quatre jours peut être intéressante, mais seulement si l’entreprise analyse d’abord son fonctionnement."
+     ]
     },
     {
      "n": 6,
@@ -331,7 +392,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qui",
      "reponse": "Maya",
-     "explication": "« j’ai surtout apprécié de disposer d’une journée supplémentaire pour mes démarches administratives et mes activités personnelles. »"
+     "explication": "« j’ai surtout apprécié de disposer d’une journée supplémentaire pour mes démarches administratives et mes activités personnelles. »",
+     "preuve": [
+      "Personnellement, j’ai surtout apprécié de disposer d’une journée supplémentaire pour mes démarches administratives et mes activités personnelles."
+     ]
     }
    ],
    "total": "Total exercice 3 : 7 points"

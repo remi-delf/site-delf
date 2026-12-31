@@ -7,6 +7,7 @@
 // cle : repère des réponses enregistrées d'un exercice (« 1-v3-1 »…). À changer si ses questions sont renumérotées.
 // Les explications de l'exercice 3 sont des citations du texte.
 // version : à augmenter si les questions changent encore (js/b2/ecrits.js protège alors l'ancien score).
+// preuve : la ou les phrases du texte qui donnent la réponse, recopiées telles quelles ; surlignées après la correction.
 window.SUJET_B2 = {
  "numero": 3,
  "version": 3,
@@ -52,7 +53,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Le texte précise que les enfants trouvent peu d’ombre et que les températures peuvent être nettement plus élevées que dans les rues voisines."
+     "explication": "Le texte précise que les enfants trouvent peu d’ombre et que les températures peuvent être nettement plus élevées que dans les rues voisines.",
+     "preuve": [
+      "Les enfants y trouvent peu d’ombre et les températures peuvent y être nettement plus élevées que dans les rues voisines."
+     ]
     },
     {
      "n": 2,
@@ -65,7 +69,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "C",
-     "explication": "Le texte indique que les travaux consistent notamment à retirer une partie du revêtement imperméable et à planter des arbres."
+     "explication": "Le texte indique que les travaux consistent notamment à retirer une partie du revêtement imperméable et à planter des arbres.",
+     "preuve": [
+      "Les travaux consistent notamment à retirer une partie du revêtement imperméable, à planter des arbres et à créer des zones où l’eau de pluie peut pénétrer dans le sol."
+     ]
     },
     {
      "n": 3,
@@ -78,7 +85,11 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "A",
-     "explication": "Le texte explique que certains arbres ne peuvent pas être plantés près des canalisations et que d’autres nécessitent davantage d’espace."
+     "explication": "Le texte explique que certains arbres ne peuvent pas être plantés près des canalisations et que d’autres nécessitent davantage d’espace.",
+     "preuve": [
+      "Avant de choisir les plantations, les équipes étudient l’exposition au soleil, la nature du sol et les réseaux installés sous la cour.",
+      "Certains arbres ne peuvent pas être plantés à proximité des canalisations, tandis que d’autres nécessitent un espace que l’établissement ne possède pas."
+     ]
     },
     {
      "n": 4,
@@ -91,7 +102,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "C",
-     "explication": "Le texte mentionne les déplacements d’équipements et les modifications du système d’évacuation de l’eau."
+     "explication": "Le texte mentionne les déplacements d’équipements et les modifications du système d’évacuation de l’eau.",
+     "preuve": [
+      "Les travaux peuvent être plus chers qu’une simple réfection du revêtement, surtout lorsqu’il faut déplacer des équipements ou modifier le système d’évacuation de l’eau."
+     ]
     },
     {
      "n": 5,
@@ -104,7 +118,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Les responsables expliquent que les bâtiments doivent aussi être protégés du soleil et que les cours ne compensent pas le manque d’espaces verts dans les quartiers."
+     "explication": "Les responsables expliquent que les bâtiments doivent aussi être protégés du soleil et que les cours ne compensent pas le manque d’espaces verts dans les quartiers.",
+     "preuve": [
+      "Les responsables refusent cependant de présenter ces aménagements comme une réponse suffisante aux vagues de chaleur."
+     ]
     },
     {
      "n": 6,
@@ -117,7 +134,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "A",
-     "explication": "Le texte indique que la municipalité mesurera les températures, observera l’évolution de la végétation et recueillera les avis des élèves et des personnels."
+     "explication": "Le texte indique que la municipalité mesurera les températures, observera l’évolution de la végétation et recueillera les avis des élèves et des personnels.",
+     "preuve": [
+      "Elle mesurera notamment les températures à différents endroits, observera l’évolution de la végétation et recueillera les avis des élèves et des personnels."
+     ]
     },
     {
      "n": 7,
@@ -130,7 +150,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "C",
-     "explication": "Le texte insiste sur la nécessité de concevoir des cours adaptées à leur environnement, à leurs usages et aux besoins des enfants."
+     "explication": "Le texte insiste sur la nécessité de concevoir des cours adaptées à leur environnement, à leurs usages et aux besoins des enfants.",
+     "preuve": [
+      "Pour les responsables, l’enjeu est moins de reproduire un modèle identique partout que de concevoir des cours adaptées à leur environnement, à leurs usages et aux besoins des enfants."
+     ]
     }
    ],
    "total": "Total exercice 1 : 9 points"
@@ -169,7 +192,11 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "A",
-     "explication": "Le texte évoque les conséquences environnementales des déplacements, de la consommation d’énergie, de la restauration et des déchets."
+     "explication": "Le texte évoque les conséquences environnementales des déplacements, de la consommation d’énergie, de la restauration et des déchets.",
+     "preuve": [
+      "Déplacements des spectateurs, consommation d’énergie, restauration et production de déchets peuvent avoir des conséquences importantes sur l’environnement.",
+      "Plusieurs organisateurs cherchent donc à modifier leurs pratiques, sans pour autant réduire la qualité de l’accueil ni rendre les événements moins accessibles."
+     ]
     },
     {
      "n": 2,
@@ -182,7 +209,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Le texte précise que les billets donnent accès à un tarif réduit sur certaines lignes de transport public."
+     "explication": "Le texte précise que les billets donnent accès à un tarif réduit sur certaines lignes de transport public.",
+     "preuve": [
+      "Les billets donnent désormais accès à un tarif réduit sur certaines lignes de transport public, et des navettes relient plusieurs parkings éloignés du centre au site des concerts."
+     ]
     },
     {
      "n": 3,
@@ -195,7 +225,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Le texte explique que certaines installations restent indispensables dans des zones éloignées."
+     "explication": "Le texte explique que certaines installations restent indispensables dans des zones éloignées.",
+     "preuve": [
+      "Ils refusent donc d’annoncer une disparition immédiate de toutes les sources d’énergie temporaires : certaines installations restent indispensables dans des zones éloignées."
+     ]
     },
     {
      "n": 4,
@@ -208,7 +241,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "C",
-     "explication": "Le texte indique que certains partenaires ont estimé que les nouvelles exigences augmentaient leurs coûts."
+     "explication": "Le texte indique que certains partenaires ont estimé que les nouvelles exigences augmentaient leurs coûts.",
+     "preuve": [
+      "Certains ont accepté de modifier leurs pratiques, tandis que d’autres ont estimé que les nouvelles exigences augmentaient leurs coûts."
+     ]
     },
     {
      "n": 5,
@@ -221,7 +257,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qcm",
      "reponse": "C",
-     "explication": "Le texte explique que la météo, la programmation et le nombre de spectateurs peuvent varier d’une année à l’autre."
+     "explication": "Le texte explique que la météo, la programmation et le nombre de spectateurs peuvent varier d’une année à l’autre.",
+     "preuve": [
+      "Les organisateurs reconnaissent que les chiffres restent difficiles à comparer d’une année à l’autre, car la météo, la programmation et le nombre de spectateurs peuvent varier."
+     ]
     },
     {
      "n": 6,
@@ -234,7 +273,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "B",
-     "explication": "Le texte souligne qu’une hausse trop importante des dépenses pourrait augmenter le prix des billets et éloigner une partie du public."
+     "explication": "Le texte souligne qu’une hausse trop importante des dépenses pourrait augmenter le prix des billets et éloigner une partie du public.",
+     "preuve": [
+      "Une hausse trop importante des dépenses pourrait se répercuter sur le prix des billets et éloigner une partie du public."
+     ]
     },
     {
      "n": 7,
@@ -247,7 +289,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qcm",
      "reponse": "A",
-     "explication": "Le texte indique que l’enquête doit permettre de comprendre les obstacles rencontrés par les visiteurs afin de faire évoluer les mesures."
+     "explication": "Le texte indique que l’enquête doit permettre de comprendre les obstacles rencontrés par les visiteurs afin de faire évoluer les mesures.",
+     "preuve": [
+      "Une enquête sera menée auprès des visiteurs afin de mieux comprendre les obstacles qu’ils rencontrent lorsqu’ils choisissent un mode de transport ou utilisent les dispositifs de consigne."
+     ]
     }
    ],
    "total": "Total exercice 2 : 9 points"
@@ -293,7 +338,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qui",
      "reponse": "Nadia",
-     "explication": "« Je trouve aussi plus facile d’obtenir un premier avis lorsque je ne sais pas si mon problème nécessite une consultation en personne. »"
+     "explication": "« Je trouve aussi plus facile d’obtenir un premier avis lorsque je ne sais pas si mon problème nécessite une consultation en personne. »",
+     "preuve": [
+      "Je trouve aussi plus facile d’obtenir un premier avis lorsque je ne sais pas si mon problème nécessite une consultation en personne."
+     ]
     },
     {
      "n": 2,
@@ -301,7 +349,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qui",
      "reponse": "Farah",
-     "explication": "« il ne faudrait pas que les autorités utilisent cet outil pour justifier la fermeture de cabinets ou la diminution des permanences médicales. »"
+     "explication": "« il ne faudrait pas que les autorités utilisent cet outil pour justifier la fermeture de cabinets ou la diminution des permanences médicales. »",
+     "preuve": [
+      "Cependant, il ne faudrait pas que les autorités utilisent cet outil pour justifier la fermeture de cabinets ou la diminution des permanences médicales."
+     ]
     },
     {
      "n": 3,
@@ -309,7 +360,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qui",
      "reponse": "Loïc",
-     "explication": "« Nous consacrons parfois beaucoup de temps à aider les patients à se connecter, ce qui réduit le temps disponible pour l’échange médical. »"
+     "explication": "« Nous consacrons parfois beaucoup de temps à aider les patients à se connecter, ce qui réduit le temps disponible pour l’échange médical. »",
+     "preuve": [
+      "Nous consacrons parfois beaucoup de temps à aider les patients à se connecter, ce qui réduit le temps disponible pour l’échange médical."
+     ]
     },
     {
      "n": 4,
@@ -317,7 +371,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qui",
      "reponse": "Farah",
-     "explication": "« Pour les personnes qui conduisent difficilement, pouvoir parler à un professionnel sans organiser tout un déplacement représente un réel progrès. »"
+     "explication": "« Pour les personnes qui conduisent difficilement, pouvoir parler à un professionnel sans organiser tout un déplacement représente un réel progrès. »",
+     "preuve": [
+      "Pour les personnes qui conduisent difficilement, pouvoir parler à un professionnel sans organiser tout un déplacement représente un réel progrès."
+     ]
     },
     {
      "n": 5,
@@ -325,7 +382,10 @@ window.SUJET_B2 = {
      "points": 1.5,
      "type": "qui",
      "reponse": "Nadia",
-     "explication": "« certaines personnes ont du mal à expliquer leurs symptômes par écran interposé. »"
+     "explication": "« certaines personnes ont du mal à expliquer leurs symptômes par écran interposé. »",
+     "preuve": [
+      "Un examen physique reste indispensable dans de nombreux cas, et certaines personnes ont du mal à expliquer leurs symptômes par écran interposé."
+     ]
     },
     {
      "n": 6,
@@ -333,7 +393,10 @@ window.SUJET_B2 = {
      "points": 1,
      "type": "qui",
      "reponse": "Loïc",
-     "explication": "« Il serait donc injuste de considérer la téléconsultation comme une solution moins coûteuse qui fonctionnerait automatiquement partout. »"
+     "explication": "« Il serait donc injuste de considérer la téléconsultation comme une solution moins coûteuse qui fonctionnerait automatiquement partout. »",
+     "preuve": [
+      "Il serait donc injuste de considérer la téléconsultation comme une solution moins coûteuse qui fonctionnerait automatiquement partout."
+     ]
     }
    ],
    "total": "Total exercice 3 : 7 points"

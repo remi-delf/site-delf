@@ -11,6 +11,9 @@
 //   « reponse » = le nom. Ces réponses sont gardées sous « 3-qui-1 », « 3-qui-2 »… : jamais mélangées avec d'anciennes réponses.
 // - Réponse courte : la réponse attendue s'affiche ; l'élève coche « J'ai la bonne réponse ».
 //
+// Champ facultatif « preuve » d'une question : liste des phrases du texte qui donnent la réponse, recopiées telles quelles.
+// Elles sont surlignées seulement après la correction ; le bouton « Voir dans le texte » y amène. Rien n'est enregistré.
+//
 // Si les questions d'un sujet changent : augmenter « version » dans son fichier (1 si absent). Un sujet corrigé dans une
 // ancienne version s'ouvre alors non corrigé : l'ancien score reste jusqu'à la prochaine correction, aucune réponse n'est effacée.
 //
@@ -190,8 +193,40 @@
         (questions.some(function (q) { return q.type === "vf"; }) ? "Pour les vrai/faux, le point compte seulement pour « Vrai » ou « Faux » : comparez vous-même votre justification avec celle du corrigé." : "");
     }
 
+    // ----- Phrases du texte qui donnent la réponse -----
+    function surligner() {
+      document.querySelectorAll(".exercice-b2").forEach(function (section, k) {
+        section.querySelectorAll(".lecture p").forEach(function (p) {
+          var t = p.textContent, trouves = [], html = "", ici = 0;
+          S.exercices[k].questions.forEach(function (q) {
+            (q.preuve || []).forEach(function (ph) {
+              var debut = t.indexOf(ph);
+              if (ph && debut >= 0) trouves.push({ debut: debut, fin: debut + ph.length, id: q.id });
+            });
+          });
+          trouves.sort(function (a, b) { return a.debut - b.debut; }).forEach(function (x) {
+            if (x.debut < ici) return;
+            html += esc(t.slice(ici, x.debut)) + '<span class="hl" data-q="' + x.id + '">' + esc(t.slice(x.debut, x.fin)) + "</span>";
+            ici = x.fin;
+          });
+          if (ici) p.innerHTML = html + esc(t.slice(ici));
+        });
+      });
+    }
+    function preuves(id) { return app.querySelectorAll('.hl[data-q="' + id + '"]'); }
+    // « Voir dans le texte » : ouvre le texte s'il est replié et entoure en bleu la phrase demandée.
+    app.addEventListener("click", function (ev) {
+      var b = ev.target.closest("button.voir"), liste = b ? preuves(b.dataset.q) : [];
+      if (!liste.length) return;
+      app.querySelectorAll(".hl.vue").forEach(function (x) { x.classList.remove("vue"); });
+      liste.forEach(function (x) { x.classList.add("vue"); });
+      liste[0].closest("details").open = true;
+      liste[0].scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+
     function corriger() {
       etat.corrige = true;
+      surligner();
       questions.forEach(function (q) {
         var bloc = document.getElementById("q" + q.id), fb = bloc.querySelector(".fb");
         bloc.querySelectorAll("input, textarea").forEach(function (x) { x.disabled = true; });
@@ -218,6 +253,7 @@
             etat.coches[q.id] = this.checked; majScore();
           });
         }
+        if (preuves(q.id).length) fb.insertAdjacentHTML("beforeend", '<p><button type="button" class="secondaire voir" data-q="' + q.id + '">Voir dans le texte</button></p>');
       });
       boutonCorriger.hidden = true;
       majScore();
