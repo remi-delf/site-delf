@@ -194,7 +194,8 @@ window.SUJET_B2 = {
      "reponse": "C",
      "explication": "Le texte explique qu’une partie de ces compétences « ne figure dans aucun manuel ».",
      "preuve": [
-      "Une partie de ces compétences ne figure dans aucun manuel."
+      "Une partie de ces compétences ne figure dans aucun manuel.",
+      "Lorsqu’un salarié quitte son entreprise sans avoir transmis son expérience, les nouveaux employés peuvent mettre plusieurs mois à retrouver leurs repères."
      ]
     },
     {
