@@ -2,11 +2,14 @@
 // Généré par script à partir du fichier de Rémi (textes, questions et corrigé recopiés tels quels).
 // Ne pas retaper à la main : modifier le fichier source puis relancer le script.
 // Le 30/12/2026, les 7 questions de l'exercice 3 ont été remplacées par 6 phrases « Qui pense cela ? » (type « qui »), validées par le propriétaire.
-// Les textes et les exercices 1 et 2 n'ont pas changé. Les explications de l'exercice 3 sont des citations du texte.
+// Le 31/12/2026, les exercices 1 et 2 ont été réduits à 7 questions chacun, à choix courts (textes du propriétaire, avec des corrections validées par lui).
+// Anciennes questions retirées : 4 et 5 (exercice 1), 4 et 6 (exercice 2). Les textes n'ont pas changé.
+// cle : repère des réponses enregistrées d'un exercice (« 1-v3-1 »…). À changer si ses questions sont renumérotées.
+// Les explications de l'exercice 3 sont des citations du texte.
 // version : à augmenter si les questions changent encore (js/b2/ecrits.js protège alors l'ancien score).
 window.SUJET_B2 = {
  "numero": 3,
- "version": 2,
+ "version": 3,
  "entete": [
   "B2_CE_examen_sujet03.txt",
   "DELF B2 – COMPRÉHENSION DES ÉCRITS",
@@ -17,6 +20,7 @@ window.SUJET_B2 = {
  "exercices": [
   {
    "numero": 1,
+   "cle": "v3",
    "points": 9,
    "titre": "Exercice 1",
    "consigne": "Lisez le document puis répondez aux questions.",
@@ -41,9 +45,9 @@ window.SUJET_B2 = {
      "n": 1,
      "enonce": "Pourquoi les cours d’école traditionnelles deviennent-elles difficiles à utiliser pendant les épisodes de chaleur ?",
      "options": {
-      "A": "Les terrains sont fermés pendant les fortes températures.",
-      "B": "Elles manquent d’ombre et leurs surfaces retiennent la chaleur.",
-      "C": "Les activités sportives sont interrompues durant l’été."
+      "A": "Elles ferment pendant l’été.",
+      "B": "Elles offrent trop peu de fraîcheur.",
+      "C": "Le sport y devient interdit."
      },
      "points": 1,
      "type": "qcm",
@@ -54,9 +58,9 @@ window.SUJET_B2 = {
      "n": 2,
      "enonce": "Quelle est l’une des transformations prévues à Rennes ?",
      "options": {
-      "A": "Les terrains sportifs gagnent de nouvelles surfaces goudronnées.",
-      "B": "De nouveaux bâtiments scolaires occupent les cours.",
-      "C": "Une partie du revêtement imperméable laisse place aux plantations."
+      "A": "Ajouter du goudron sur les terrains.",
+      "B": "Construire de nouveaux bâtiments.",
+      "C": "Donner plus de place à la nature."
      },
      "points": 1,
      "type": "qcm",
@@ -67,9 +71,9 @@ window.SUJET_B2 = {
      "n": 3,
      "enonce": "Pourquoi les équipes étudient-elles les caractéristiques du sol et les réseaux souterrains avant de planter des arbres ?",
      "options": {
-      "A": "Pour choisir des arbres adaptés au terrain.",
-      "B": "Pour connaître les habitudes alimentaires des élèves.",
-      "C": "Pour déterminer les horaires des activités sportives."
+      "A": "Pour choisir les bonnes espèces.",
+      "B": "Pour prévoir les horaires de sport.",
+      "C": "Pour connaître les goûts des élèves."
      },
      "points": 1,
      "type": "qcm",
@@ -78,70 +82,52 @@ window.SUJET_B2 = {
     },
     {
      "n": 4,
-     "enonce": "Donnez deux exemples de propositions faites par les élèves que les responsables cherchent à intégrer.",
-     "points": 1,
-     "type": "courte",
-     "reponse": "Exemples : créer des coins calmes ; aménager des espaces pour observer les insectes ; installer des parcours de circulation dans la cour."
-    },
-    {
-     "n": 5,
-     "enonce": "Vrai ou faux ? Les enseignants considèrent que la végétalisation suffit à supprimer les difficultés de comportement entre les élèves.",
-     "aides": [
-      "Justifiez votre réponse avec une phrase du texte."
-     ],
-     "points": 1,
-     "type": "vf",
-     "reponse": "Faux",
-     "explication": "« Toutefois, les équipes éducatives soulignent que la présence de végétation ne règle pas automatiquement les difficultés de comportement ou les inégalités entre les élèves. »"
-    },
-    {
-     "n": 6,
      "enonce": "Pourquoi les travaux peuvent-ils coûter plus cher qu’une simple réfection de la cour ?",
      "options": {
-      "A": "Parce que les arbres demandent un arrosage très coûteux.",
-      "B": "Parce que les cours doivent accueillir des salles supplémentaires.",
-      "C": "Parce qu’il faut parfois déplacer des équipements ou modifier l’évacuation."
+      "A": "Parce que l’arrosage coûte très cher.",
+      "B": "Parce qu’on ajoute des salles de classe.",
+      "C": "Parce que les travaux sont plus complexes."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "C",
      "explication": "Le texte mentionne les déplacements d’équipements et les modifications du système d’évacuation de l’eau."
     },
     {
-     "n": 7,
+     "n": 5,
      "enonce": "Quelle limite les responsables reconnaissent-ils concernant la transformation des cours ?",
      "options": {
-      "A": "Elle empêche les enfants de jouer dehors pendant l’année.",
-      "B": "Elle ne suffit pas face aux fortes chaleurs.",
-      "C": "Elle rend les cours inutilisables pendant les périodes froides."
+      "A": "Elle empêche les enfants de jouer dehors.",
+      "B": "Elle ne résout pas tout en cas de chaleur.",
+      "C": "Elle rend la cour inutilisable en hiver."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "B",
      "explication": "Les responsables expliquent que les bâtiments doivent aussi être protégés du soleil et que les cours ne compensent pas le manque d’espaces verts dans les quartiers."
     },
     {
-     "n": 8,
+     "n": 6,
      "enonce": "Comment la municipalité compte-t-elle évaluer les transformations ?",
      "options": {
-      "A": "En mesurant les températures et en recueillant des avis.",
-      "B": "En comptant les élèves qui utilisent les terrains de sport.",
-      "C": "En interrogeant les parents sur les horaires des activités."
+      "A": "En réunissant des mesures et des avis.",
+      "B": "En comptant les élèves qui font du sport.",
+      "C": "En interrogeant tous les parents d’élèves."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "A",
      "explication": "Le texte indique que la municipalité mesurera les températures, observera l’évolution de la végétation et recueillera les avis des élèves et des personnels."
     },
     {
-     "n": 9,
+     "n": 7,
      "enonce": "Quelle idée principale résume le mieux la démarche présentée ?",
      "options": {
-      "A": "Les écoles doivent suivre un plan d’aménagement commun.",
-      "B": "Les cours doivent accueillir des jardins sans espaces de jeu.",
-      "C": "Les projets doivent s’adapter au lieu et aux enfants."
+      "A": "Toutes les écoles doivent se ressembler.",
+      "B": "Les jardins doivent remplacer les jeux.",
+      "C": "Chaque cour doit être pensée sur mesure."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "C",
      "explication": "Le texte insiste sur la nécessité de concevoir des cours adaptées à leur environnement, à leurs usages et aux besoins des enfants."
@@ -151,6 +137,7 @@ window.SUJET_B2 = {
   },
   {
    "numero": 2,
+   "cle": "v3",
    "points": 9,
    "titre": "Exercice 2",
    "consigne": "Lisez le document puis répondez aux questions.",
@@ -175,9 +162,9 @@ window.SUJET_B2 = {
      "n": 1,
      "enonce": "Pourquoi les organisateurs de festivals cherchent-ils à modifier leurs pratiques ?",
      "options": {
-      "A": "Pour diminuer les effets des déplacements, de l’énergie et des déchets.",
-      "B": "Pour prolonger la programmation et multiplier les concerts proposés.",
-      "C": "Pour augmenter la fréquentation et élargir les horaires d’ouverture."
+      "A": "Pour moins nuire à l’environnement.",
+      "B": "Pour proposer davantage de concerts.",
+      "C": "Pour attirer un public plus nombreux."
      },
      "points": 1,
      "type": "qcm",
@@ -188,9 +175,9 @@ window.SUJET_B2 = {
      "n": 2,
      "enonce": "Quelle mesure a été mise en place pour faciliter les déplacements des visiteurs ?",
      "options": {
-      "A": "Les parkings proches du centre deviennent gratuits pour les festivaliers.",
-      "B": "Les billets donnent accès à des tarifs réduits sur certains transports.",
-      "C": "Les visiteurs bénéficient d’un remboursement de leurs frais de carburant."
+      "A": "Des parkings gratuits en centre-ville.",
+      "B": "Des trajets moins chers avec le billet.",
+      "C": "Un remboursement des frais de carburant."
      },
      "points": 1,
      "type": "qcm",
@@ -201,59 +188,35 @@ window.SUJET_B2 = {
      "n": 3,
      "enonce": "Pourquoi le festival ne peut-il pas supprimer immédiatement toutes ses sources d’énergie temporaires ?",
      "options": {
-      "A": "Les artistes demandent le maintien des groupes électrogènes sur scène.",
-      "B": "Des installations éloignées ont encore besoin d’une alimentation temporaire.",
-      "C": "Le réseau électrique n’existe pas sur le site du festival."
+      "A": "Parce que les artistes l’exigent.",
+      "B": "Parce que certains endroits sont isolés.",
+      "C": "Parce que le site n’a pas l’électricité."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "B",
      "explication": "Le texte explique que certaines installations restent indispensables dans des zones éloignées."
     },
     {
      "n": 4,
-     "enonce": "Vrai ou faux ? Le système de vaisselle réutilisable fonctionne sans organisation particulière.",
-     "aides": [
-      "Justifiez votre réponse avec une phrase du texte."
-     ],
-     "points": 1,
-     "type": "vf",
-     "reponse": "Faux",
-     "explication": "« Le système fonctionne plutôt bien, mais il suppose une organisation précise. »"
-    },
-    {
-     "n": 5,
      "enonce": "Pourquoi certains fournisseurs ont-ils exprimé des réserves face aux nouvelles exigences ?",
      "options": {
-      "A": "Ils ne souhaitent plus fournir de produits régionaux.",
-      "B": "Ils contestent les nouveaux horaires de livraison des produits.",
-      "C": "Ils redoutent une augmentation de leurs frais professionnels."
+      "A": "Ils refusent les produits locaux.",
+      "B": "Ils critiquent les heures de livraison.",
+      "C": "Ils craignent de dépenser plus."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "C",
      "explication": "Le texte indique que certains partenaires ont estimé que les nouvelles exigences augmentaient leurs coûts."
     },
     {
-     "n": 6,
-     "enonce": "Pourquoi le festival publie-t-il un bilan après chaque édition ?",
-     "options": {
-      "A": "Pour présenter les résultats et signaler les limites des données.",
-      "B": "Pour comparer les festivals et établir un classement régional.",
-      "C": "Pour montrer que le festival ne génère pas de déchets."
-     },
-     "points": 1,
-     "type": "qcm",
-     "reponse": "A",
-     "explication": "Le texte précise que le bilan présente les quantités de déchets, les modes de transport et les consommations d’énergie, tout en expliquant les limites des chiffres."
-    },
-    {
-     "n": 7,
+     "n": 5,
      "enonce": "Quelle difficulté les organisateurs rencontrent-ils lorsqu’ils comparent les résultats d’une année à l’autre ?",
      "options": {
-      "A": "Les fournisseurs transmettent des factures différentes selon les éditions.",
-      "B": "Les visiteurs remplissent moins de questionnaires selon les éditions.",
-      "C": "La météo et le public varient d’une année à l’autre."
+      "A": "Les factures des fournisseurs changent.",
+      "B": "Les visiteurs répondent moins aux enquêtes.",
+      "C": "Les conditions varient à chaque édition."
      },
      "points": 1,
      "type": "qcm",
@@ -261,27 +224,27 @@ window.SUJET_B2 = {
      "explication": "Le texte explique que la météo, la programmation et le nombre de spectateurs peuvent varier d’une année à l’autre."
     },
     {
-     "n": 8,
+     "n": 6,
      "enonce": "Quelle préoccupation les responsables du festival doivent-ils également prendre en compte ?",
      "options": {
-      "A": "Ils veulent augmenter le nombre d’artistes présents sur scène.",
-      "B": "Ils doivent garder l’équilibre économique et des billets abordables.",
-      "C": "Ils envisagent de mettre fin aux partenariats associatifs locaux."
+      "A": "Inviter davantage d’artistes.",
+      "B": "Ne pas trop augmenter les prix.",
+      "C": "Arrêter de travailler avec les associations."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "B",
      "explication": "Le texte souligne qu’une hausse trop importante des dépenses pourrait augmenter le prix des billets et éloigner une partie du public."
     },
     {
-     "n": 9,
+     "n": 7,
      "enonce": "Quel est l’objectif de l’enquête prévue auprès des visiteurs ?",
      "options": {
-      "A": "Identifier les difficultés des visiteurs pour ajuster les dispositifs proposés.",
-      "B": "Mesurer la popularité des artistes auprès des spectateurs présents.",
-      "C": "Choisir une nouvelle ville pour accueillir les prochaines éditions."
+      "A": "Comprendre ce qui gêne le public.",
+      "B": "Mesurer la popularité des artistes.",
+      "C": "Choisir une nouvelle ville d’accueil."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "A",
      "explication": "Le texte indique que l’enquête doit permettre de comprendre les obstacles rencontrés par les visiteurs afin de faire évoluer les mesures."
