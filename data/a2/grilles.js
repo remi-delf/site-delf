@@ -1,113 +1,74 @@
-// Grilles officielles d'évaluation, recopiées dans les prompts de correction
-// à la place de {{GRILLE}}.
-//
-// Source : documents officiels de France Éducation international, téléchargés
-// par Rémi : grille-pe-a2.pdf, descript-perf-pe-a2.pdf, grille-po-a2.pdf,
-// descript-perf-po-a2.pdf.
-// Le contenu des grilles et des descripteurs est recopié mot pour mot.
-// Seules les lignes d'introduction de chaque bloc et la présentation en liste
-// ont été ajoutées pour que l'IA puisse lire les tableaux.
-// Les cases administratives (noms, code candidat, commentaires) ne sont pas reprises.
-
+// Barèmes d'entraînement A2 (production écrite et production orale), non officiels.
+// Écrits par l'IA avec d'autres mots que la grille officielle : mêmes critères, mêmes points et mêmes cas particuliers.
+// Texte accepté par le propriétaire. Ne pas recopier ici de texte officiel.
+// Ils sont copiés dans les prompts de correction, à la place de {{GRILLE}}, et ne sont pas affichés à part sur les pages.
 window.GRILLES = {
 
-  // ------------------------------------------------------------------
-  ecrite: `GRILLE OFFICIELLE – DELF A2 – GRILLE D’ÉVALUATION DE LA PRODUCTION ÉCRITE (France Éducation international)
-La même grille s'applique à l'exercice 1 et à l'exercice 2. Chaque exercice est noté : / 12,5.
+  ecrite: `BARÈME D'ENTRAÎNEMENT DELF A2 : PRODUCTION ÉCRITE : 25 POINTS (non officiel)
+Inspiré de la grille d'évaluation officielle de la production écrite A2 (France Éducation international), écrit avec nos propres mots.
+L'épreuve a 2 exercices. Chaque exercice est noté à part, sur 12,5 points, avec les mêmes 5 critères.
+Pour chaque critère, seulement 4 notes possibles : 0 point = pas de réponse, ou réponse trop faible pour être évaluée ; 0,5 point = en dessous du niveau A2 ; 1,5 point = niveau A2 ; 2,5 points = niveau A2+ (un peu mieux que A2).
+1. Réalisation de la tâche, exercice 1 (raconter ou décrire)
+- 0,5 point : quelques phrases courtes, mais il manque trop d'informations pour que le récit demandé soit réussi.
+- 1,5 point : l'élève raconte ou décrit ce que la consigne demande, avec des phrases simples qui se suivent. Il dit en peu de mots ce qu'il a pensé ou ressenti.
+- 2,5 points : le récit est complet et facile à imaginer. Il contient des précisions, au moins un exemple, et l'élève explique ses émotions.
+1. Réalisation de la tâche, exercice 2 (répondre à un message)
+- 0,5 point : quelques phrases courtes, mais une partie de ce que la consigne demande est oubliée (par exemple remercier, refuser ou proposer).
+- 1,5 point : l'élève fait l'essentiel de ce que la consigne demande, avec des phrases simples.
+- 2,5 points : l'élève fait tout ce que la consigne demande et ajoute des informations utiles.
+2. Cohérence et cohésion
+- 0,5 point : les phrases sont posées les unes à côté des autres. On comprend l'idée générale, mais on perd parfois le fil.
+- 1,5 point : les phrases sont reliées par des petits mots (« et », « mais », « parce que ») ou rangées dans l'ordre du temps ou des idées. On perd rarement le fil.
+- 2,5 points : le texte forme un tout. Les mots de liaison courants (« d'abord », « ensuite », « donc », « alors ») guident le lecteur.
+3. Adéquation sociolinguistique
+- 0,5 point : l'élève dit bonjour ou merci, mais plusieurs mots ne vont pas avec la situation ou avec la personne qui lit.
+- 1,5 point : les salutations et la politesse simple sont là. Le choix entre « tu » et « vous » et le ton conviennent dans l'ensemble.
+- 2,5 points : le début, la fin et le ton du message sont bien choisis pour cette personne et cette situation.
+4. Lexique
+- 0,5 point : l'élève connaît des mots de base, mais il lui en manque pour tout dire. Peu de mots sont bien écrits ; beaucoup sont écrits comme on les entend.
+- 1,5 point : l'élève a assez de mots pour dire l'essentiel. Les mots de base sont bien écrits ; les mots plus rares sont souvent écrits comme on les entend.
+- 2,5 points : les mots sont variés et l'élève parle facilement de la vie de tous les jours. Il y a peu de fautes d'orthographe sur les mots.
+5. Morphosyntaxe
+- 0,5 point : la grammaire est simple et souvent fausse, même dans les phrases courtes.
+- 1,5 point : la grammaire de base est en général juste. Des erreurs simples restent, surtout quand l'élève essaie une phrase plus longue.
+- 2,5 points : presque toutes les phrases simples sont justes, et l'élève réussit aussi quelques phrases plus longues (avec « qui », « que », « quand » ou « parce que »).
+CAS PARTICULIERS (à appliquer exercice par exercice)
+- Hors sujet sur le thème : pas de 2,5 pour « réalisation de la tâche » ni pour « lexique ».
+- Hors sujet sur le type de texte (par exemple une histoire au lieu d'une réponse) : 0,5 au maximum pour « réalisation de la tâche » et pour « cohérence et cohésion ».
+- Hors sujet complet (thème et type de texte) : 0 pour « réalisation de la tâche », « cohérence et cohésion » et « adéquation sociolinguistique » ; 0,5 au maximum pour « lexique » et pour « morphosyntaxe ».
+- Copie blanche : 0 partout.
+- 29 mots ou moins (moins de la moitié des 60 mots demandés) : 0 partout.
+TOTAL : 2 exercices x 12,5 points = 25 POINTS`,
 
-Niveau de performance et points, pour chaque critère :
-- Non répondu ou production insuffisante : 0
-- En dessous du niveau ciblé : 0,5
-- Au niveau ciblé – A2 : 1,5
-- Au niveau ciblé – A2+ : 2,5
-
-Critères :
-- Compétence pragmatique : Réalisation de la tâche ; Cohérence et cohésion
-- Compétence sociolinguistique : Adéquation sociolinguistique
-- Compétence linguistique : Lexique ; Morphosyntaxe
-
-Anomalies :
-- Hors-sujet thématique : le candidat ne peut pas être identifié « A2+ » pour les critères « réalisation de la tâche » et « lexique ».
-- Hors-sujet discursif : le candidat ne peut être identifié ni « A2 » ni « A2+ » pour les critères « réalisation de la tâche » et « cohérence et cohésion ».
-- Hors-sujet complet (thématique et discursif) : attribuez la note de 0 aux critères « réalisation de la tâche », « cohérence et cohésion » et « adéquation sociolinguistique ». Le candidat ne peut être identifié ni « A2 » ni « A2+ » pour les critères « lexique » et « morphosyntaxe ».
-- Copie blanche : attribuez 0 à l’ensemble des critères de cet exercice.
-- Manque de matière évaluable : si le candidat produit moins de 50 % du nombre de mots attendus (soit 29 mots ou moins), attribuez 0 à l’ensemble des critères de cet exercice.
-
-DESCRIPTEURS DE PERFORMANCE DE LA PRODUCTION ÉCRITE – EXERCICES 1 ET 2 (France Éducation international)
-
-EXERCICE 1 – Réalisation de la tâche
-- En dessous du niveau ciblé : Peut écrire des phrases courtes et simples mais insuffisantes pour répondre efficacement à la tâche.
-- A2 : Peut écrire une suite de phrases simples pour décrire brièvement un événement ou raconter une expérience personnelle ou professionnelle en adéquation avec la tâche. Peut exprimer ses impressions en termes simples.
-- A2+ : Peut écrire un texte court en adéquation avec la tâche. Peut raconter un événement, des activités passées ou une expérience personnelle en apportant des détails et des exemples et en décrivant ses sentiments et ses réactions.
-
-EXERCICE 2 – Réalisation de la tâche
-- En dessous du niveau ciblé : Peut écrire des phrases courtes et simples mais omet certains des actes de parole requis par la tâche.
-- A2 : Peut écrire une suite de phrases simples pour répondre globalement à la tâche en utilisant les actes de parole requis.
-- A2+ : Peut écrire un texte court qui satisfait entièrement les exigences de la tâche. Peut apporter des détails supplémentaires pour enrichir sa production.
-
-Cohérence et cohésion
-- En dessous du niveau ciblé : Peut relier des groupes de mots pour former des phrases simples et les juxtaposer. La production est globalement cohérente mais certains mots ou passages peuvent provoquer une rupture de sens.
-- A2 : Peut produire des phrases simples et les relier avec des connecteurs élémentaires, ou en suivant une logique thématique ou chronologique. Les ruptures de sens sont rares.
-- A2+ : Peut relier des énoncés en utilisant les articulations les plus fréquentes afin d’obtenir un texte court globalement cohérent.
-
-Adéquation sociolinguistique
-- En dessous du niveau ciblé : Peut utiliser les formules de politesse les plus élémentaires mais certains mots ou expressions peuvent ne pas être en totale adéquation avec la situation et / ou le destinataire.
-- A2 : Peut utiliser les formules de politesse de base et choisir un registre globalement adapté à la situation et au destinataire.
-- A2+ : Peut s’exprimer en utilisant les formules de politesse les plus courantes et dans un registre adapté à la situation et / ou au destinataire.
-
-Lexique
-- En dessous du niveau ciblé : Peut utiliser un répertoire de mots et d’expressions élémentaires mais ces éléments ne lui permettent pas de répondre totalement à la tâche. L’orthographe est correcte sur un nombre limité de mots du répertoire élémentaire, les autres mots sont écrits phonétiquement.
-- A2 : Peut utiliser un répertoire de mots et d’expressions adéquats pour satisfaire globalement les besoins communicatifs de la tâche. L’orthographe est correcte sur les mots du répertoire élémentaire ; les mots qui n’en font pas partie sont écrits phonétiquement.
-- A2+ : Peut utiliser un vocabulaire varié pour s’exprimer sans difficulté sur des sujets familiers et courants. L’orthographe lexicale est le plus souvent correcte.
-
-Morphosyntaxe
-- En dessous du niveau ciblé : Peut utiliser des structures syntaxiques et des formes grammaticales simples mais avec un contrôle limité.
-- A2 : Peut utiliser des structures syntaxiques et des formes grammaticales simples mais peut encore commettre des erreurs élémentaires, notamment dans les tentatives d’emploi de structures plus complexes.
-- A2+ : Peut utiliser correctement la plupart des structures syntaxiques et des formes grammaticales simples ainsi que quelques structures complexes courantes.`,
-
-  // ------------------------------------------------------------------
-  orale: `GRILLE OFFICIELLE – DELF A2 – GRILLE D’ÉVALUATION DE LA PRODUCTION ORALE (France Éducation international)
-Note de l'épreuve : / 25.
-
-Niveau de performance et points, pour chaque critère :
-Compétences pragmatique et sociolinguistique
-- Réalisation de la tâche : entretien dirigé (1 minute 30 environ) – Non répondu ou production insuffisante : 0 ; En dessous du niveau ciblé : 1 ; A2 : 2,5 ; A2+ : 4
-- Réalisation de la tâche : monologue suivi (2 minutes environ) – Non répondu ou production insuffisante : 0 ; En dessous du niveau ciblé : 1 ; A2 : 2,5 ; A2+ : 4
-- Réalisation de la tâche : exercice en interaction (3 à 4 minutes) – Non répondu ou production insuffisante : 0 ; En dessous du niveau ciblé : 1 ; A2 : 2,5 ; A2+ : 4
-Compétence linguistique (pour les trois parties de l’épreuve)
-- Lexique – Non répondu ou production insuffisante : 0 ; En dessous du niveau ciblé : 1 ; A2 : 3 ; A2+ : 5
-- Morphosyntaxe – Non répondu ou production insuffisante : 0 ; En dessous du niveau ciblé : 1 ; A2 : 2,5 ; A2+ : 4
-- Maîtrise du système phonologique – Non répondu ou production insuffisante : 0 ; En dessous du niveau ciblé : 1 ; A2 : 2,5 ; A2+ : 4
-
-DESCRIPTEURS DE PERFORMANCE DE LA PRODUCTION ORALE (France Éducation international)
-
-Réalisation de la tâche 1 : entretien dirigé
-- En dessous du niveau ciblé : Peut se présenter et donner quelques informations simples sur son identité et son environnement immédiat. A besoin d’être relancé par l’examinateur pour préciser ses réponses en donnant quelques détails simples et brefs.
-- A2 : Peut se présenter et parler de son environnement proche sous forme de courts énoncés simples et juxtaposés. Peut répondre en termes simples aux questions de l’examinateur et compléter ses réponses en donnant des détails et des exemples.
-- A2+ : Peut se présenter et décrire les aspects de son environnement quotidien ainsi que raconter des projets ou des activités passées en donnant quelques justifications ou explications brèves. Peut répondre aux questions de l’examinateur et échanger sans difficulté apparente sur des sujets familiers.
-
-Réalisation de la tâche 2 : monologue suivi
-- En dessous du niveau ciblé : Peut parler de son environnement proche et de sujets liés à ses activités quotidiennes en utilisant des phrases simples juxtaposées. Des ruptures de sens se produisent encore souvent. A besoin d’être relancé par l’examinateur pour étoffer sa production.
-- A2 : Peut s’exprimer sur le sujet de la tâche en utilisant des phrases simples juxtaposées et expliquer brièvement pourquoi il / elle aime ou n’aime pas quelque chose. La production est globalement cohérente lorsque les sujets abordés se rapportent à la sphère personnelle ou aux activités quotidiennes. Peut avoir besoin d’être relancé ponctuellement par l’examinateur pour étoffer sa production.
-- A2+ : Peut faire une présentation brève sur le sujet de la tâche, expliquer pourquoi il / elle aime ou n’aime pas quelque chose et indiquer ses préférences simplement. La production est cohérente, même si les idées ne sont pas toujours reliées par des articulateurs.
-
-Réalisation de la tâche 3 : exercice en interaction
-- En dessous du niveau ciblé : Peut globalement effectuer la tâche mais a souvent besoin d’être guidé par l’examinateur. Peut établir la plupart du temps un contact social de base en utilisant les formes de politesse élémentaires.
-- A2 : Peut mener à bien la tâche, en utilisant les actes de parole adéquats et en participant activement à l’interaction. Peut établir et gérer un échange social court en utilisant les formes de politesse les plus fréquentes.
-- A2+ : Peut mener à bien la tâche en utilisant les actes de parole adéquats et interagir dans des situations prévisibles de la vie quotidienne sans effort apparent, voire en prenant des initiatives. Peut s’exprimer dans un registre globalement approprié, en respectant les règles de politesse de la situation de communication.
-
-Lexique
-- En dessous du niveau ciblé : Peut utiliser un répertoire de mots et d’expressions élémentaires mais ces éléments ne lui permettent pas de répondre totalement aux tâches.
-- A2 : Peut utiliser un répertoire de mots et d’expressions adéquats pour satisfaire globalement les besoins communicatifs des tâches.
-- A2+ : Peut utiliser un vocabulaire varié pour s’exprimer sans difficulté sur des sujets familiers et courants.
-
-Morphosyntaxe
-- En dessous du niveau ciblé : Peut utiliser des structures syntaxiques et des formes grammaticales simples mais avec un contrôle limité.
-- A2 : Peut utiliser des structures syntaxiques et des formes grammaticales simples mais peut encore commettre des erreurs élémentaires, notamment dans les tentatives d’emploi de structures plus complexes.
-- A2+ : Peut utiliser correctement la plupart des structures syntaxiques et des formes grammaticales simples ainsi que quelques structures complexes courantes.
-
-Maîtrise du système phonologique
-- En dessous du niveau ciblé : Prononce correctement un répertoire limité d’expressions et de mots élémentaires. L’examinateur peut encore avoir besoin de faire répéter certains mots.
-- A2 : Prononce correctement un répertoire d’expressions simples et de mots familiers et se fait comprendre dans la plupart des situations. L’examinateur peut avoir besoin de faire répéter certains mots mais l’intervention reste compréhensible tout du long.
-- A2+ : A une prononciation généralement correcte, mais des difficultés ponctuelles peuvent encore survenir, notamment sur des mots plus complexes.`
+  orale: `BARÈME D'ENTRAÎNEMENT DELF A2 : PRODUCTION ORALE : 25 POINTS (non officiel)
+Inspiré de la grille d'évaluation officielle de la production orale A2 (France Éducation international), écrit avec nos propres mots.
+6 critères : un pour chacune des 3 parties, puis 3 critères de langue pour toute l'épreuve. Pour chaque critère, seulement 4 notes possibles : 0 = pas de réponse, ou réponse trop faible pour être évaluée ; puis en dessous du niveau A2 ; niveau A2 ; niveau A2+ (un peu mieux que A2).
+RÉALISATION DE LA TÂCHE (3 parties, notes possibles : 0 ; 1 ; 2,5 ; 4)
+1. Entretien dirigé (1 minute 30 environ)
+- 1 point : le candidat dit son nom et deux ou trois choses sur lui. Il faut lui poser d'autres questions pour avoir un détail.
+- 2,5 points : il parle de lui, de sa famille ou de ses journées avec des phrases courtes. Il répond aux questions et ajoute de lui-même un détail ou un exemple.
+- 4 points : il parle facilement de sa vie, de ce qu'il a fait ou de ce qu'il veut faire, et il dit pourquoi en quelques mots. L'échange avance sans effort.
+2. Monologue suivi (2 minutes environ)
+- 1 point : il parle du sujet avec des phrases très courtes, sans lien entre elles. On perd souvent le fil et l'examinateur doit l'aider plusieurs fois.
+- 2,5 points : il traite le sujet avec des phrases simples et dit ce qu'il aime ou non, avec une petite raison. On comprend l'ensemble. L'examinateur l'aide une ou deux fois.
+- 4 points : il fait un petit exposé clair sur le sujet, seul. Il donne ses goûts, ses préférences et ses raisons. Les mots de liaison peuvent encore manquer.
+3. Exercice en interaction (3 à 4 minutes)
+- 1 point : il arrive à peu près au but, mais l'examinateur le guide souvent. Il sait dire bonjour, merci et au revoir.
+- 2,5 points : il arrive au but. Il demande, accepte, refuse ou propose quand il le faut, il prend sa part de la conversation et il reste poli.
+- 4 points : il arrive au but facilement et propose lui-même des idées. Le ton et la politesse vont bien avec la situation.
+LANGUE (pour les 3 parties ensemble)
+4. Lexique (notes possibles : 0 ; 1 ; 3 ; 5)
+- 1 point : il connaît des mots de base, mais il lui en manque souvent pour finir ce qu'il veut dire.
+- 3 points : il a assez de mots pour dire l'essentiel dans les 3 parties.
+- 5 points : ses mots sont variés et il parle facilement de la vie de tous les jours.
+5. Morphosyntaxe (notes possibles : 0 ; 1 ; 2,5 ; 4)
+- 1 point : la grammaire est simple et souvent fausse, même dans les phrases courtes.
+- 2,5 points : la grammaire de base est en général juste. Des erreurs simples restent, surtout dans les phrases plus longues.
+- 4 points : presque toutes les phrases simples sont justes, et il réussit aussi quelques phrases plus longues.
+6. Maîtrise du système phonologique : prononciation (notes possibles : 0 ; 1 ; 2,5 ; 4)
+- 1 point : seuls les mots les plus simples sont faciles à comprendre. L'examinateur doit parfois faire répéter.
+- 2,5 points : on comprend presque tout, même s'il faut parfois faire répéter un mot.
+- 4 points : on comprend tout sans effort. Il reste de petites erreurs, surtout sur les mots difficiles.
+TOTAL : 3 x 4 + 5 + 4 + 4 = 25 POINTS
+Un candidat au niveau A2 pour tous les critères obtient 15,5 sur 25.`
 };

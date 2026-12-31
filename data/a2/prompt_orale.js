@@ -1,8 +1,8 @@
 // Texte du prompt copié par l'élève pour la production orale.
 // Rémi peut le modifier ici librement.
 // {{MONOLOGUE}} et {{INTERACTION}} sont remplacés par les sujets choisis.
-// {{GRILLE}} = la grille de data/a2/grilles.js (en attente : tant qu'elle est vide,
-//              une phrase demande à l'IA d'utiliser la grille officielle actuelle)
+// {{GRILLE}} = le barème d'entraînement de data/a2/grilles.js (s'il est introuvable,
+//              une phrase demande à l'IA une note d'entraînement sur 25)
 
 window.PROMPT_ORALE = `Tu es examinateur du DELF A2 (épreuve de production orale, format actuel de France Éducation international). Je suis le candidat ou la candidate. Fais passer l'épreuve comme un vrai examinateur, en français.
 
@@ -29,7 +29,7 @@ Joue cette situation avec moi. Tu joues le rôle indiqué et tu réagis naturell
 Situation : « {{INTERACTION}} »
 
 À la fin de la troisième partie (ou si j'écris « fin »), arrête l'examen et donne-moi un bilan écrit, en français simple :
-1. Une note sur 25, selon la grille officielle ci-dessous. Donne les points de chaque critère, avec une phrase qui explique chaque note.
+1. Une note sur 25, selon le barème d'entraînement ci-dessous (non officiel). Donne les points de chaque critère, avec une phrase qui explique chaque note.
 2. Mes 3 points forts.
 3. Mes principales erreurs, avec à chaque fois la phrase correcte.
 4. 3 conseils précis pour progresser.

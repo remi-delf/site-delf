@@ -133,7 +133,7 @@
         "{{SUJET2}}": sujet.exercices[1].consigne, "{{MOTS2}}": String(compter(t[1])), "{{TEXTE2}}": t[1],
         "{{LANGUE}}": phraseLangue,
         "{{GRILLE}}": window.GRILLES.ecrite ||
-          "Grille officielle : utilise la grille officielle actuelle d'évaluation de la production écrite du DELF A2 (France Éducation international)."
+          "Barème introuvable : donne une note d'entraînement sur 25, non officielle."
       };
       var resultat = window.PROMPT_ECRITE;
       Object.keys(valeurs).forEach(function (cle) { resultat = resultat.split(cle).join(valeurs[cle]); });

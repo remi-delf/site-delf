@@ -84,7 +84,7 @@
         .replace("{{MONOLOGUE}}", sujet.monologue[m])
         .replace("{{INTERACTION}}", sujet.interaction[i])
         .split("{{GRILLE}}").join(window.GRILLES.orale ||
-          "Grille officielle : utilise la grille officielle actuelle d'évaluation de la production orale du DELF A2 (France Éducation international).");
+          "Barème introuvable : donne une note d'entraînement sur 25, non officielle.");
     }
     function majPrompt() { zone.value = prompt(); }
     document.querySelectorAll('input[name="monologue"], input[name="interaction"]').forEach(function (r) {
