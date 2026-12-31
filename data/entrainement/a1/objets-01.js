@@ -1,7 +1,8 @@
 // Compréhension orale A1, objets cités 1 (comme l'exercice 5 de l'examen).
 // Généré par script : texte de l'audio (PDF), objets, réponses et explications (TXT), recopiés tels quels.
 // Consigne : texte du propriétaire. Traduction de la consigne : par l'IA, à faire relire.
-// Audio du propriétaire (a1_entr_oral_objets01.mp3).
+// Audio du propriétaire (a1_entr_oral_objets01.mp3), remplacé le 31/12/2026.
+// « ?v=2 » : oblige les téléphones à charger le nouvel audio. À augmenter (v=3…) si le fichier est encore remplacé.
 window.SERIE = {
  "rubrique": {
   "fr": "Compréhension orale",
@@ -18,7 +19,7 @@ window.SERIE = {
  },
  "audio": {
   "titre": "Audio",
-  "fichier": "a1_entr_oral_objets01.mp3",
+  "fichier": "a1_entr_oral_objets01.mp3?v=2",
   "script": [
    "Bonjour, c'est Kenza. Mercredi, le cours de yoga commence à dix-huit heures. Apportez un tapis et une petite serviette. Il y a de l'eau dans la salle. Apportez un vêtement confortable. N'apportez pas de chaussures, on reste pieds nus. Le cours dure une heure. À mercredi !"
   ]
