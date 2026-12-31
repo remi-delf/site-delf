@@ -2,11 +2,14 @@
 // Généré par script à partir du fichier de Rémi (textes, questions et corrigé recopiés tels quels).
 // Ne pas retaper à la main : modifier le fichier source puis relancer le script.
 // Le 30/12/2026, les 7 questions de l'exercice 3 ont été remplacées par 6 phrases « Qui pense cela ? » (type « qui »), validées par le propriétaire.
-// Les textes et les exercices 1 et 2 n'ont pas changé. Les explications de l'exercice 3 sont des citations du texte.
+// Le 31/12/2026, les exercices 1 et 2 ont été réduits à 7 questions chacun, à choix courts (textes du propriétaire, avec des corrections validées par lui).
+// Anciennes questions retirées : 4 et 5 (exercice 1), 4 et 8 (exercice 2). Les textes n'ont pas changé.
+// cle : repère des réponses enregistrées d'un exercice (« 1-v3-1 »…). À changer si ses questions sont renumérotées.
+// Les explications de l'exercice 3 sont des citations du texte.
 // version : à augmenter si les questions changent encore (js/b2/ecrits.js protège alors l'ancien score).
 window.SUJET_B2 = {
  "numero": 5,
- "version": 2,
+ "version": 3,
  "entete": [
   "B2_CE_examen_sujet05.txt",
   "DELF B2 – COMPRÉHENSION DES ÉCRITS",
@@ -17,6 +20,7 @@ window.SUJET_B2 = {
  "exercices": [
   {
    "numero": 1,
+   "cle": "v3",
    "points": 9,
    "titre": "Exercice 1",
    "consigne": "Lisez le document puis répondez aux questions.",
@@ -42,9 +46,9 @@ window.SUJET_B2 = {
      "n": 1,
      "enonce": "Pourquoi certains musées organisent-ils des activités en dehors de leurs bâtiments ?",
      "options": {
-      "A": "Pour former les équipes aux techniques de conservation.",
-      "B": "Pour rencontrer des publics éloignés des musées.",
-      "C": "Pour réduire les horaires des expositions permanentes."
+      "A": "Pour former leurs équipes.",
+      "B": "Pour attirer de nouveaux publics.",
+      "C": "Pour réduire leurs horaires."
      },
      "points": 1,
      "type": "qcm",
@@ -55,8 +59,8 @@ window.SUJET_B2 = {
      "n": 2,
      "enonce": "Où l’exposition itinérante de Bordeaux peut-elle être installée ?",
      "options": {
-      "A": "Dans des médiathèques et des maisons de quartier.",
-      "B": "Dans des ateliers réservés aux équipes scientifiques.",
+      "A": "Dans des lieux proches des habitants.",
+      "B": "Dans des laboratoires réservés aux experts.",
       "C": "Dans des hôtels et des centres de vacances."
      },
      "points": 1,
@@ -68,9 +72,9 @@ window.SUJET_B2 = {
      "n": 3,
      "enonce": "Pourquoi le musée utilise-t-il souvent des reproductions plutôt que des documents originaux ?",
      "options": {
-      "A": "Les reproductions coûtent moins cher à produire.",
-      "B": "Les originaux sont difficiles à lire pour les visiteurs.",
-      "C": "Certains originaux sont trop fragiles pour voyager."
+      "A": "Parce que les copies coûtent moins cher.",
+      "B": "Parce que les originaux sont peu lisibles.",
+      "C": "Parce que certains documents s’abîment vite."
      },
      "points": 1,
      "type": "qcm",
@@ -79,73 +83,52 @@ window.SUJET_B2 = {
     },
     {
      "n": 4,
-     "enonce": "Quel est l’intérêt des témoignages recueillis auprès des habitants ?",
-     "aides": [
-      "Répondez en une ou deux phrases."
-     ],
-     "points": 1,
-     "type": "courte",
-     "reponse": "Les témoignages permettent de compléter les archives officielles par des expériences personnelles et de mieux comprendre la perception des habitants."
-    },
-    {
-     "n": 5,
-     "enonce": "Vrai ou faux ? Les historiens considèrent que les souvenirs des habitants peuvent toujours être traités comme des faits officiellement établis.",
-     "aides": [
-      "Justifiez votre réponse avec une phrase du texte."
-     ],
-     "points": 1,
-     "type": "vf",
-     "reponse": "Faux",
-     "explication": "« Les historiens doivent donc distinguer les témoignages personnels des faits établis et expliquer les limites de chaque source. »"
-    },
-    {
-     "n": 6,
      "enonce": "Que constate le musée concernant les personnes qui découvrent les expositions itinérantes ?",
      "options": {
-      "A": "Les visiteurs demandent des documents administratifs.",
-      "B": "Les habitants organisent des expositions dans leurs logements.",
-      "C": "Certaines poursuivent par des activités au musée."
+      "A": "Elles demandent des documents officiels.",
+      "B": "Elles organisent des expositions chez elles.",
+      "C": "Certaines viennent ensuite au musée."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "C",
      "explication": "Le texte indique que « certaines viennent d’abord par curiosité, puis décident de participer à une visite guidée ou à un atelier organisé dans le bâtiment principal »."
     },
     {
-     "n": 7,
+     "n": 5,
      "enonce": "Pourquoi le musée ne souhaite-t-il pas confier entièrement le contenu des expositions à des entreprises privées ?",
      "options": {
-      "A": "Pour réduire les frais de transport des collections.",
-      "B": "Pour conserver la maîtrise scientifique des expositions.",
-      "C": "Pour limiter les partenariats avec les communes voisines."
+      "A": "Pour payer moins cher le transport.",
+      "B": "Pour rester libre de ses choix.",
+      "C": "Pour éviter de travailler avec les communes."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "B",
      "explication": "Le musée souhaite « préserver l’indépendance scientifique de l’établissement »."
     },
     {
-     "n": 8,
+     "n": 6,
      "enonce": "Quels critères le musée souhaite-t-il prendre en compte pour évaluer son programme ?",
      "options": {
-      "A": "La variété des visiteurs et la qualité des rencontres.",
-      "B": "Le coût des reproductions et les dépenses des communes.",
-      "C": "Les recettes des boutiques et les dépenses de transport."
+      "A": "La variété des visiteurs et les rencontres.",
+      "B": "Le prix des copies et du transport.",
+      "C": "Les ventes réalisées par la boutique."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "A",
      "explication": "Le musée prévoit d’évaluer « la diversité des publics rencontrés et la qualité des échanges »."
     },
     {
-     "n": 9,
+     "n": 7,
      "enonce": "Quelle idée principale résume le mieux le projet présenté ?",
      "options": {
-      "A": "Les collections historiques doivent quitter les musées.",
-      "B": "Le patrimoine devient plus accessible aux habitants.",
-      "C": "Les spécialistes doivent organiser les visites dans les musées."
+      "A": "Les musées doivent fermer leurs salles.",
+      "B": "L’histoire locale se rapproche des gens.",
+      "C": "Seuls les experts doivent guider les visites."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "B",
      "explication": "Le projet cherche à « rendre son travail plus visible » en allant à la rencontre des habitants."
@@ -155,6 +138,7 @@ window.SUJET_B2 = {
   },
   {
    "numero": 2,
+   "cle": "v3",
    "points": 9,
    "titre": "Exercice 2",
    "consigne": "Lisez le document puis répondez aux questions.",
@@ -180,9 +164,9 @@ window.SUJET_B2 = {
      "n": 1,
      "enonce": "Quels objectifs peuvent poursuivre les projets d’agriculture urbaine ?",
      "options": {
-      "A": "Réserver les terrains urbains aux activités commerciales.",
-      "B": "Développer les loisirs sportifs dans les quartiers.",
-      "C": "Produire des aliments et favoriser les échanges sociaux."
+      "A": "Réserver des terrains aux commerces.",
+      "B": "Développer le sport dans les quartiers.",
+      "C": "Cultiver et créer des liens entre voisins."
      },
      "points": 1,
      "type": "qcm",
@@ -193,9 +177,9 @@ window.SUJET_B2 = {
      "n": 2,
      "enonce": "Quel avantage l’entreprise lyonnaise met-elle en avant ?",
      "options": {
-      "A": "La baisse des dépenses liées aux installations agricoles.",
-      "B": "La proximité des cultures avec les lieux de vente.",
-      "C": "La production de céréales destinées aux marchés étrangers."
+      "A": "Des installations agricoles moins chères.",
+      "B": "Des clients tout près des cultures.",
+      "C": "Des céréales vendues à l’étranger."
      },
      "points": 1,
      "type": "qcm",
@@ -206,46 +190,35 @@ window.SUJET_B2 = {
      "n": 3,
      "enonce": "Pourquoi faut-il vérifier la solidité des bâtiments avant d’installer une serre sur un toit ?",
      "options": {
-      "A": "Pour faciliter la vente des légumes aux restaurants.",
-      "B": "Pour s’assurer que la structure supporte les installations.",
-      "C": "Pour mesurer la fréquentation des clients sur le toit."
+      "A": "Pour vendre plus facilement aux restaurants.",
+      "B": "Pour savoir si le toit peut tenir.",
+      "C": "Pour compter les clients qui montent."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "B",
      "explication": "Le texte précise qu’il faut « vérifier la solidité des structures, l’accès à l’eau et l’exposition à la lumière »."
     },
     {
      "n": 4,
-     "enonce": "Vrai ou faux ? Une production alimentaire réalisée en ville est nécessairement meilleure pour l’environnement qu’une production située à distance.",
-     "aides": [
-      "Justifiez votre réponse avec une phrase du texte."
-     ],
-     "points": 1,
-     "type": "vf",
-     "reponse": "Faux",
-     "explication": "« Les spécialistes rappellent donc qu’une production locale n’est pas automatiquement plus respectueuse de l’environnement qu’une production réalisée à distance. »"
+     "enonce": "Quel problème peut affecter les jardins collectifs associatifs ?",
+     "options": {
+      "A": "Tout dépend de quelques habitants.",
+      "B": "Les restaurants refusent les récoltes.",
+      "C": "Les écoles manquent souvent de lumière."
+     },
+     "points": 1.5,
+     "type": "qcm",
+     "reponse": "A",
+     "explication": "Le texte explique que « ces projets associatifs reposent souvent sur l’engagement de quelques personnes très motivées »."
     },
     {
      "n": 5,
-     "enonce": "Quel problème peut affecter les jardins collectifs associatifs ?",
-     "options": {
-      "A": "Le manque de bénévoles pour entretenir les parcelles.",
-      "B": "L’absence de restaurants intéressés par les récoltes locales.",
-      "C": "Le manque de lumière dans les établissements scolaires."
-     },
-     "points": 1,
-     "type": "qcm",
-     "reponse": "A",
-     "explication": "Le texte explique que « l’entretien des parcelles peut devenir difficile »."
-    },
-    {
-     "n": 6,
      "enonce": "Que peuvent faire les responsables lorsqu’un terrain présente des risques de contamination ?",
      "options": {
-      "A": "Ajouter des engrais pour améliorer les récoltes.",
-      "B": "Poursuivre les cultures en attendant les analyses.",
-      "C": "Utiliser des bacs ou choisir un autre lieu."
+      "A": "Ajouter de l’engrais dans le sol.",
+      "B": "Cultiver en attendant les résultats.",
+      "C": "Changer de terre ou d’endroit."
      },
      "points": 1,
      "type": "qcm",
@@ -253,40 +226,27 @@ window.SUJET_B2 = {
      "explication": "Le texte indique qu’ils peuvent « installer des bacs de culture remplis de terre contrôlée ou choisir un autre emplacement »."
     },
     {
-     "n": 7,
+     "n": 6,
      "enonce": "Comment les spécialistes considèrent-ils le rôle de l’agriculture urbaine ?",
      "options": {
-      "A": "Comme un appoint aux productions agricoles existantes.",
-      "B": "Comme une activité de loisirs destinée aux citadins.",
-      "C": "Comme une solution pour fermer les exploitations rurales."
+      "A": "Comme une aide parmi d’autres.",
+      "B": "Comme un simple loisir pour citadins.",
+      "C": "Comme le futur remplacement des fermes."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "A",
      "explication": "Les spécialistes estiment que « l’agriculture urbaine doit être envisagée comme un complément »."
     },
     {
-     "n": 8,
-     "enonce": "Pourquoi certaines installations urbaines sont-elles difficiles à rentabiliser ?",
-     "options": {
-      "A": "Les clients préfèrent acheter des produits importés.",
-      "B": "Les bâtiments professionnels manquent de lumière naturelle.",
-      "C": "Les terrains demandent parfois des travaux coûteux."
-     },
-     "points": 1,
-     "type": "qcm",
-     "reponse": "C",
-     "explication": "Le texte explique que « les coûts de préparation sont si élevés que le projet devient difficile à rentabiliser »."
-    },
-    {
-     "n": 9,
+     "n": 7,
      "enonce": "Selon le dernier paragraphe, comment les collectivités devraient-elles choisir leurs projets ?",
      "options": {
-      "A": "En privilégiant les serres commerciales de grande taille.",
-      "B": "En tenant compte des besoins propres aux quartiers.",
-      "C": "En développant des jardins destinés aux établissements scolaires."
+      "A": "En préférant les grandes serres.",
+      "B": "En s’adaptant à chaque quartier.",
+      "C": "En visant d’abord les écoles."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "B",
      "explication": "Les collectivités doivent « choisir les projets en fonction des besoins locaux »."

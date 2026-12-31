@@ -2,11 +2,14 @@
 // Généré par script à partir du fichier de Rémi (textes, questions et corrigé recopiés tels quels).
 // Ne pas retaper à la main : modifier le fichier source puis relancer le script.
 // Le 30/12/2026, les 7 questions de l'exercice 3 ont été remplacées par 6 phrases « Qui pense cela ? » (type « qui »), validées par le propriétaire.
-// Les textes et les exercices 1 et 2 n'ont pas changé. Les explications de l'exercice 3 sont des citations du texte.
+// Le 31/12/2026, les exercices 1 et 2 ont été réduits à 7 questions chacun, à choix courts (textes du propriétaire, avec des corrections validées par lui).
+// Anciennes questions retirées : 4 et 5 (exercice 1), 4 et 6 (exercice 2). Les textes n'ont pas changé.
+// cle : repère des réponses enregistrées d'un exercice (« 1-v3-1 »…). À changer si ses questions sont renumérotées.
+// Les explications de l'exercice 3 sont des citations du texte.
 // version : à augmenter si les questions changent encore (js/b2/ecrits.js protège alors l'ancien score).
 window.SUJET_B2 = {
  "numero": 4,
- "version": 2,
+ "version": 3,
  "entete": [
   "B2_CE_examen_sujet04.txt",
   "DELF B2 – COMPRÉHENSION DES ÉCRITS",
@@ -17,6 +20,7 @@ window.SUJET_B2 = {
  "exercices": [
   {
    "numero": 1,
+   "cle": "v3",
    "points": 9,
    "titre": "Exercice 1",
    "consigne": "Lisez le document puis répondez aux questions.",
@@ -41,9 +45,9 @@ window.SUJET_B2 = {
      "n": 1,
      "enonce": "Pourquoi les professionnels souhaitent-ils développer le tourisme hors saison ?",
      "options": {
-      "A": "Pour mieux répartir les revenus touristiques sur l’année.",
-      "B": "Pour développer les loisirs sportifs durant les vacances d’hiver.",
-      "C": "Pour limiter l’accès des visiteurs aux villages de montagne."
+      "A": "Pour étaler l’activité sur l’année.",
+      "B": "Pour développer les sports d’hiver.",
+      "C": "Pour limiter l’accès aux villages."
      },
      "points": 1,
      "type": "qcm",
@@ -54,9 +58,9 @@ window.SUJET_B2 = {
      "n": 2,
      "enonce": "Comment certaines stations alpines cherchent-elles à attirer de nouveaux visiteurs ?",
      "options": {
-      "A": "En organisant des compétitions sportives sur les pistes.",
-      "B": "En construisant de nouveaux hôtels près des remontées mécaniques.",
-      "C": "En valorisant les activités culturelles et le patrimoine local."
+      "A": "En organisant des compétitions de ski.",
+      "B": "En construisant de nouveaux hôtels.",
+      "C": "En proposant d’autres loisirs que le ski."
      },
      "points": 1,
      "type": "qcm",
@@ -67,9 +71,9 @@ window.SUJET_B2 = {
      "n": 3,
      "enonce": "Pourquoi certaines familles ne peuvent-elles pas facilement voyager hors saison ?",
      "options": {
-      "A": "Les transports régionaux fonctionnent avec des horaires réduits.",
-      "B": "Leurs dates dépendent des congés scolaires et professionnels.",
-      "C": "Les stations ferment leurs hébergements au printemps."
+      "A": "Parce que les transports sont réduits.",
+      "B": "Parce que leurs dates sont imposées.",
+      "C": "Parce que les hébergements sont fermés."
      },
      "points": 1,
      "type": "qcm",
@@ -78,70 +82,52 @@ window.SUJET_B2 = {
     },
     {
      "n": 4,
-     "enonce": "Citez deux problèmes que peut provoquer l'augmentation de la fréquentation touristique sur une période plus longue.",
-     "points": 1,
-     "type": "courte",
-     "reponse": "Exemples : une consommation d’eau plus importante, davantage de circulation, des difficultés d’entretien des sentiers ou une augmentation des déchets."
-    },
-    {
-     "n": 5,
-     "enonce": "Vrai ou faux ? Les offices de tourisme doivent communiquer précisément sur les services disponibles en dehors des périodes habituelles.",
-     "aides": [
-      "Justifiez votre réponse avec une phrase du texte."
-     ],
-     "points": 1,
-     "type": "vf",
-     "reponse": "Vrai",
-     "explication": "« Pour éviter les déceptions, les offices de tourisme doivent communiquer précisément sur les ouvertures et les possibilités de transport. »"
-    },
-    {
-     "n": 6,
      "enonce": "Quelles inquiétudes certains habitants expriment-ils ?",
      "options": {
-      "A": "La disparition progressive des commerces fréquentés par les visiteurs étrangers.",
-      "B": "La hausse des loyers et la transformation du cadre local.",
-      "C": "La baisse progressive des salaires dans les entreprises touristiques."
+      "A": "La fermeture des boutiques pour touristes.",
+      "B": "Des logements plus chers à louer.",
+      "C": "Une baisse des salaires dans le tourisme."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "B",
      "explication": "Le texte évoque « une augmentation des loyers, une circulation plus importante et la disparition progressive de certains commerces destinés aux résidents »."
     },
     {
-     "n": 7,
+     "n": 5,
      "enonce": "Selon les spécialistes, de quoi dépend notamment la réussite du tourisme hors saison ?",
      "options": {
-      "A": "De transports adaptés et de la protection de l’environnement.",
-      "B": "D’une forte hausse du nombre de visiteurs venus de l’étranger.",
-      "C": "De tarifs peu élevés pour les activités sportives proposées."
+      "A": "De bons transports et d’une nature protégée.",
+      "B": "D’un grand nombre de touristes étrangers.",
+      "C": "De tarifs bas pour les activités sportives."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "A",
      "explication": "Le dernier paragraphe mentionne « la qualité des transports » et « la capacité des collectivités à protéger leur environnement »."
     },
     {
-     "n": 8,
+     "n": 6,
      "enonce": "Quel avantage le tourisme hors saison peut-il apporter aux travailleurs locaux ?",
      "options": {
-      "A": "Une hausse de salaire pendant les mois de faible activité.",
-      "B": "Des congés supplémentaires durant les périodes de fréquentation touristique.",
-      "C": "Des contrats de travail plus réguliers sur l’année."
+      "A": "Un salaire plus élevé en basse saison.",
+      "B": "Des congés plus nombreux en été.",
+      "C": "Un travail plus stable dans l’année."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "C",
      "explication": "Le texte explique que « les travailleurs saisonniers ont parfois la possibilité d’obtenir des contrats plus réguliers »."
     },
     {
-     "n": 9,
+     "n": 7,
      "enonce": "Quelle idée principale défend le dernier paragraphe ?",
      "options": {
-      "A": "Un modèle touristique durable, pensé selon les besoins locaux.",
-      "B": "Une fréquentation accrue grâce à des campagnes publicitaires.",
-      "C": "Une offre semblable dans les destinations de montagne."
+      "A": "Développer le tourisme de façon durable.",
+      "B": "Attirer plus de monde grâce à la publicité.",
+      "C": "Proposer la même offre dans chaque station."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "A",
      "explication": "Le texte défend un « modèle plus équilibré » et insiste sur un développement réfléchi « sur le long terme »."
@@ -151,6 +137,7 @@ window.SUJET_B2 = {
   },
   {
    "numero": 2,
+   "cle": "v3",
    "points": 9,
    "titre": "Exercice 2",
    "consigne": "Lisez le document puis répondez aux questions.",
@@ -175,9 +162,9 @@ window.SUJET_B2 = {
      "n": 1,
      "enonce": "Pourquoi le départ d’un salarié expérimenté peut-il poser des difficultés à une entreprise ?",
      "options": {
-      "A": "Il oblige l’entreprise à fermer certains ateliers.",
-      "B": "Il réduit les besoins de formation des nouveaux salariés.",
-      "C": "Il peut faire perdre des savoir-faire difficiles à écrire."
+      "A": "Des ateliers doivent alors fermer.",
+      "B": "Les nouveaux n’ont plus besoin de formation.",
+      "C": "Une partie de son expérience peut se perdre."
      },
      "points": 1,
      "type": "qcm",
@@ -188,9 +175,9 @@ window.SUJET_B2 = {
      "n": 2,
      "enonce": "Comment l’entreprise près de Dijon organise-t-elle la transmission des connaissances ?",
      "options": {
-      "A": "En associant anciens salariés et nouvelles recrues.",
-      "B": "En confiant les formations à des consultants extérieurs.",
-      "C": "En proposant des cours théoriques donnés à distance."
+      "A": "En formant des duos d’âges différents.",
+      "B": "En faisant appel à des experts extérieurs.",
+      "C": "En donnant des cours théoriques à distance."
      },
      "points": 1,
      "type": "qcm",
@@ -201,59 +188,35 @@ window.SUJET_B2 = {
      "n": 3,
      "enonce": "Pourquoi les fiches pratiques ne suffisent-elles pas à transmettre toutes les connaissances ?",
      "options": {
-      "A": "Des gestes et des observations se décrivent mal par écrit.",
-      "B": "Les salariés expérimentés ne savent pas rédiger de documents.",
-      "C": "Les nouveaux employés ne consultent pas les fiches pratiques."
+      "A": "Parce que tout ne s’explique pas par écrit.",
+      "B": "Parce que les anciens rédigent très mal.",
+      "C": "Parce que les nouveaux ne les lisent pas."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "A",
      "explication": "Le texte précise que certaines situations dépendent « du bruit d’une machine » ou « de l’apparence inhabituelle d’une pièce », difficiles à décrire avec des mots."
     },
     {
      "n": 4,
-     "enonce": "Vrai ou faux ? La direction considère que la transmission des compétences doit être assurée uniquement sur la base du volontariat, sans reconnaissance particulière.",
-     "aides": [
-      "Justifiez votre réponse avec une phrase du texte."
-     ],
-     "points": 1,
-     "type": "vf",
-     "reponse": "Faux",
-     "explication": "« Elle a également prévu une reconnaissance financière pour les personnes qui acceptent cette mission supplémentaire. »"
-    },
-    {
-     "n": 5,
      "enonce": "Quel effet positif les échanges entre générations peuvent-ils avoir sur les salariés expérimentés ?",
      "options": {
-      "A": "Ils obtiennent une réduction de leurs horaires de travail.",
-      "B": "Ils découvrent des méthodes récentes auprès de jeunes collègues.",
-      "C": "Ils peuvent éviter les changements liés aux outils numériques."
+      "A": "Ils travaillent moins d’heures par jour.",
+      "B": "Ils apprennent aussi des plus jeunes.",
+      "C": "Ils évitent d’utiliser les outils numériques."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "B",
      "explication": "Le texte explique que certains salariés expérimentés « découvrent eux-mêmes de nouvelles méthodes en travaillant avec des collègues plus jeunes »."
     },
     {
-     "n": 6,
-     "enonce": "Pourquoi faut-il commencer la transmission des connaissances suffisamment tôt ?",
-     "options": {
-      "A": "Les nouveaux salariés doivent changer de métier rapidement.",
-      "B": "Les formations internes deviennent plus coûteuses avec le temps.",
-      "C": "Un départ proche laisse trop peu de temps pour accompagner."
-     },
-     "points": 1,
-     "type": "qcm",
-     "reponse": "C",
-     "explication": "Le texte indique qu’« attendre les dernières semaines avant une retraite peut rendre le processus beaucoup moins efficace »."
-    },
-    {
-     "n": 7,
+     "n": 5,
      "enonce": "Quelle difficulté particulière concerne les métiers liés aux technologies ?",
      "options": {
-      "A": "Les outils numériques ne sont pas utilisés dans ces métiers.",
-      "B": "Certaines méthodes deviennent dépassées en quelques années.",
-      "C": "Les entreprises ne disposent pas de machines adaptées."
+      "A": "Les outils numériques y sont absents.",
+      "B": "Les méthodes y vieillissent vite.",
+      "C": "Les machines y sont mal adaptées."
      },
      "points": 1,
      "type": "qcm",
@@ -261,27 +224,27 @@ window.SUJET_B2 = {
      "explication": "Le texte précise que « certaines méthodes deviennent obsolètes en quelques années »."
     },
     {
-     "n": 8,
+     "n": 6,
      "enonce": "Selon les spécialistes des ressources humaines, quand faut-il organiser la transmission des savoirs ?",
      "options": {
-      "A": "Elle doit commencer après le départ du salarié.",
-      "B": "Elle concerne les équipes confrontées à une baisse d’activité.",
-      "C": "Elle doit faire partie du suivi régulier des compétences."
+      "A": "Juste après le départ du salarié.",
+      "B": "Seulement quand l’activité diminue.",
+      "C": "Régulièrement, sans attendre un départ."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "C",
      "explication": "Les spécialistes estiment que la transmission « devrait être intégrée à la gestion normale des compétences »."
     },
     {
-     "n": 9,
+     "n": 7,
      "enonce": "Quelle est l’idée principale du document ?",
      "options": {
-      "A": "Les documents écrits suffisent à conserver les connaissances professionnelles.",
-      "B": "Les entreprises doivent préparer le partage des savoir-faire en amont.",
-      "C": "Les jeunes diplômés doivent prendre la place des anciens salariés."
+      "A": "L’écrit suffit pour garder les connaissances.",
+      "B": "Il faut anticiper le partage des compétences.",
+      "C": "Les jeunes doivent remplacer les anciens."
      },
-     "points": 1,
+     "points": 1.5,
      "type": "qcm",
      "reponse": "B",
      "explication": "Le texte insiste sur la nécessité d’anticiper les départs et d’organiser les échanges pour préserver les compétences."
