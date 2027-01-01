@@ -32,7 +32,6 @@ window.LISTE_ENTRAINEMENT.b1 = [
              { id: "vocabulaire-03", titre: "Les loisirs et la culture" },
              { id: "vocabulaire-04", titre: "L'environnement et la consommation" },
              { id: "vocabulaire-05", titre: "Le logement, la ville et les voyages" },
-             // vocabulaire-06 à 10 : pas encore testées par le propriétaire.
              { id: "vocabulaire-06", titre: "Les médias et le numérique" },
              { id: "vocabulaire-07", titre: "Les relations et les émotions" },
              { id: "vocabulaire-08", titre: "L'alimentation et la cuisine" },
