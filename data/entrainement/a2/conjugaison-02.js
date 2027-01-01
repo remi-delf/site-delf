@@ -10,7 +10,7 @@ window.SERIE = {
   items: [
     { type: "qcm", question: "Hier soir, Lina ___ un film avec sa sœur.", choix: ["est regardée", "a regardé", "a regarder"], r: 1,
       e: "Avec « regarder », on utilise avoir : elle a regardé." },
-    { type: "trous", texte: "Hier matin, mes amis ___ (arriver) à la gare.", reponses: [["sont arrivés"]],
+    { type: "trous", question: "Conjuguez « arriver » au passé composé.", texte: "Hier matin, mes amis ___ à la gare.", reponses: [["sont arrivés"]],
       e: "« Arriver » se conjugue avec être. Avec « mes amis », le participe prend un « s » : sont arrivés." },
     { type: "qcm", question: "Dimanche dernier, nous ___ une grande pizza.", choix: ["sommes mangés", "avons manger", "avons mangé"], r: 2,
       e: "Avec « manger », on utilise avoir : nous avons mangé." },

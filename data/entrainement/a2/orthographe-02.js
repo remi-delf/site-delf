@@ -12,13 +12,13 @@ window.SERIE = {
   items: [
     { type: "qcm", question: "Le repas ___ prêt, nous pouvons passer à table.", choix: ["et", "est", "on"], r: 1,
       e: "« Est » est le verbe être au présent. On peut dire : le repas était prêt." },
-    { type: "trous", texte: "___ peut prendre le bus pour aller au centre-ville. (on ou ont ?)", reponses: [["On"]],
+    { type: "trous", question: "Choisissez le mot qui convient : on ou ont ?", texte: "___ peut prendre le bus pour aller au centre-ville.", reponses: [["On"]],
       e: "« On » est un pronom sujet. Il est suivi d'un verbe au singulier." },
     { type: "qcm", question: "Tu veux manger à la maison ___ au restaurant ?", choix: ["où", "ont", "ou"], r: 2,
       e: "« Ou » exprime un choix entre deux possibilités." },
-    { type: "saisie", question: "Écrivez le mot qui convient : « Tu vois ___ chaussures, là, dans la vitrine ? » (ces ou ses ?)", reponses: ["ces"],
+    { type: "trous", question: "Choisissez le mot qui convient : ces ou ses ?", texte: "Tu vois ___ chaussures, là, dans la vitrine ?", reponses: [["ces"]],
       e: "« Ces » sert à montrer : ces chaussures-là." },
-    { type: "trous", texte: "Mon frère ___ prépare pour aller travailler. (ce ou se ?)", reponses: [["se"]],
+    { type: "trous", question: "Choisissez le mot qui convient : ce ou se ?", texte: "Mon frère ___ prépare pour aller travailler.", reponses: [["se"]],
       e: "« Se » accompagne un verbe pronominal : se préparer." }
   ]
 };

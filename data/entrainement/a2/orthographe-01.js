@@ -13,9 +13,9 @@ window.SERIE = {
       e: "On écrit « fenêtre », avec un accent circonflexe sur le « e »." },
     { type: "qcm", question: "Quelle phrase est correcte ?", choix: ["Ils sont allé au parc.", "Ils sont allés au parc.", "Ils sont aller au parc."], r: 1,
       e: "Avec « être », le participe passé s'accorde avec le sujet : ils sont allés." },
-    { type: "trous", texte: "Mes sœurs ___ très gentilles. (son ou sont ?)", reponses: [["sont"]],
+    { type: "trous", question: "Choisissez le mot qui convient : son ou sont ?", texte: "Mes sœurs ___ très gentilles.", reponses: [["sont"]],
       e: "« Sont » est le verbe être (elles sont). « Son » veut dire « à lui » ou « à elle »." },
-    { type: "trous", texte: "Il ___ trois enfants. (a ou à ?)", reponses: [["a"]],
+    { type: "trous", question: "Choisissez le mot qui convient : a ou à ?", texte: "Il ___ trois enfants.", reponses: [["a"]],
       e: "« a » sans accent est le verbe avoir (il a). « à » avec accent est une préposition." },
     { type: "saisie", question: "Écrivez en lettres : 80", reponses: ["quatre-vingts"],
       e: "On écrit « quatre-vingts », avec un trait d'union et un « s »." }

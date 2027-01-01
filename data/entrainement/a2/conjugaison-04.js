@@ -10,7 +10,7 @@ window.SERIE = {
   items: [
     { type: "qcm", question: "Chaque matin, vous ___ le petit-déjeuner à la maison.", choix: ["prendre", "prenez", "prendrai"], r: 1,
       e: "Au présent, « prendre » est irrégulier : vous prenez." },
-    { type: "trous", texte: "Tous les soirs, nous ___ (se coucher) vers vingt-deux heures.", reponses: [["nous couchons"]],
+    { type: "trous", question: "Conjuguez « se coucher » au présent.", texte: "Tous les soirs, nous ___ vers vingt-deux heures.", reponses: [["nous couchons"]],
       e: "Le premier « nous » est déjà écrit. Il faut compléter avec « nous couchons » : nous nous couchons." },
     { type: "qcm", question: "Demain matin, Paul ___ acheter du pain avant le travail.", choix: ["va", "vais", "allez"], r: 0,
       e: "Futur proche : « aller » au présent et un infinitif. Paul va acheter." },

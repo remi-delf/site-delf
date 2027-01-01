@@ -12,13 +12,13 @@ window.SERIE = {
   items: [
     { type: "qcm", question: "Pour la fête, les filles portent des robes ___.", choix: ["élégantes", "élégante", "élégant"], r: 0,
       e: "« Robes » est féminin pluriel. L'adjectif prend un « e » et un « s »." },
-    { type: "trous", texte: "Dans le jardin, il y a deux voitures ___. (neuf, au féminin pluriel)", reponses: [["neuves"]],
+    { type: "trous", question: "Écrivez « neuf » au féminin pluriel.", texte: "Dans le jardin, il y a deux voitures ___.", reponses: [["neuves"]],
       e: "« Voitures » est féminin pluriel : neuves." },
     { type: "qcm", question: "Ma cousine est ___ aujourd'hui.", choix: ["fatigué", "fatigués", "fatiguée"], r: 2,
       e: "« Ma cousine » est féminin singulier. On ajoute un « e » à « fatigué »." },
     { type: "saisie", question: "Écrivez le pluriel de « journal ».", reponses: ["journaux", "des journaux", "les journaux"],
       e: "Beaucoup de noms en « -al » font leur pluriel en « -aux » : des journaux." },
-    { type: "trous", texte: "Pour le mariage, elle porte une chemise ___. (blanc, au féminin)", reponses: [["blanche"]],
+    { type: "trous", question: "Écrivez « blanc » au féminin.", texte: "Pour le mariage, elle porte une chemise ___.", reponses: [["blanche"]],
       e: "« Chemise » est féminin. « Blanc » devient « blanche »." }
   ]
 };
