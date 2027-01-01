@@ -65,7 +65,6 @@ window.LISTE_ENTRAINEMENT.b1 = [
              { id: "orthographe-03", titre: "Le pluriel et le féminin des noms et des adjectifs" },
              { id: "orthographe-04", titre: "Les accents et les doubles consonnes" },
              { id: "orthographe-05", titre: "Les mots fréquents difficiles à écrire" },
-             // orthographe-06 à 10 : pas encore testées par le propriétaire.
              { id: "orthographe-06", titre: "D'autres homophones" },
              { id: "orthographe-07", titre: "L'accord du participe passé" },
              { id: "orthographe-08", titre: "Les adverbes en « -ment »" },
