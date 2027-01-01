@@ -1,4 +1,4 @@
-// Série 3 de conjugaison A2. Contenu fourni par le propriétaire, pas encore testé par lui sur téléphone.
+// Série 3 de conjugaison A2. Contenu fourni par le propriétaire.
 // Rubrique et consigne reprises telles quelles de conjugaison-01 (traductions par l'IA, à faire relire).
 window.SERIE = {
   rubrique: { fr: "Conjugaison", en: "Verb conjugation", zh: "动词变位", vi: "Chia động từ" },

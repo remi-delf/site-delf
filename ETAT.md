@@ -1,4 +1,4 @@
-# État du projet — mis à jour le 30/12/2026
+# État du projet — mis à jour le 01/01/2027
 
 ## En ligne (branche main)
 ### Accueil
@@ -57,7 +57,7 @@ Bouton « Voir / Cacher le texte de l'audio », en ligne depuis le 26/12/2026 : 
 | 3 | Écouter et lire | 5 textes | 10 textes | 5 textes | 5 textes | 5 textes | 5 textes |
 | 4 | Vocabulaire | 5 séries | 1 série | 5 séries | 5 séries | 5 séries | 5 séries |
 | 5 | Grammaire | 5 séries | 1 série | 5 séries | 5 séries | 5 séries | 5 séries |
-| 6 | Conjugaison | 5 séries | 1 série | 7 séries | 6 séries | 5 séries | 5 séries |
+| 6 | Conjugaison | 5 séries | 4 séries | 7 séries | 6 séries | 5 séries | 5 séries |
 | 7 | Orthographe | 5 séries | 1 série | 5 séries | 5 séries | 5 séries | 5 séries |
 | 8 | Production écrite | 5 sujets (bouton IA) | 1 sujet (bouton IA) | 5 sujets (bouton IA) | 3 séries | 3 sujets (synthèse et essai, bouton IA) | 3 sujets (dossier, bouton IA) |
 | 9 | Production orale | lien vers les examens blancs A1 | 10 sujets (5 monologues, 5 jeux de rôle, minuteur, bouton IA) | 5 sujets (minuteur) | 6 sujets (minuteur, débat avec l'IA) | 6 sujets (minuteur, débat avec l'IA) | 6 sujets (minuteur, débat avec l'IA) |
@@ -105,6 +105,8 @@ C1 « Production écrite », en ligne depuis le 29/12/2026 : 3 sujets (ecrire-01
 A2 « Production orale », en ligne depuis le 29/12/2026 : 10 sujets libres, sans score, en 2 groupes. Monologues (parler-01 à 05) : sujet, 4 questions d'aide, 5 phrases utiles, exemple dans un bloc fermé, minuteur de 2 minutes. Jeux de rôle (parler-06 à 10) : situation, rôle, objectifs, phrases utiles, exemple de dialogue, minuteur de 4 minutes. Textes du propriétaire recopiés par script, avec les corrections validées par lui. L'ancienne démonstration parler-01 est remplacée. Champs propres à l'A2 dans « parole » (js/entrainement/serie.js) : « exercice » ("monologue" ou "jeu"), « questions », « role », « note », « aFaire », « obtenir », « roleIA », « infosIA » (ces 2 derniers seulement dans le texte pour l'IA). Partie « S'entraîner avec l'IA » : 2 prompts dans data/entrainement/a2/prompt_parler.js, bilan sans note et non officiel ; les phrases utiles et les exemples n'y sont jamais. Le propriétaire accepte que les informations de l'IA (prix, horaires) soient lisibles dans « Voir le texte copié ». Si on change les informations d'un jeu de rôle, vérifier aussi son exemple de dialogue. Rien n'est enregistré (seulement « derniere »), aucune nouvelle clé.
 
 A2 « Écouter et lire » : 10 textes (ajout de « Un nouveau travail à la boulangerie » et « Un magasin de meubles »).
+
+A2 « Conjugaison » : 4 séries. conjugaison-02 (passé composé avec avoir et être), conjugaison-03 (passé composé ou imparfait) et conjugaison-04 (présent irrégulier, verbes pronominaux et futur proche) sont en ligne depuis le 01/01/2027 : 15 questions (QCM, phrases à compléter, réponse à écrire, mots à remettre dans l'ordre), textes du propriétaire recopiés par script, rubrique et consigne reprises de conjugaison-01. Scores dans delf-entrainement (« a2-conjugaison-02 »…), sans nouvelle clé.
 
 A1 Grammaire « Le pluriel » (grammaire-02) : 6 nouvelles questions (journaux, gâteaux, cheveux noirs, yeux, animaux, prix). Les mots inventés (chatx, livrex…) ont disparu. Le fichier d'origine du propriétaire, hors du site, a encore les anciennes questions.
 
@@ -170,6 +172,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Compréhension orale C2 à faire relire par un professeur : les 4 textes et les 20 questions (entraînement, data/entrainement/c2/ecoute-01.js à 04.js) et la consigne reprise du C1 (traduction par l'IA). À relire en priorité, car reformulées : série 2, question 4 (la question : « Quelle réserve l'homme formule-t-il à propos de l'avis des habitants ? ») et série 4, question 4 (le choix A, bonne réponse : « La différence entre l'importance d'une sollicitation et l'urgence d'y répondre. »).
 - « Écouter et lire » C2 à faire relire par un professeur : les 5 textes (entraînement, data/entrainement/c2/lire-*.js), écrits par l'IA, leurs audios générés par l'IA, et la consigne reprise du C1 (traduction par l'IA). À réécouter : « préférerions » dans « La valeur du silence » (vers 18 secondes).
 - Production orale A2 à faire relire par un professeur : les 10 sujets (entraînement, data/entrainement/a2/parler-01.js à 10.js), les 2 prompts (data/entrainement/a2/prompt_parler.js), écrits par l'IA, et toutes les traductions (consignes, sujets, questions, rôles, objectifs, points à cocher, titres et étapes de la partie IA).
+- Conjugaison A2, séries 02 à 04, à faire relire par un professeur : les 15 questions (entraînement, data/entrainement/a2/conjugaison-02.js à 04.js), vérifiées par l'IA. Petit défaut d'affichage connu : sur téléphone, la case à compléter est un peu étroite pour « nous couchons » (série 04, question 2) ; largeur commune à tous les exercices à trous (css/entrainement.css), pas changée.
 - Vocabulaire C2 à faire relire par un professeur : les 30 questions (entraînement, data/entrainement/c2/vocabulaire-01.js à 05.js), écrites par l'IA, et la consigne reprise du C1 (traduction par l'IA).
 - Grammaire C2 à faire relire par un professeur : les 30 questions (entraînement, data/entrainement/c2/grammaire-01.js à 05.js), écrites par l'IA, et la consigne reprise du C1 (traduction par l'IA). Points à trancher : série 1, question 2 (« tout au plus, il en souligne… » : « tout au plus en souligne-t-il… » serait plus soutenu) ; série 4, question 1 (« tirer les conséquences » des conclusions : correct, mais un peu lourd) ; titre de la série 2 « Locutions prépositionnelles soutenues » (« outre », « contre » et « moyennant » sont des prépositions, pas des locutions : « Prépositions et locutions soutenues » serait plus exact).
 - Conjugaison C2 à faire relire par un professeur : les 30 questions (entraînement, data/entrainement/c2/conjugaison-01.js à 05.js), écrites par l'IA, et la consigne reprise du C1 (traduction par l'IA). Point à trancher : titre de la série 4 « Participe présent, gérondif et participe composé » (la question 5 porte sur un simple participe passé, « introduites »).
