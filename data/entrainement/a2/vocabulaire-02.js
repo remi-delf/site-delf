@@ -1,4 +1,4 @@
-// Série 2 de vocabulaire A2. Contenu fourni par le propriétaire, pas encore testé par lui sur téléphone.
+// Série 2 de vocabulaire A2. Contenu fourni par le propriétaire.
 // Rubrique et consigne reprises telles quelles de vocabulaire-01 (traductions par l'IA, à faire relire).
 // « question » : la consigne, en haut. « texte » : la phrase à trou, en dessous.
 window.SERIE = {
