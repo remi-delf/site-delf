@@ -1,4 +1,4 @@
-// Série 11 de grammaire B1. Contenu fourni par le propriétaire, pas encore testé par lui sur téléphone.
+// Série 11 de grammaire B1. Contenu fourni par le propriétaire.
 // Généré par script à partir du fichier du propriétaire (questions, choix et explications recopiés tels quels).
 // Rubrique et consigne reprises telles quelles de grammaire-01 (traduction par l'IA, à faire relire).
 window.SERIE = {

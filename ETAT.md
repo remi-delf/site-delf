@@ -58,7 +58,7 @@ A1 « Écouter et lire », « Faire les courses » : audio remplacé le 01/01/20
 | 2 | Compréhension orale | 5 séries + 3 objets cités (audios) | 2 séries (audios) | 7 dialogues (audios) | 6 séries (audios) | 5 séries (audios) | 4 séries (audios) |
 | 3 | Écouter et lire | 5 textes | 10 textes | 5 textes | 5 textes | 5 textes | 5 textes |
 | 4 | Vocabulaire | 5 séries | 4 séries | 10 séries | 5 séries | 5 séries | 5 séries |
-| 5 | Grammaire | 5 séries | 1 série | 5 séries | 5 séries | 5 séries | 5 séries |
+| 5 | Grammaire | 5 séries | 1 série | 10 séries | 5 séries | 5 séries | 5 séries |
 | 6 | Conjugaison | 5 séries | 4 séries | 7 séries | 6 séries | 5 séries | 5 séries |
 | 7 | Orthographe | 5 séries | 4 séries | 5 séries | 5 séries | 5 séries | 5 séries |
 | 8 | Production écrite | 5 sujets (bouton IA) | 1 sujet (bouton IA) | 5 sujets (bouton IA) | 3 séries | 3 sujets (synthèse et essai, bouton IA) | 3 sujets (dossier, bouton IA) |
@@ -72,7 +72,9 @@ B1 « Production écrite » (ecrire-01 à ecrire-05) : 160 mots minimum depuis l
 
 B1 « Vocabulaire » : 10 séries. vocabulaire-06 (les médias et le numérique), 07 (les relations et les émotions), 08 (l'alimentation et la cuisine), 09 (les achats, la banque et les services) et 10 (la société et les associations) sont en ligne depuis le 01/01/2027 : 30 QCM à 3 choix, textes du propriétaire recopiés par script, même format, rubrique et consigne que les séries 01 à 05. Scores dans delf-entrainement (« b1-vocabulaire-06 »…), sans nouvelle clé.
 
-B1 Grammaire : négation, comparaison, pronoms compléments, pronoms relatifs, connecteurs logiques. B1 Conjugaison : 7 séries, dont grammaire-02 et grammaire-05 (déplacées de la grammaire ; noms de fichiers gardés pour garder les scores des élèves).
+B1 Grammaire : 10 séries (négation, comparaison, pronoms compléments, pronoms relatifs, connecteurs logiques, puis grammaire-08 à 12). B1 Conjugaison : 7 séries, dont grammaire-02 et grammaire-05 (déplacées de la grammaire ; noms de fichiers gardés pour garder les scores des élèves).
+
+B1 « Grammaire », séries grammaire-08 (pronoms possessifs et démonstratifs), 09 (voix passive), 10 (discours rapporté au présent), 11 (prépositions de lieu et de temps) et 12 (quantités et pronoms indéfinis), en ligne depuis le 01/01/2027 : 30 QCM à 3 choix, textes du fichier du propriétaire recopiés par script, même format, rubrique et consigne que les autres séries. Deux changements validés par lui par rapport au fichier d'origine : titre de grammaire-08, et « seulement quatre » au lieu de « seulement deux » (grammaire-12, question 2). Scores dans delf-entrainement (« b1-grammaire-08 »…), sans nouvelle clé.
 
 A1 « Compréhension orale », objets cités 1 (Cours de yoga) et 3 (Soirée crêpes) : audios remplacés le 31/12/2026 par de nouveaux MP3 du propriétaire (18,7 s chacun). Quand un audio est remplacé sous le même nom, ajouter « ?v=2 » (puis v=3…) après le nom du fichier dans le fichier de données de la série : sinon les téléphones peuvent garder l'ancien audio en mémoire.
 Affichage des 3 « Objets cités » A1, en ligne depuis le 31/12/2026 : message du haut identique à « Dialogue à la boulangerie », audio, puis un seul grand encadré avec la consigne en gras (« Pour chaque objet, dites s'il faut l'apporter : oui ou non. »), la jauge et l'objet. Champ facultatif « consigneQuestions » du fichier de la série (js/entrainement/serie.js, css/entrainement.css) : les autres séries ne l'utilisent pas et ne changent pas. Traductions de cette consigne : par l'IA, à faire relire.
@@ -189,6 +191,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Orthographe A2, séries 02 à 04, à faire relire par un professeur : les 15 questions (entraînement, data/entrainement/a2/orthographe-02.js à 04.js), vérifiées par l'IA.
 - Fiches de cours A2 à faire relire par un professeur : les 8 fiches (champ « fiche » de data/entrainement/a2/conjugaison-01.js à 04.js et orthographe-01.js à 04.js).
 - Vocabulaire B1, séries 06 à 10, à faire relire par un professeur : les 30 questions (entraînement, data/entrainement/b1/vocabulaire-06.js à 10.js), vérifiées par l'IA.
+- Grammaire B1, séries 08 à 12, à faire relire par un professeur : les 30 questions (entraînement, data/entrainement/b1/grammaire-08.js à 12.js), vérifiées par l'IA.
 - Vocabulaire C2 à faire relire par un professeur : les 30 questions (entraînement, data/entrainement/c2/vocabulaire-01.js à 05.js), écrites par l'IA, et la consigne reprise du C1 (traduction par l'IA).
 - Grammaire C2 à faire relire par un professeur : les 30 questions (entraînement, data/entrainement/c2/grammaire-01.js à 05.js), écrites par l'IA, et la consigne reprise du C1 (traduction par l'IA). Points à trancher : série 1, question 2 (« tout au plus, il en souligne… » : « tout au plus en souligne-t-il… » serait plus soutenu) ; série 4, question 1 (« tirer les conséquences » des conclusions : correct, mais un peu lourd) ; titre de la série 2 « Locutions prépositionnelles soutenues » (« outre », « contre » et « moyennant » sont des prépositions, pas des locutions : « Prépositions et locutions soutenues » serait plus exact).
 - Conjugaison C2 à faire relire par un professeur : les 30 questions (entraînement, data/entrainement/c2/conjugaison-01.js à 05.js), écrites par l'IA, et la consigne reprise du C1 (traduction par l'IA). Point à trancher : titre de la série 4 « Participe présent, gérondif et participe composé » (la question 5 porte sur un simple participe passé, « introduites »).

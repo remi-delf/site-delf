@@ -43,7 +43,6 @@ window.LISTE_ENTRAINEMENT.b1 = [
              { id: "grammaire-01", titre: "Les pronoms compléments" },
              { id: "grammaire-03", titre: "Les pronoms relatifs" },
              { id: "grammaire-04", titre: "Les connecteurs logiques" },
-             // grammaire-08 à 12 : pas encore testées par le propriétaire.
              { id: "grammaire-08", titre: "Les pronoms possessifs et démonstratifs" },
              { id: "grammaire-09", titre: "La voix passive" },
              { id: "grammaire-10", titre: "Le discours rapporté au présent" },
