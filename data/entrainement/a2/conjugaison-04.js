@@ -7,6 +7,22 @@ window.SERIE = {
     en: "Conjugate the verbs in the correct tense.",
     zh: "把动词变成正确的时态。",
     vi: "Chia động từ ở thì đúng." },
+  // Fiche de cours (facultative) : texte du propriétaire, affichée avant les exercices.
+  fiche: { titre: "Présent irrégulier, verbes pronominaux et futur proche",
+    regles: [
+      "Certains verbes changent au présent : je prends, nous prenons.",
+      "Un verbe pronominal a un petit mot : me, te, se, nous, vous, se.",
+      "Exemple : je me prépare, tu te prépares, nous nous préparons.",
+      "Le futur proche : « aller » au présent + un infinitif."
+    ],
+    exemples: [
+      "Je viens en cours à pied.",
+      "Nous nous promenons après le repas.",
+      "Il va téléphoner à son ami."
+    ],
+    eviter: [
+      "N'oubliez pas le petit mot : « je me repose », et non « je repose »."
+    ] },
   items: [
     { type: "qcm", question: "Chaque matin, vous ___ le petit-déjeuner à la maison.", choix: ["prendre", "prenez", "prendrai"], r: 1,
       e: "Au présent, « prendre » est irrégulier : vous prenez." },

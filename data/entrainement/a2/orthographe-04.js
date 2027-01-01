@@ -9,6 +9,24 @@ window.SERIE = {
     en: "Write the words correctly. Careful: here, accents count.",
     zh: "正确拼写单词。注意：这里的重音符号也算分。",
     vi: "Viết từ cho đúng. Lưu ý: ở đây, dấu cũng được tính." },
+  // Fiche de cours (facultative) : texte du propriétaire, affichée avant les exercices.
+  fiche: { titre: "Les accents et les lettres muettes",
+    regles: [
+      "Accent aigu : é (école, café).",
+      "Accent grave : è (père, très).",
+      "Accent circonflexe : â, ê, î, ô, û (gâteau, fête).",
+      "Souvent, la dernière lettre ne se prononce pas.",
+      "Certains mots s'apprennent par cœur."
+    ],
+    exemples: [
+      "Je bois un café après le repas.",
+      "Mon frère prépare une fête.",
+      "Il fait froid aujourd'hui.",
+      "Le petit chat dort."
+    ],
+    eviter: [
+      "« Froid » prend un « d », même si on ne l'entend pas."
+    ] },
   items: [
     { type: "qcm", question: "Pour son anniversaire, elle prépare un ___ au chocolat.", choix: ["gateau", "gâteâu", "gâteau"], r: 2,
       e: "« Gâteau » prend un accent circonflexe sur le « a »." },

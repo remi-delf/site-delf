@@ -8,6 +8,26 @@ window.SERIE = {
     en: "Write the words correctly. Careful: here, accents count.",
     zh: "正确拼写单词。注意：这里的重音符号也算分。",
     vi: "Viết từ cho đúng. Lưu ý: ở đây, dấu cũng được tính." },
+  // Fiche de cours (facultative) : texte du propriétaire, affichée avant les exercices.
+  fiche: { titre: "Son ou sont, a ou à, accents, accord et nombres",
+    regles: [
+      "« Son » montre la possession.",
+      "« Sont » est le verbe être.",
+      "« A » est le verbe avoir.",
+      "« À » indique souvent un lieu, une direction ou une heure.",
+      "Les accents changent parfois le son et le sens.",
+      "Avec « être », le participe passé s'accorde avec le sujet.",
+      "Dans les nombres, attention aux traits d'union : quatre-vingts, vingt-deux."
+    ],
+    exemples: [
+      "Son frère est gentil.",
+      "Mes amis sont en classe.",
+      "Elle a un rendez-vous à midi.",
+      "Elles sont arrivées tôt."
+    ],
+    eviter: [
+      "Si vous pouvez dire « avait », écrivez « a » sans accent."
+    ] },
   items: [
     { type: "saisie", question: "Écrivez ce mot correctement : « fenetre »", reponses: ["fenêtre"],
       e: "On écrit « fenêtre », avec un accent circonflexe sur le « e »." },

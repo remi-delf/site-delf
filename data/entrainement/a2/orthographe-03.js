@@ -9,6 +9,24 @@ window.SERIE = {
     en: "Write the words correctly. Careful: here, accents count.",
     zh: "正确拼写单词。注意：这里的重音符号也算分。",
     vi: "Viết từ cho đúng. Lưu ý: ở đây, dấu cũng được tính." },
+  // Fiche de cours (facultative) : texte du propriétaire, affichée avant les exercices.
+  fiche: { titre: "L'accord des adjectifs et le pluriel des mots en « al »",
+    regles: [
+      "L'adjectif s'accorde avec le nom.",
+      "Au féminin, on ajoute souvent un « e ».",
+      "Au pluriel, on ajoute souvent un « s », sauf si le mot finit déjà par « s » ou « x ».",
+      "Certains adjectifs changent : neuf, neuve ; blanc, blanche.",
+      "Beaucoup de noms en « al » font leur pluriel en « aux »."
+    ],
+    exemples: [
+      "Un pantalon noir, une jupe noire.",
+      "Un garçon sérieux, des garçons sérieux.",
+      "Deux petites maisons.",
+      "Un animal, des animaux."
+    ],
+    eviter: [
+      "N'oubliez pas le « s » : « des maisons blanches »."
+    ] },
   items: [
     { type: "qcm", question: "Pour la fête, les filles portent des robes ___.", choix: ["élégantes", "élégante", "élégant"], r: 0,
       e: "« Robes » est féminin pluriel. L'adjectif prend un « e » et un « s »." },

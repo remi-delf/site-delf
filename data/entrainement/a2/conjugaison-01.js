@@ -6,6 +6,23 @@ window.SERIE = {
     en: "Conjugate the verbs in the correct tense.",
     zh: "把动词变成正确的时态。",
     vi: "Chia động từ ở thì đúng." },
+  // Fiche de cours (facultative) : texte du propriétaire, affichée avant les exercices.
+  fiche: { titre: "Présent, passé composé, imparfait, futur proche",
+    regles: [
+      "Le présent parle de maintenant ou d'une habitude.",
+      "Le passé composé parle d'une action terminée.",
+      "L'imparfait parle d'une habitude ou d'une situation dans le passé.",
+      "Le futur proche : « aller » au présent + un verbe à l'infinitif."
+    ],
+    exemples: [
+      "Chaque matin, je prends le bus.",
+      "Hier, nous avons préparé un gâteau.",
+      "Quand j'étais petit, je jouais dans le jardin.",
+      "Demain, elle va visiter le musée."
+    ],
+    eviter: [
+      "Ne confondez pas : une action terminée est souvent au passé composé, une habitude passée souvent à l'imparfait."
+    ] },
   items: [
     { type: "trous", question: "Conjuguez « aller » au passé composé.", texte: "Hier, nous ___ au marché.", reponses: [["sommes allés", "sommes allées"]],
       e: "Passé composé avec « être » : nous sommes allés (ou allées)." },

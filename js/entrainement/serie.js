@@ -77,6 +77,19 @@
     exercices(S);
   }
 
+  // ---------- Fiche de cours (facultative) ----------
+  // S.fiche = { titre, regles: [...], exemples: [...], eviter: [...] }. Ouverte au début de la série. Sans ce champ, rien ne change.
+  function ficheHtml(S) {
+    var F = S.fiche;
+    if (!F) return "";
+    function partie(nom, phrases) {
+      return phrases && phrases.length ? "<h3>" + nom + "</h3><ul>" + phrases.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul>" : "";
+    }
+    return '<details class="carte fiche-cours" id="fiche-cours" open><summary>Fiche de cours</summary>' +
+      '<p class="fiche-titre">' + esc(F.titre) + "</p>" +
+      partie("Règles", F.regles) + partie("Exemples", F.exemples) + partie("À éviter", F.eviter) + "</details>";
+  }
+
   // ---------- Exercices un par un ----------
   function exercices(S) {
     // Un type inconnu est simplement sauté.
@@ -88,7 +101,8 @@
     var accentsSerie = !!S.accents;
     var n = 0, score = 0, max = items.reduce(function (a, it) { return a + (it.p || 1); }, 0);
 
-    app.innerHTML = entete(S) + documentHtml(S) + '<div id="zone"></div>';
+    app.innerHTML = entete(S) + ficheHtml(S) + documentHtml(S) + '<div id="zone"></div>';
+    var fiche = document.getElementById("fiche-cours");
     brancherTraduction();
     brancherAudio(S);
     afficherItem();
@@ -133,7 +147,12 @@
         this.parentNode.innerHTML = '<button type="button" id="suivant">' + E.bilingue("suivant") + "</button>";
         var texteAudio = document.getElementById("voir-script");
         if (texteAudio) texteAudio.disabled = false;
-        document.getElementById("suivant").addEventListener("click", function () { n++; afficherItem(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+        document.getElementById("suivant").addEventListener("click", function () {
+          n++;
+          if (fiche && n === 1) fiche.open = false; // la fiche se ferme après le premier exercice ; un appui la rouvre
+          afficherItem();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
       });
     }
 

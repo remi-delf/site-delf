@@ -70,6 +70,13 @@ a.carte-rubrique:hover { border-color: var(--blue); background: var(--blue-soft)
 .lien-traduction { min-height: 36px; padding: 4px 12px; margin: 0; font-size: 14px;
   background: transparent; color: var(--blue); border: 1px solid var(--line); }
 .traduction-consigne { color: var(--muted); }
+/* Fiche de cours (champ « fiche » d'une série) : un appui sur le titre l'ouvre ou la ferme */
+.fiche-cours { margin: 12px 0; }
+.fiche-cours summary { min-height: 32px; line-height: 32px; color: var(--blue); font-weight: bold; cursor: pointer; }
+.fiche-cours .fiche-titre { margin: 8px 0 0; font-weight: bold; }
+.fiche-cours h3 { margin: 14px 0 4px; font-size: 17px; }
+.fiche-cours ul { margin: 0; padding-left: 20px; }
+.fiche-cours li { margin: 0 0 6px; line-height: 1.45; }
 .progres { margin: 14px 0 6px; color: var(--muted); font-size: 15px; }
 .progres .barre { height: 6px; margin-top: 4px; border-radius: 3px; background: var(--line); overflow: hidden; }
 .progres .barre span { display: block; height: 100%; background: var(--blue); }
