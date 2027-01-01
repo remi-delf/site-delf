@@ -31,7 +31,11 @@ window.LISTE_ENTRAINEMENT = {
                { id: "lire-un-nouveau-travail-a-la-boulangerie", titre: "Un nouveau travail à la boulangerie", libre: true },
                { id: "lire-un-magasin-de-meubles", titre: "Un magasin de meubles", libre: true }] },
     { titre: { fr: "Vocabulaire", en: "Vocabulary", zh: "词汇", vi: "Từ vựng" },
-      series: [{ id: "vocabulaire-01", titre: "La maison et les courses" }] },
+      series: [{ id: "vocabulaire-01", titre: "La maison et les courses" },
+               // vocabulaire-02 à 04 : pas encore testées par le propriétaire.
+               { id: "vocabulaire-02", titre: "La nourriture et le restaurant" },
+               { id: "vocabulaire-03", titre: "Les transports et la ville" },
+               { id: "vocabulaire-04", titre: "L'école et les loisirs" }] },
     { titre: { fr: "Grammaire", en: "Grammar", zh: "语法", vi: "Ngữ pháp" },
       series: [{ id: "grammaire-01", titre: "Articles, prépositions et négation" }] },
     { titre: { fr: "Conjugaison", en: "Verb conjugation", zh: "动词变位", vi: "Chia động từ" },

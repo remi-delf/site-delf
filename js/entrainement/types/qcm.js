@@ -1,10 +1,11 @@
 // Type « qcm » : choisir une réponse parmi plusieurs.
 // Données : { type: "qcm", question, choix: [...], r: numéro de la bonne réponse (0 = la première), e }
+// « texte » (facultatif) : une phrase à trou, affichée entre la consigne et les choix. Sans ce champ, rien ne change.
 Entr.ajouterType("qcm", {
   consigne: { fr: "Choisissez la bonne réponse.", en: "Choose the correct answer.", zh: "请选择正确答案。", vi: "Chọn đáp án đúng." },
   afficher: function (item, zone, nom) {
     var lettres = "ABCDEFGH";
-    zone.innerHTML = '<div class="choix">' + item.choix.map(function (c, j) {
+    zone.innerHTML = (item.texte ? '<p class="texte-qcm">' + Entr.esc(item.texte) + "</p>" : "") + '<div class="choix">' + item.choix.map(function (c, j) {
       return '<label><input type="radio" name="' + nom + '" value="' + j + '"> ' +
         (item.choix.length > 2 ? lettres[j] + ". " : "") + Entr.esc(c) + "</label>";
     }).join("") + "</div>";
