@@ -56,7 +56,6 @@ window.LISTE_ENTRAINEMENT.b1 = [
              { id: "grammaire-05", titre: "Le conditionnel et l'hypothèse" },
              { id: "conjugaison-04", titre: "Le subjonctif présent" },
              { id: "conjugaison-05", titre: "Les verbes irréguliers fréquents (présent et impératif)" },
-             // conjugaison-06 à 08 : pas encore testées par le propriétaire.
              { id: "conjugaison-06", titre: "Le gérondif" },
              { id: "conjugaison-07", titre: "Les verbes pronominaux aux temps du passé" },
              { id: "conjugaison-08", titre: "Subjonctif ou indicatif" }] },
