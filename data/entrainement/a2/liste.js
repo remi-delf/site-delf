@@ -41,7 +41,6 @@ window.LISTE_ENTRAINEMENT = {
                { id: "conjugaison-04", titre: "Présent irrégulier, verbes pronominaux et futur proche" }] },
     { titre: { fr: "Orthographe", en: "Spelling", zh: "拼写", vi: "Chính tả" },
       series: [{ id: "orthographe-01", titre: "Accents, accords et homophones" },
-               // orthographe-02 à 04 : pas encore testées par le propriétaire.
                { id: "orthographe-02", titre: "Les petits mots qui se ressemblent" },
                { id: "orthographe-03", titre: "Les accords : pluriel et féminin" },
                { id: "orthographe-04", titre: "Les accents et les lettres muettes" }] },

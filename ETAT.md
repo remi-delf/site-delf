@@ -58,7 +58,7 @@ Bouton « Voir / Cacher le texte de l'audio », en ligne depuis le 26/12/2026 : 
 | 4 | Vocabulaire | 5 séries | 1 série | 5 séries | 5 séries | 5 séries | 5 séries |
 | 5 | Grammaire | 5 séries | 1 série | 5 séries | 5 séries | 5 séries | 5 séries |
 | 6 | Conjugaison | 5 séries | 4 séries | 7 séries | 6 séries | 5 séries | 5 séries |
-| 7 | Orthographe | 5 séries | 1 série | 5 séries | 5 séries | 5 séries | 5 séries |
+| 7 | Orthographe | 5 séries | 4 séries | 5 séries | 5 séries | 5 séries | 5 séries |
 | 8 | Production écrite | 5 sujets (bouton IA) | 1 sujet (bouton IA) | 5 sujets (bouton IA) | 3 séries | 3 sujets (synthèse et essai, bouton IA) | 3 sujets (dossier, bouton IA) |
 | 9 | Production orale | lien vers les examens blancs A1 | 10 sujets (5 monologues, 5 jeux de rôle, minuteur, bouton IA) | 5 sujets (minuteur) | 6 sujets (minuteur, débat avec l'IA) | 6 sujets (minuteur, débat avec l'IA) | 6 sujets (minuteur, débat avec l'IA) |
 
@@ -107,6 +107,10 @@ A2 « Production orale », en ligne depuis le 29/12/2026 : 10 sujets libres, san
 A2 « Écouter et lire » : 10 textes (ajout de « Un nouveau travail à la boulangerie » et « Un magasin de meubles »).
 
 A2 « Conjugaison » : 4 séries. conjugaison-02 (passé composé avec avoir et être), conjugaison-03 (passé composé ou imparfait) et conjugaison-04 (présent irrégulier, verbes pronominaux et futur proche) sont en ligne depuis le 01/01/2027 : 15 questions (QCM, phrases à compléter, réponse à écrire, mots à remettre dans l'ordre), textes du propriétaire recopiés par script, rubrique et consigne reprises de conjugaison-01. Scores dans delf-entrainement (« a2-conjugaison-02 »…), sans nouvelle clé.
+
+A2 « Orthographe » : 4 séries. orthographe-02 (petits mots qui se ressemblent), orthographe-03 (accords : pluriel et féminin) et orthographe-04 (accents et lettres muettes) sont en ligne depuis le 01/01/2027 : 15 questions, les accents comptent (accents: true), textes du propriétaire recopiés par script, rubrique et consigne reprises d'orthographe-01. Scores dans delf-entrainement (« a2-orthographe-02 »…), sans nouvelle clé.
+
+A2 « Conjugaison » et « Orthographe » (séries 01 à 04), depuis le 01/01/2027 : dans les 13 exercices à trous, la consigne est au-dessus (champ « question ») et la phrase en dessous (champ « texte »), sans parenthèses.
 
 A1 Grammaire « Le pluriel » (grammaire-02) : 6 nouvelles questions (journaux, gâteaux, cheveux noirs, yeux, animaux, prix). Les mots inventés (chatx, livrex…) ont disparu. Le fichier d'origine du propriétaire, hors du site, a encore les anciennes questions.
 
@@ -173,6 +177,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - « Écouter et lire » C2 à faire relire par un professeur : les 5 textes (entraînement, data/entrainement/c2/lire-*.js), écrits par l'IA, leurs audios générés par l'IA, et la consigne reprise du C1 (traduction par l'IA). À réécouter : « préférerions » dans « La valeur du silence » (vers 18 secondes).
 - Production orale A2 à faire relire par un professeur : les 10 sujets (entraînement, data/entrainement/a2/parler-01.js à 10.js), les 2 prompts (data/entrainement/a2/prompt_parler.js), écrits par l'IA, et toutes les traductions (consignes, sujets, questions, rôles, objectifs, points à cocher, titres et étapes de la partie IA).
 - Conjugaison A2, séries 02 à 04, à faire relire par un professeur : les 15 questions (entraînement, data/entrainement/a2/conjugaison-02.js à 04.js), vérifiées par l'IA. Petit défaut d'affichage connu : sur téléphone, la case à compléter est un peu étroite pour « nous couchons » (série 04, question 2) ; largeur commune à tous les exercices à trous (css/entrainement.css), pas changée.
+- Orthographe A2, séries 02 à 04, à faire relire par un professeur : les 15 questions (entraînement, data/entrainement/a2/orthographe-02.js à 04.js), vérifiées par l'IA.
 - Vocabulaire C2 à faire relire par un professeur : les 30 questions (entraînement, data/entrainement/c2/vocabulaire-01.js à 05.js), écrites par l'IA, et la consigne reprise du C1 (traduction par l'IA).
 - Grammaire C2 à faire relire par un professeur : les 30 questions (entraînement, data/entrainement/c2/grammaire-01.js à 05.js), écrites par l'IA, et la consigne reprise du C1 (traduction par l'IA). Points à trancher : série 1, question 2 (« tout au plus, il en souligne… » : « tout au plus en souligne-t-il… » serait plus soutenu) ; série 4, question 1 (« tirer les conséquences » des conclusions : correct, mais un peu lourd) ; titre de la série 2 « Locutions prépositionnelles soutenues » (« outre », « contre » et « moyennant » sont des prépositions, pas des locutions : « Prépositions et locutions soutenues » serait plus exact).
 - Conjugaison C2 à faire relire par un professeur : les 30 questions (entraînement, data/entrainement/c2/conjugaison-01.js à 05.js), écrites par l'IA, et la consigne reprise du C1 (traduction par l'IA). Point à trancher : titre de la série 4 « Participe présent, gérondif et participe composé » (la question 5 porte sur un simple participe passé, « introduites »).

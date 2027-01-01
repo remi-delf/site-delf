@@ -1,4 +1,4 @@
-// Série 4 d'orthographe A2. Contenu fourni par le propriétaire, pas encore testé par lui sur téléphone.
+// Série 4 d'orthographe A2. Contenu fourni par le propriétaire.
 // Ici, les accents comptent (accents: true).
 // Rubrique et consigne reprises telles quelles d'orthographe-01 (traductions par l'IA, à faire relire).
 window.SERIE = {
