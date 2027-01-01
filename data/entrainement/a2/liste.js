@@ -35,7 +35,11 @@ window.LISTE_ENTRAINEMENT = {
     { titre: { fr: "Grammaire", en: "Grammar", zh: "语法", vi: "Ngữ pháp" },
       series: [{ id: "grammaire-01", titre: "Articles, prépositions et négation" }] },
     { titre: { fr: "Conjugaison", en: "Verb conjugation", zh: "动词变位", vi: "Chia động từ" },
-      series: [{ id: "conjugaison-01", titre: "Présent, passé composé, imparfait, futur proche" }] },
+      series: [{ id: "conjugaison-01", titre: "Présent, passé composé, imparfait, futur proche" },
+               // conjugaison-02 à 04 : pas encore testées par le propriétaire.
+               { id: "conjugaison-02", titre: "Le passé composé avec avoir et être" },
+               { id: "conjugaison-03", titre: "Passé composé ou imparfait" },
+               { id: "conjugaison-04", titre: "Présent irrégulier, verbes pronominaux et futur proche" }] },
     { titre: { fr: "Orthographe", en: "Spelling", zh: "拼写", vi: "Chính tả" },
       series: [{ id: "orthographe-01", titre: "Accents, accords et homophones" }] },
     { titre: { fr: "Production écrite", en: "Writing", zh: "书面表达", vi: "Viết" },
