@@ -294,8 +294,13 @@
       } else if (it.type === "saisie") {
         if (!Array.isArray(it.reponses) || !it.reponses.length || it.reponses.some(vide)) erreur(oi, "réponse attendue vide");
       } else if (it.type === "ordre") {
-        var a = (it.mots || []).slice().sort().join(" "), b = String(it.solution || "").split(/\s+/).filter(Boolean).sort().join(" ");
-        if (!a || a !== b) erreur(oi, "les mots donnés ne forment pas la solution « " + it.solution + " »");
+        // Une étiquette peut contenir plusieurs mots (« en train de ») : on cherche un ordre des étiquettes qui donne exactement la solution.
+        var mots = it.mots || [], solution = String(it.solution || "").split(/\s+/).filter(Boolean).join(" ");
+        var forme = function (reste, m) {
+          if (!m.length) return reste === "";
+          return m.some(function (x, k) { return (reste + " ").indexOf(x + " ") === 0 && forme(reste.slice(x.length + 1), m.slice(0, k).concat(m.slice(k + 1))); });
+        };
+        if (!solution || !mots.length || mots.some(vide) || !forme(solution, mots)) erreur(oi, "les mots donnés ne forment pas la solution « " + it.solution + " »");
       }
       if (source.trim()) citations(it.e, source + " " + (it.choix || []).join(" "), oi);
     });
