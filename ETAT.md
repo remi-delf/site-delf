@@ -132,9 +132,9 @@ A1 Grammaire « Le pluriel » (grammaire-02) : 6 nouvelles questions (journaux, 
 
 ### Outils
 - Skill ajouter-sujets (étapes pour ajouter des sujets d'examen blanc).
-- Page de vérification des exercices : outils/verifier.html (lecture seule, sans lien Depuis le 02/01/2027, une étiquette d'un exercice « ordre » peut contenir plusieurs mots (« en train de »).
+- Page de vérification des exercices : outils/verifier.html (lecture seule, sans lien
   depuis l'accueil, aucune clé localStorage). Ne vérifie pas le français, le niveau,
-  le sens des réponses, les audios eux-mêmes ni les traductions.
+  le sens des réponses, les audios eux-mêmes ni les traductions. Depuis le 02/01/2027, une étiquette d'un exercice « ordre » peut contenir plusieurs mots (« en train de »).
 - Affichage : espace insécable avant ? ; : ! et à l'intérieur des « » (à l'affichage seulement, les fichiers de données ne changent pas).
 - Bouton « Reprendre » : page de l'entraînement, partie « derniere » dans la clé delf-entrainement, sans nouvelle clé.
 
