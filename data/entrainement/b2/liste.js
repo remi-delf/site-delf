@@ -30,7 +30,6 @@ window.LISTE_ENTRAINEMENT.b2 = [
              { id: "vocabulaire-03", titre: "La ville, les transports et la consommation" },
              { id: "vocabulaire-04", titre: "Les médias et le numérique" },
              { id: "vocabulaire-05", titre: "La société, l'éducation et la santé" },
-             // vocabulaire-06 à 10 : pas encore testées par le propriétaire.
              { id: "vocabulaire-06", titre: "La culture et les loisirs" },
              { id: "vocabulaire-07", titre: "Le logement" },
              { id: "vocabulaire-08", titre: "Les voyages et le tourisme" },
