@@ -52,7 +52,12 @@ window.LISTE_ENTRAINEMENT.b2 = [
              { id: "conjugaison-03", titre: "Le conditionnel passé et l'hypothèse" },
              { id: "conjugaison-04", titre: "La voix passive" },
              { id: "conjugaison-05", titre: "Le discours rapporté et la concordance des temps" },
-             { id: "conjugaison-06", titre: "Le participe présent et le gérondif" }] },
+             { id: "conjugaison-06", titre: "Le participe présent et le gérondif" },
+             // conjugaison-07 à 10 : pas encore testées par le propriétaire.
+             { id: "conjugaison-07", titre: "Le plus-que-parfait" },
+             { id: "conjugaison-08", titre: "Le futur antérieur" },
+             { id: "conjugaison-09", titre: "Les verbes pronominaux aux temps composés" },
+             { id: "conjugaison-10", titre: "L'infinitif passé" }] },
   { titre: {"fr": "Orthographe", "en": "Spelling", "zh": "拼写", "vi": "Chính tả"},
     series: [{ id: "orthographe-01", titre: "L'accord du participe passé" },
              { id: "orthographe-02", titre: "Les homophones" },
