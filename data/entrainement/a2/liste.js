@@ -63,7 +63,6 @@ window.LISTE_ENTRAINEMENT = {
                { id: "conjugaison-08", titre: "Le passé composé des verbes pronominaux" },
                { id: "conjugaison-09", titre: "Venir de / être en train de" },
                { id: "conjugaison-10", titre: "Le conditionnel de politesse" },
-               // conjugaison-11 à 13 : pas encore testées par le propriétaire.
                { id: "conjugaison-11", titre: "Le passé composé : avec « être »" },
                { id: "conjugaison-12", titre: "Le passé composé : avec « avoir »" },
                { id: "conjugaison-13", titre: "Le passé composé : auxiliaire, participe et négation" }] },
