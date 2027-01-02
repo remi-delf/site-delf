@@ -1,5 +1,5 @@
 // « Écouter et lire » (A1) : texte du propriétaire, découpé en phrases par script (mots recopiés tels quels).
-// Pas encore testé par lui sur téléphone. À faire relire par un professeur.
+// À faire relire par un professeur.
 // Audio du propriétaire : audio/entrainement/a1_lire_un_pique_nique_sous_la_pluie.mp3 (64 kbit/s, mono ; volume réglé comme « À la bibliothèque »).
 // « debut » : début de la phrase en secondes, trouvé par script (silences de l'audio) et contrôlé par transcription automatique.
 // « paragraphe: true » : cette phrase commence un nouveau paragraphe.

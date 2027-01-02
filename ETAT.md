@@ -52,11 +52,13 @@ Bouton « Voir / Cacher le texte de l'audio », en ligne depuis le 26/12/2026 : 
 
 A1 « Écouter et lire », « Faire les courses » : audio remplacé le 01/01/2027 par un nouvel enregistrement du propriétaire (44 s au lieu de 38 s, MP3, « ?v=2 » après le nom du fichier). Texte inchangé. Début des 13 phrases recalé par script (silences de l'audio), puis contrôlé phrase par phrase par transcription automatique.
 
+A1 « Écouter et lire » : 10 textes. Le chat de Léa, Le jardin de mon grand-père, Karim, chauffeur de bus, Ma petite chambre sous le toit et Un pique-nique sous la pluie sont en ligne depuis le 02/01/2027 : textes et audios du propriétaire (35 à 40 s, MP3 64 kbit/s, mono, les 5 réglés au même volume, très proche de « À la bibliothèque »), textes recopiés par script, consigne et traductions reprises des autres textes A1. Début des 55 phrases trouvé par script (silences de l'audio), puis contrôlé phrase par phrase par transcription automatique. Aucun changement du code du site, aucune nouvelle clé.
+
 | # | Rubrique | A1 | A2 | B1 | B2 | C1 | C2 |
 |---|---|---|---|---|---|---|---|
 | 1 | Compréhension écrite | 5 séries | 7 séries | 6 séries | 4 séries | 5 séries | 4 séries |
 | 2 | Compréhension orale | 5 séries + 3 objets cités (audios) | 2 séries (audios) | 7 dialogues (audios) | 6 séries (audios) | 5 séries (audios) | 4 séries (audios) |
-| 3 | Écouter et lire | 5 textes | 10 textes | 5 textes | 5 textes | 5 textes | 5 textes |
+| 3 | Écouter et lire | 10 textes | 10 textes | 5 textes | 5 textes | 5 textes | 5 textes |
 | 4 | Vocabulaire | 5 séries | 10 séries | 10 séries | 5 séries | 5 séries | 5 séries |
 | 5 | Grammaire | 5 séries | 10 séries | 10 séries | 5 séries | 5 séries | 5 séries |
 | 6 | Conjugaison | 5 séries | 10 séries | 10 séries | 6 séries | 5 séries | 5 séries |
@@ -196,6 +198,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Conjugaison A2, séries 02 à 04, à faire relire par un professeur : les 15 questions (entraînement, data/entrainement/a2/conjugaison-02.js à 04.js), vérifiées par l'IA. Petit défaut d'affichage connu : sur téléphone, la case à compléter est un peu étroite pour « nous couchons » (série 04, question 2) ; largeur commune à tous les exercices à trous (css/entrainement.css), pas changée.
 - Orthographe A2, séries 02 à 04, à faire relire par un professeur : les 15 questions (entraînement, data/entrainement/a2/orthographe-02.js à 04.js), vérifiées par l'IA.
 - 27 séries A2 à faire relire par un professeur : les 135 questions (entraînement, data/entrainement/a2/vocabulaire-05.js à 10.js, grammaire-02.js à 10.js, conjugaison-05.js à 10.js et orthographe-05.js à 10.js), vérifiées par l'IA.
+- « Écouter et lire » A1 à faire relire par un professeur : les 5 textes ajoutés (entraînement, data/entrainement/a1/lire-le-chat-de-lea.js, lire-le-jardin-de-mon-grand-pere.js, lire-karim-chauffeur-de-bus.js, lire-ma-petite-chambre-sous-le-toit.js et lire-un-pique-nique-sous-la-pluie.js). Mots peut-être difficiles pour le A1 : « caresses » (Le chat de Léa), « mauvaises herbes » et « branches » (Le jardin de mon grand-père), « abri » (Un pique-nique sous la pluie).
 - Fiches de cours A2 à faire relire par un professeur : les 8 fiches (champ « fiche » de data/entrainement/a2/conjugaison-01.js à 04.js et orthographe-01.js à 04.js).
 - Vocabulaire B1, séries 06 à 10, à faire relire par un professeur : les 30 questions (entraînement, data/entrainement/b1/vocabulaire-06.js à 10.js), vérifiées par l'IA.
 - Grammaire B1, séries 08 à 12, à faire relire par un professeur : les 30 questions (entraînement, data/entrainement/b1/grammaire-08.js à 12.js), vérifiées par l'IA.

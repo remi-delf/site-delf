@@ -27,7 +27,6 @@ window.LISTE_ENTRAINEMENT.a1 = [
              { id: "lire-un-week-end-a-la-mer", titre: "Un week-end à la mer", libre: true },
              { id: "lire-au-cours-de-francais", titre: "Au cours de français", libre: true },
              { id: "lire-faire-les-courses", titre: "Faire les courses", libre: true },
-             // 5 textes suivants : pas encore testés par le propriétaire.
              { id: "lire-le-chat-de-lea", titre: "Le chat de Léa", libre: true },
              { id: "lire-le-jardin-de-mon-grand-pere", titre: "Le jardin de mon grand-père", libre: true },
              { id: "lire-karim-chauffeur-de-bus", titre: "Karim, chauffeur de bus", libre: true },
