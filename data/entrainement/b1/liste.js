@@ -59,7 +59,6 @@ window.LISTE_ENTRAINEMENT.b1 = [
              { id: "conjugaison-06", titre: "Le gérondif" },
              { id: "conjugaison-07", titre: "Les verbes pronominaux aux temps du passé" },
              { id: "conjugaison-08", titre: "Subjonctif ou indicatif" },
-             // conjugaison-09 à 11 : pas encore testées par le propriétaire.
              { id: "conjugaison-09", titre: "Le passé composé : les verbes pronominaux" },
              { id: "conjugaison-10", titre: "Le passé composé : l'accord avec le complément placé avant" },
              { id: "conjugaison-11", titre: "Le passé composé : pour aller plus loin" }] },

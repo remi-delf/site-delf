@@ -1,4 +1,4 @@
-// Série 9 de conjugaison B1. Contenu fourni par le propriétaire, pas encore testé par lui sur téléphone. À faire relire par un professeur.
+// Série 9 de conjugaison B1. Contenu fourni par le propriétaire. À faire relire par un professeur.
 // Généré par script à partir du texte du propriétaire (questions, choix et explications recopiés tels quels).
 // Rubrique et consigne reprises telles quelles des séries 1 à 8 (traduction par l'IA, à faire relire).
 window.SERIE = {

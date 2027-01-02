@@ -61,7 +61,7 @@ A1 « Écouter et lire » : 10 textes. Le chat de Léa, Le jardin de mon grand-p
 | 3 | Écouter et lire | 10 textes | 10 textes | 5 textes | 5 textes | 5 textes | 5 textes |
 | 4 | Vocabulaire | 5 séries | 10 séries | 10 séries | 10 séries | 5 séries | 5 séries |
 | 5 | Grammaire | 5 séries | 10 séries | 10 séries | 10 séries | 5 séries | 5 séries |
-| 6 | Conjugaison | 5 séries | 10 séries | 10 séries | 10 séries | 5 séries | 5 séries |
+| 6 | Conjugaison | 5 séries | 10 séries | 13 séries | 10 séries | 5 séries | 5 séries |
 | 7 | Orthographe | 5 séries | 10 séries | 10 séries | 10 séries | 5 séries | 5 séries |
 | 8 | Production écrite | 5 sujets (bouton IA) | 1 sujet (bouton IA) | 5 sujets (bouton IA) | 3 séries | 3 sujets (synthèse et essai, bouton IA) | 3 sujets (dossier, bouton IA) |
 | 9 | Production orale | lien vers les examens blancs A1 | 10 sujets (5 monologues, 5 jeux de rôle, minuteur, bouton IA) | 5 sujets (minuteur) | 6 sujets (minuteur, débat avec l'IA) | 6 sujets (minuteur, débat avec l'IA) | 6 sujets (minuteur, débat avec l'IA) |
@@ -79,6 +79,8 @@ B1 Grammaire : 10 séries (négation, comparaison, pronoms compléments, pronoms
 B1 « Grammaire », séries grammaire-08 (pronoms possessifs et démonstratifs), 09 (voix passive), 10 (discours rapporté au présent), 11 (prépositions de lieu et de temps) et 12 (quantités et pronoms indéfinis), en ligne depuis le 01/01/2027 : 30 QCM à 3 choix, textes du fichier du propriétaire recopiés par script, même format, rubrique et consigne que les autres séries. Deux changements validés par lui par rapport au fichier d'origine : titre de grammaire-08, et « seulement quatre » au lieu de « seulement deux » (grammaire-12, question 2). Scores dans delf-entrainement (« b1-grammaire-08 »…), sans nouvelle clé.
 
 B1 « Conjugaison », séries conjugaison-06 (gérondif), 07 (verbes pronominaux aux temps du passé) et 08 (subjonctif ou indicatif), en ligne depuis le 01/01/2027 : 18 QCM à 3 choix, textes du fichier du propriétaire recopiés par script, même format, rubrique et consigne que les autres séries. Deux phrases changées avec son accord par rapport au fichier d'origine : conjugaison-07, question 6 (« déjà » enlevé) et conjugaison-08, question 6 (« Bien que cet appartement… », pour éviter un doublon avec conjugaison-04, question 3). Scores dans delf-entrainement (« b1-conjugaison-06 »…), sans nouvelle clé.
+
+B1 « Conjugaison » : 13 séries affichées (conjugaison-01 à 11, plus grammaire-02 et grammaire-05). Trois séries sur le passé composé sont en ligne depuis le 02/01/2027 : conjugaison-09 (les verbes pronominaux), 10 (l'accord avec le complément placé avant) et 11 (pour aller plus loin). 18 QCM à 3 choix, textes du fichier du propriétaire recopiés par script, même format, rubrique, consigne et traductions que les autres séries. Changements faits avec son accord : « Le passé composé : » ajouté devant les 3 titres ; conjugaison-09, question 1 (« Marie… de quai et elle a manqué son train. ») et conjugaison-10, question 1 (« Les cartes postales que tu… »), pour éviter des doublons avec conjugaison-07 et orthographe-07. Scores dans delf-entrainement (« b1-conjugaison-09 »…), sans nouvelle clé.
 
 B1 « Orthographe » : 10 séries. orthographe-06 (d'autres homophones), 07 (accord du participe passé), 08 (adverbes en « -ment »), 09 (apostrophe et trait d'union) et 10 (lettres muettes et familles de mots) sont en ligne depuis le 01/01/2027 : 30 QCM à 3 choix, textes du fichier du propriétaire recopiés par script, même format, rubrique et consigne que les séries 01 à 05. Deux changements faits avec son accord par rapport au fichier d'origine : orthographe-08, question 1 (explication : « La plupart des adjectifs… ») et orthographe-09, question 5 (« vingt-deux » au lieu de « Aujourd'hui », déjà dans orthographe-05). Scores dans delf-entrainement (« b1-orthographe-06 »…), sans nouvelle clé.
 
@@ -211,6 +213,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Vocabulaire B1, séries 06 à 10, à faire relire par un professeur : les 30 questions (entraînement, data/entrainement/b1/vocabulaire-06.js à 10.js), vérifiées par l'IA.
 - Grammaire B1, séries 08 à 12, à faire relire par un professeur : les 30 questions (entraînement, data/entrainement/b1/grammaire-08.js à 12.js), vérifiées par l'IA.
 - Conjugaison B1, séries 06 à 08, à faire relire par un professeur : les 18 questions (entraînement, data/entrainement/b1/conjugaison-06.js à 08.js), vérifiées par l'IA.
+- Conjugaison B1, séries 09 à 11 (passé composé), à faire relire par un professeur : les 18 questions (entraînement, data/entrainement/b1/conjugaison-09.js à 11.js), vérifiées par l'IA.
 - Orthographe B1, séries 06 à 10, à faire relire par un professeur : les 30 questions (entraînement, data/entrainement/b1/orthographe-06.js à 10.js), vérifiées par l'IA.
 - Vocabulaire B2, séries 06 à 10, à faire relire par un professeur : les 30 questions (entraînement, data/entrainement/b2/vocabulaire-06.js à 10.js), vérifiées par l'IA.
 - Grammaire B2, séries 06 à 10, à faire relire par un professeur : les 30 questions (entraînement, data/entrainement/b2/grammaire-06.js à 10.js), vérifiées par l'IA.
