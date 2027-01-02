@@ -63,7 +63,6 @@ window.LISTE_ENTRAINEMENT.b2 = [
              { id: "orthographe-03", titre: "L'accord de l'adjectif et des mots invariables" },
              { id: "orthographe-04", titre: "Le pluriel difficile" },
              { id: "orthographe-05", titre: "Les terminaisons verbales et les accents" },
-             // orthographe-06 à 10 : pas encore testées par le propriétaire.
              { id: "orthographe-06", titre: "Les adverbes en -amment et -emment" },
              { id: "orthographe-07", titre: "Les consonnes doubles" },
              { id: "orthographe-08", titre: "Le participe présent et l'adjectif verbal" },
