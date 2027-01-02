@@ -1,4 +1,4 @@
-# État du projet — mis à jour le 01/01/2027
+# État du projet — mis à jour le 02/01/2027
 
 ## En ligne (branche main)
 ### Accueil
@@ -57,10 +57,10 @@ A1 « Écouter et lire », « Faire les courses » : audio remplacé le 01/01/20
 | 1 | Compréhension écrite | 5 séries | 7 séries | 6 séries | 4 séries | 5 séries | 4 séries |
 | 2 | Compréhension orale | 5 séries + 3 objets cités (audios) | 2 séries (audios) | 7 dialogues (audios) | 6 séries (audios) | 5 séries (audios) | 4 séries (audios) |
 | 3 | Écouter et lire | 5 textes | 10 textes | 5 textes | 5 textes | 5 textes | 5 textes |
-| 4 | Vocabulaire | 5 séries | 4 séries | 10 séries | 5 séries | 5 séries | 5 séries |
-| 5 | Grammaire | 5 séries | 1 série | 10 séries | 5 séries | 5 séries | 5 séries |
-| 6 | Conjugaison | 5 séries | 4 séries | 10 séries | 6 séries | 5 séries | 5 séries |
-| 7 | Orthographe | 5 séries | 4 séries | 10 séries | 5 séries | 5 séries | 5 séries |
+| 4 | Vocabulaire | 5 séries | 10 séries | 10 séries | 5 séries | 5 séries | 5 séries |
+| 5 | Grammaire | 5 séries | 10 séries | 10 séries | 5 séries | 5 séries | 5 séries |
+| 6 | Conjugaison | 5 séries | 10 séries | 10 séries | 6 séries | 5 séries | 5 séries |
+| 7 | Orthographe | 5 séries | 10 séries | 10 séries | 5 séries | 5 séries | 5 séries |
 | 8 | Production écrite | 5 sujets (bouton IA) | 1 sujet (bouton IA) | 5 sujets (bouton IA) | 3 séries | 3 sujets (synthèse et essai, bouton IA) | 3 sujets (dossier, bouton IA) |
 | 9 | Production orale | lien vers les examens blancs A1 | 10 sujets (5 monologues, 5 jeux de rôle, minuteur, bouton IA) | 5 sujets (minuteur) | 6 sujets (minuteur, débat avec l'IA) | 6 sujets (minuteur, débat avec l'IA) | 6 sujets (minuteur, débat avec l'IA) |
 
@@ -116,13 +116,15 @@ A2 « Production orale », en ligne depuis le 29/12/2026 : 10 sujets libres, san
 
 A2 « Écouter et lire » : 10 textes (ajout de « Un nouveau travail à la boulangerie » et « Un magasin de meubles »).
 
-A2 « Vocabulaire » : 4 séries. vocabulaire-02 (la nourriture et le restaurant), vocabulaire-03 (les transports et la ville) et vocabulaire-04 (l'école et les loisirs) sont en ligne depuis le 01/01/2027 : 15 QCM à 3 choix, textes du propriétaire recopiés par script, rubrique et consigne reprises de vocabulaire-01. Scores dans delf-entrainement (« a2-vocabulaire-02 »…), sans nouvelle clé. Présentation : la consigne « Choisissez le mot qui convient. » au-dessus (champ « question »), la phrase à trou en dessous (champ « texte »), puis les choix. Le champ « texte » des QCM est facultatif (js/entrainement/types/qcm.js) : sans lui, l'affichage ne change pas.
+A2 « Vocabulaire » : 10 séries (les séries 05 à 10 sont décrites plus bas). vocabulaire-02 (la nourriture et le restaurant), vocabulaire-03 (les transports et la ville) et vocabulaire-04 (l'école et les loisirs) sont en ligne depuis le 01/01/2027 : 15 QCM à 3 choix, textes du propriétaire recopiés par script, rubrique et consigne reprises de vocabulaire-01. Scores dans delf-entrainement (« a2-vocabulaire-02 »…), sans nouvelle clé. Présentation : la consigne « Choisissez le mot qui convient. » au-dessus (champ « question »), la phrase à trou en dessous (champ « texte »), puis les choix. Le champ « texte » des QCM est facultatif (js/entrainement/types/qcm.js) : sans lui, l'affichage ne change pas.
 
-A2 « Conjugaison » : 4 séries. conjugaison-02 (passé composé avec avoir et être), conjugaison-03 (passé composé ou imparfait) et conjugaison-04 (présent irrégulier, verbes pronominaux et futur proche) sont en ligne depuis le 01/01/2027 : 15 questions (QCM, phrases à compléter, réponse à écrire, mots à remettre dans l'ordre), textes du propriétaire recopiés par script, rubrique et consigne reprises de conjugaison-01. Scores dans delf-entrainement (« a2-conjugaison-02 »…), sans nouvelle clé.
+A2 « Conjugaison » : 10 séries (les séries 05 à 10 sont décrites plus bas). conjugaison-02 (passé composé avec avoir et être), conjugaison-03 (passé composé ou imparfait) et conjugaison-04 (présent irrégulier, verbes pronominaux et futur proche) sont en ligne depuis le 01/01/2027 : 15 questions (QCM, phrases à compléter, réponse à écrire, mots à remettre dans l'ordre), textes du propriétaire recopiés par script, rubrique et consigne reprises de conjugaison-01. Scores dans delf-entrainement (« a2-conjugaison-02 »…), sans nouvelle clé.
 
-A2 « Orthographe » : 4 séries. orthographe-02 (petits mots qui se ressemblent), orthographe-03 (accords : pluriel et féminin) et orthographe-04 (accents et lettres muettes) sont en ligne depuis le 01/01/2027 : 15 questions, les accents comptent (accents: true), textes du propriétaire recopiés par script, rubrique et consigne reprises d'orthographe-01. Scores dans delf-entrainement (« a2-orthographe-02 »…), sans nouvelle clé.
+A2 « Orthographe » : 10 séries (les séries 05 à 10 sont décrites plus bas). orthographe-02 (petits mots qui se ressemblent), orthographe-03 (accords : pluriel et féminin) et orthographe-04 (accents et lettres muettes) sont en ligne depuis le 01/01/2027 : 15 questions, les accents comptent (accents: true), textes du propriétaire recopiés par script, rubrique et consigne reprises d'orthographe-01. Scores dans delf-entrainement (« a2-orthographe-02 »…), sans nouvelle clé.
 
 A2 « Conjugaison » et « Orthographe » (séries 01 à 04), depuis le 01/01/2027 : dans les 13 exercices à trous, la consigne est au-dessus (champ « question ») et la phrase en dessous (champ « texte »), sans parenthèses.
+
+A2, 27 séries en ligne depuis le 02/01/2027 : vocabulaire-05 à 10, grammaire-02 à 10, conjugaison-05 à 10 et orthographe-05 à 10. Ces 4 rubriques ont maintenant 10 séries chacune. 135 questions (99 QCM, 23 phrases à compléter, 7 réponses à écrire, 6 phrases à remettre dans l'ordre), textes du propriétaire recopiés par script, rubrique, consigne et traductions reprises des séries 01. La consigne est au-dessus et la phrase en dessous. 9 questions reformulées ou complétées avec l'accord du propriétaire : conjugaison-05 (1 et 3), conjugaison-06 (1), conjugaison-07 (4), grammaire-03 (1), grammaire-07 (5), grammaire-10 (4), orthographe-09 (4, réponses acceptées) et orthographe-10 (5). Dans « Corrigez le mot mal écrit », la phrase entière corrigée est aussi acceptée. Champ facultatif « texte » dans js/entrainement/types/saisie.js : sans ce champ, rien ne change. Scores dans delf-entrainement (« a2-grammaire-02 »…), sans nouvelle clé.
 
 Fiches de cours A2, en ligne depuis le 01/01/2027 : les 8 séries de conjugaison et d'orthographe (01 à 04) commencent par une fiche (titre, règles, exemples, à éviter). Elle est ouverte au début, se ferme avec « Suivant » après l'exercice 1, et un appui sur « Fiche de cours » la rouvre. Textes du propriétaire recopiés par script, en français seulement ; un seul changement, validé par lui : « vingt-deux » au lieu de « vingt et un » (orthographe-01). Champ facultatif « fiche » du fichier de la série (titre, regles, exemples, eviter) : une autre série peut l'utiliser avec seulement son fichier de données ; sans lui, rien ne change. Rien n'est enregistré (aucune nouvelle clé). Code dans js/entrainement/serie.js (fonction ficheHtml) et css/entrainement.css.
 
@@ -130,7 +132,7 @@ A1 Grammaire « Le pluriel » (grammaire-02) : 6 nouvelles questions (journaux, 
 
 ### Outils
 - Skill ajouter-sujets (étapes pour ajouter des sujets d'examen blanc).
-- Page de vérification des exercices : outils/verifier.html (lecture seule, sans lien
+- Page de vérification des exercices : outils/verifier.html (lecture seule, sans lien Depuis le 02/01/2027, une étiquette d'un exercice « ordre » peut contenir plusieurs mots (« en train de »).
   depuis l'accueil, aucune clé localStorage). Ne vérifie pas le français, le niveau,
   le sens des réponses, les audios eux-mêmes ni les traductions.
 - Affichage : espace insécable avant ? ; : ! et à l'intérieur des « » (à l'affichage seulement, les fichiers de données ne changent pas).
@@ -193,6 +195,7 @@ delf-a1, delf-a1-orale, delf-b1, delf-b2.
 - Vocabulaire A2, séries 02 à 04, à faire relire par un professeur : les 15 questions (entraînement, data/entrainement/a2/vocabulaire-02.js à 04.js), vérifiées par l'IA.
 - Conjugaison A2, séries 02 à 04, à faire relire par un professeur : les 15 questions (entraînement, data/entrainement/a2/conjugaison-02.js à 04.js), vérifiées par l'IA. Petit défaut d'affichage connu : sur téléphone, la case à compléter est un peu étroite pour « nous couchons » (série 04, question 2) ; largeur commune à tous les exercices à trous (css/entrainement.css), pas changée.
 - Orthographe A2, séries 02 à 04, à faire relire par un professeur : les 15 questions (entraînement, data/entrainement/a2/orthographe-02.js à 04.js), vérifiées par l'IA.
+- 27 séries A2 à faire relire par un professeur : les 135 questions (entraînement, data/entrainement/a2/vocabulaire-05.js à 10.js, grammaire-02.js à 10.js, conjugaison-05.js à 10.js et orthographe-05.js à 10.js), vérifiées par l'IA.
 - Fiches de cours A2 à faire relire par un professeur : les 8 fiches (champ « fiche » de data/entrainement/a2/conjugaison-01.js à 04.js et orthographe-01.js à 04.js).
 - Vocabulaire B1, séries 06 à 10, à faire relire par un professeur : les 30 questions (entraînement, data/entrainement/b1/vocabulaire-06.js à 10.js), vérifiées par l'IA.
 - Grammaire B1, séries 08 à 12, à faire relire par un professeur : les 30 questions (entraînement, data/entrainement/b1/grammaire-08.js à 12.js), vérifiées par l'IA.

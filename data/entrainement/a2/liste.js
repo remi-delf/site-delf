@@ -35,7 +35,6 @@ window.LISTE_ENTRAINEMENT = {
                { id: "vocabulaire-02", titre: "La nourriture et le restaurant" },
                { id: "vocabulaire-03", titre: "Les transports et la ville" },
                { id: "vocabulaire-04", titre: "L'école et les loisirs" },
-               // vocabulaire-05 à 10 : pas encore testées par le propriétaire.
                { id: "vocabulaire-05", titre: "Les vêtements et la météo" },
                { id: "vocabulaire-06", titre: "Le corps et la santé" },
                { id: "vocabulaire-07", titre: "Les métiers et le travail" },
@@ -44,7 +43,6 @@ window.LISTE_ENTRAINEMENT = {
                { id: "vocabulaire-10", titre: "Le téléphone et Internet" }] },
     { titre: { fr: "Grammaire", en: "Grammar", zh: "语法", vi: "Ngữ pháp" },
       series: [{ id: "grammaire-01", titre: "Articles, prépositions et négation" },
-               // grammaire-02 à 10 : pas encore testées par le propriétaire.
                { id: "grammaire-02", titre: "Les adjectifs possessifs et démonstratifs" },
                { id: "grammaire-03", titre: "Les pronoms le, la, les, lui, leur" },
                { id: "grammaire-04", titre: "La comparaison" },
@@ -59,7 +57,6 @@ window.LISTE_ENTRAINEMENT = {
                { id: "conjugaison-02", titre: "Le passé composé avec avoir et être" },
                { id: "conjugaison-03", titre: "Passé composé ou imparfait" },
                { id: "conjugaison-04", titre: "Présent irrégulier, verbes pronominaux et futur proche" },
-               // conjugaison-05 à 10 : pas encore testées par le propriétaire.
                { id: "conjugaison-05", titre: "Le futur simple" },
                { id: "conjugaison-06", titre: "L'imparfait" },
                { id: "conjugaison-07", titre: "L'impératif" },
@@ -71,7 +68,6 @@ window.LISTE_ENTRAINEMENT = {
                { id: "orthographe-02", titre: "Les petits mots qui se ressemblent" },
                { id: "orthographe-03", titre: "Les accords : pluriel et féminin" },
                { id: "orthographe-04", titre: "Les accents et les lettres muettes" },
-               // orthographe-05 à 10 : pas encore testées par le propriétaire.
                { id: "orthographe-05", titre: "D'autres mots qui se ressemblent" },
                { id: "orthographe-06", titre: "Les terminaisons en é, er, ez" },
                { id: "orthographe-07", titre: "Les doubles consonnes" },

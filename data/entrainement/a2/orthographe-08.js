@@ -1,4 +1,4 @@
-// Série 8 d'orthographe A2. Contenu fourni par le propriétaire, pas encore testé par lui sur téléphone. À faire relire par un professeur.
+// Série 8 d'orthographe A2. Contenu fourni par le propriétaire. À faire relire par un professeur.
 // Rubrique et consigne reprises telles quelles d'orthographe-01 (traductions par l'IA, à faire relire).
 // « question » : la consigne, en haut. « texte » : la phrase, en dessous.
 // Ici, les accents comptent (accents: true).
