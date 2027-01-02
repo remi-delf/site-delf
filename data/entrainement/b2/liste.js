@@ -41,7 +41,6 @@ window.LISTE_ENTRAINEMENT.b2 = [
              { id: "grammaire-03", titre: "L'opposition et la concession" },
              { id: "grammaire-04", titre: "Les pronoms en et les pronoms doubles" },
              { id: "grammaire-05", titre: "La mise en relief" },
-             // grammaire-06 à 10 : pas encore testées par le propriétaire.
              { id: "grammaire-06", titre: "L'expression du but" },
              { id: "grammaire-07", titre: "L'expression de la condition" },
              { id: "grammaire-08", titre: "La comparaison et la progression" },
