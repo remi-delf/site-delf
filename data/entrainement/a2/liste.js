@@ -62,7 +62,11 @@ window.LISTE_ENTRAINEMENT = {
                { id: "conjugaison-07", titre: "L'impératif" },
                { id: "conjugaison-08", titre: "Le passé composé des verbes pronominaux" },
                { id: "conjugaison-09", titre: "Venir de / être en train de" },
-               { id: "conjugaison-10", titre: "Le conditionnel de politesse" }] },
+               { id: "conjugaison-10", titre: "Le conditionnel de politesse" },
+               // conjugaison-11 à 13 : pas encore testées par le propriétaire.
+               { id: "conjugaison-11", titre: "Le passé composé : avec « être »" },
+               { id: "conjugaison-12", titre: "Le passé composé : avec « avoir »" },
+               { id: "conjugaison-13", titre: "Le passé composé : auxiliaire, participe et négation" }] },
     { titre: { fr: "Orthographe", en: "Spelling", zh: "拼写", vi: "Chính tả" },
       series: [{ id: "orthographe-01", titre: "Accents, accords et homophones" },
                { id: "orthographe-02", titre: "Les petits mots qui se ressemblent" },
